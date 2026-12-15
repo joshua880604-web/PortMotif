@@ -30,7 +30,7 @@ if (header && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
   const here = document.querySelector('#quote-form');
   const label = link && link.textContent;
   const original = link && link.getAttribute("href");
-  const valid = x => x && typeof x.sku === 'string' && /^(?:(?:CB|CH|PC|TA)-00[1-6]|(?:WC|SP|CC)-00[1-4])$/.test(x.sku)
+  const valid = x => x && typeof x.sku === 'string' && /^(?:(?:CB|CH|PC|TA)-00[1-6]|(?:WC|SP|CC|PS)-00[1-4])$/.test(x.sku)
     && typeof x.variant === 'string' && x.variant.length <= 180
     && typeof x.pack === 'string' && x.pack.length <= 160
     && typeof x.qty === 'string' && (x.qty === '' || (/^[1-9]\d{0,8}$/).test(x.qty));
@@ -95,3 +95,18 @@ if (header && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
     message.append(review);
   });
 })();
+
+const chargerMenu = document.querySelector('.charger-menu');
+if (chargerMenu) {
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && chargerMenu.open) {
+      chargerMenu.open = false;
+      chargerMenu.querySelector('summary').focus();
+    }
+  });
+  for (const event of ['click', 'focusin']) {
+    document.addEventListener(event, e => {
+      if (!chargerMenu.contains(e.target)) chargerMenu.open = false;
+    });
+  }
+}

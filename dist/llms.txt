@@ -1,6 +1,6 @@
 # PortMotif
 
-> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories and screen protectors.
+> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories, screen protectors and phone stands.
 
 Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
@@ -122,3 +122,13 @@ Product images are concept renders. Confirm the exact variant and sample before 
 - [3-Port USB-C Car Charger](https://portmotif.com/car-chargers/3-port-usb-c-car-charger/)
 - [100W USB-C Car Charger with Display](https://portmotif.com/car-chargers/100w-usb-c-car-charger/)
 - [Car charger model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-car-chargers.pdf)
+
+## Phone stands
+
+- [Wholesale Phone Stands](https://portmotif.com/phone-stands/)
+- [Custom Phone Stands with Logo](https://portmotif.com/phone-stands/custom-phone-stands/)
+- [Foldable Desk Phone Stand](https://portmotif.com/phone-stands/foldable-desk-phone-stand/)
+- [Magnetic Phone Ring Stand](https://portmotif.com/phone-stands/magnetic-phone-ring-stand/)
+- [Car Air Vent Phone Holder](https://portmotif.com/phone-stands/car-air-vent-phone-holder/)
+- [Adjustable Phone and Tablet Stand](https://portmotif.com/phone-stands/adjustable-phone-and-tablet-stand/)
+- [Phone stand model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-phone-stands.pdf)
