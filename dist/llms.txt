@@ -1,6 +1,6 @@
 # PortMotif
 
-> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, wireless chargers, USB-C cables, phone cases and tablet accessories.
+> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, wireless chargers, USB-C cables, phone cases, tablet accessories and screen protectors.
 
 Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
@@ -102,3 +102,13 @@ Product images are concept renders. Confirm the exact variant and sample before 
 - [Foldable Wireless Charging Stand](https://portmotif.com/wireless-chargers/foldable-wireless-charging-stand/)
 - [3-in-1 Wireless Charging Station](https://portmotif.com/wireless-chargers/3-in-1-wireless-charging-station/)
 - [Wireless model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-wireless.pdf)
+
+## Screen protectors
+
+- [Wholesale Screen Protectors](https://portmotif.com/screen-protectors/)
+- [Private Label Screen Protectors](https://portmotif.com/screen-protectors/private-label-screen-protectors/)
+- [Clear Tempered Glass Screen Protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/)
+- [Privacy Phone Screen Protector](https://portmotif.com/screen-protectors/privacy-phone-screen-protector/)
+- [Tablet Tempered Glass Screen Protector](https://portmotif.com/screen-protectors/tablet-tempered-glass-screen-protector/)
+- [Paper-Feel iPad Screen Protector](https://portmotif.com/screen-protectors/paper-feel-ipad-screen-protector/)
+- [Screen protector model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-screen-protectors.pdf)

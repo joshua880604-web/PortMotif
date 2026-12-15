@@ -382,8 +382,12 @@
 @media(max-width:840px){.pack-example{grid-template-columns:1fr;gap:20px}}
 #inspection-plan,#kit-packing,#process-title{scroll-margin-top:100px}
 
-@media(max-width:1099px){
+@media(max-width:1250px){
  [data-oem-ui] .wide-nav{display:none}
  [data-oem-ui] .compact-nav{display:block}
 }
-.sourcing-cards .wireless-row{grid-column:1/-1}
+@media(min-width:1251px){
+ .site-header .wide-nav{gap:clamp(12px,1.25vw,21px);white-space:nowrap}
+}
+.pf-directory .product-files{display:flex;align-items:center;flex-wrap:wrap;gap:2px 20px}
+@media(max-width:620px){.pf-directory .product-files{display:grid;gap:0}}
