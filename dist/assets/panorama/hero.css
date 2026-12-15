@@ -146,3 +146,21 @@
  .pm-assembly .pm-copy p{font-size:clamp(14px,3.7vw,17px);line-height:1.45;margin:10px auto 0}
  .pm-assembly .pm-actions{margin-top:14px}
 }
+
+/* The first panel uses a dark petrol backdrop; keep the products neutral. */
+.pm-hero .pm-production{--ink:#fff;background:#10484e}
+.pm-hero .pm-production picture{background:#10484e}
+.pm-hero .pm-production .pm-copy p{color:#e5f1f1}
+.pm-hero .pm-production .pm-action{background:#fff;color:#103e43}
+.pm-hero .pm-production .pm-action:hover{background:#dfefee;color:#0a363a}
+.pm-hero .pm-production .pm-text{color:#fff}
+.pm-hero .pm-production a:focus-visible{outline-color:white;outline-offset:4px}
+@media(max-width:700px){.pm-hero .pm-production picture{background:#002f3a}}
+@media(min-width:1550px) and (max-width:1799px){
+ .pm-hero .pm-production .pm-text{font-size:.94rem;text-decoration:underline;text-underline-offset:4px}
+ .pm-hero .pm-production .pm-text svg{display:none}
+ .pm-hero .pm-production .pm-actions{gap:18px}
+}
+@media(min-width:701px) and (max-width:850px){
+ .pm-hero .pm-production .pm-action{box-shadow:0 1px 3px #083e4650;border:1px solid #0d424a66}
+}
