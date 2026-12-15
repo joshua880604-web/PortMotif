@@ -10,7 +10,7 @@
   const render = () => {
     const ref = sheet.querySelector('input[type=text]').value.trim();
     const rows = fields.map(x => (x.checked ? '[x] ' : '[ ] ') + x.parentElement.textContent.trim());
-    return ['Port & Form  /  ' + sheet.dataset.sampleSheet,
+    return ['PortMotif  /  ' + sheet.dataset.sampleSheet,
       'Sample or revision: ' + (ref || '____________________'), '',
       ...rows, '', 'Open issues:', sheet.querySelector('textarea').value.trim() || '____________________',
       '', 'Buyer working notes only. Confirm the exact configuration in writing before production.'

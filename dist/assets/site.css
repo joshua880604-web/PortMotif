@@ -99,7 +99,7 @@ form>.button{margin-top:16px}
 @media(max-width:620px){.wrap{width:calc(100% - 32px)}.header-inner nav{gap:9px 15px}nav a{font-size:.82rem}.brand{font-size:1.24rem}.header-quote{font-size:.8rem}.hero-inner,.detail{grid-template-columns:1fr;gap:25px}.hero-inner,.block{padding-block:33px}.hero-visual .photo{aspect-ratio:1.55}.two-grid{grid-template-columns:1fr}.four-grid,.product-grid{gap:10px}.category h3,.product h3{font-size:1rem}.category h3{padding:11px}.product h3{margin:11px}.product .link-label{margin-inline:11px}.footer-inner{align-items:flex-start;flex-direction:column;gap:9px}form,#quote-result{padding:15px}.quote-line{grid-template-columns:minmax(0,1fr) 73px 28px}.quote-line select{font-size:.84rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* Port & Form catalog */
+/* PortMotif catalog */
 @font-face{font-family:Manrope;src:url('/assets/fonts/manrope.woff2') format('woff2');font-weight:400 800;font-display:swap}
 @font-face{font-family:Sora;src:url('/assets/fonts/sora.woff2') format('woff2');font-weight:400 800;font-display:swap}
 :root{

@@ -281,7 +281,7 @@
 }
 @media(max-width:365px){
  [data-oem-ui] .site-header .brand{font-size:.9rem;gap:5px}
- [data-oem-ui] .site-header .mark{display:none}
+
  [data-oem-ui] .header-inner{gap:4px}
  [data-oem-ui] .buying-brief li:before{display:none}
 }
@@ -357,9 +357,16 @@
  [data-oem-ui] .quote-page :is(.terms-link,.text-button){white-space:normal;overflow-wrap:anywhere}
 }
 
-/* Use the existing port symbol for the site, browser tab and printed requests. */
-.site-header .brand .mark,.footer .brand .mark{background:transparent url("/assets/mark.svg") center/contain no-repeat;border:0;border-radius:0}
-.brand .mark::before,.brand .mark::after{content:none!important}
+/* PortMotif wordmark */
+[data-oem-ui] :is(.site-header,.footer) .brand {
+  font-family:Manrope,system-ui,sans-serif;font-weight:800;letter-spacing:-.05em;
+  gap:.32em;line-height:1.16;color:#20333f;font-size:1.45rem
+}
+[data-oem-ui] .brand img.mark{width:1.42em;height:1.42em;background:none;border:0;border-radius:0;display:block;flex:none}
+.buyer-footer .copyright{color:var(--muted);font-size:.8rem}
+@media(max-width:650px){[data-oem-ui] .site-header .brand{font-size:1.18rem}}
+@media(max-width:420px){[data-oem-ui] .site-header .brand{font-size:1.05rem}}
+@media(max-width:360px){[data-oem-ui] .site-header .brand{font-size:.925rem}}
 @media(max-width:600px){
  .compact-nav summary,.compact-nav nav a,.mail-help .text-button{min-height:44px}
  .compact-nav nav a{display:flex;align-items:center}

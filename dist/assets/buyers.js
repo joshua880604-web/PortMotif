@@ -172,7 +172,7 @@
           .map(([key,label]) => [label,(values.get(key) || "").trim()])
           .filter(([,value]) => value).map(([label,value]) => label + ": " + value).join("\n") : "";
       draft.value = [issue,message.value.trim(),values.get("buyer").trim()].filter(Boolean).join("\n\n");
-      const base = "mailto:" + el("sales-address").textContent + "?subject=" + encodeURIComponent("Port & Form inquiry - " + values.get("topic"));
+      const base = "mailto:" + el("sales-address").textContent + "?subject=" + encodeURIComponent("PortMotif inquiry - " + values.get("topic"));
       const full = base + "&body=" + encodeURIComponent(draft.value.replace(/\r?\n/g,"\r\n"));
       link.href = full.length <= 1900 ? full : base;
       el("contact-paste").hidden = full.length <= 1900;

@@ -558,7 +558,7 @@ if (form) {
         "- Warranty start, exclusions, claim deadlines and return freight responsibility."] : []),
     ].join("\n");
     const recipient = form.dataset.quoteRecipient;
-    const subject = encodeURIComponent("Port & Form wholesale quote request");
+    const subject = encodeURIComponent("PortMotif wholesale quote request");
     const prefix = `mailto:${recipient}?subject=${subject}`;
     const encoded = `${prefix}&body=${encodeURIComponent(draft.value.replace(/\n/g, "\r\n"))}`;
     const hasBody = encoded.length <= 1900;

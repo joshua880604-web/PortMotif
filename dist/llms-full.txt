@@ -1,12 +1,12 @@
-# Port & Form wholesale catalog and purchasing guide
+# PortMotif wholesale catalog and purchasing guide
 
-> Port & Form is a China-based trading company. It coordinates wholesale orders for phone chargers, USB-C cables, phone cases and tablet accessories with partner factories.
+> PortMotif is a China-based trading company. It coordinates wholesale orders for phone chargers, USB-C cables, phone cases and tablet accessories with partner factories.
 
 Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
 ## Buyer downloads
 
-- [Wholesale catalog with 24 spec sheets and three worksheets (PDF)](https://portmotif.com/assets/details/Port-and-Form-catalog.pdf)
+- [Wholesale catalog with 24 spec sheets and three worksheets (PDF)](https://portmotif.com/assets/details/PortMotif-catalog.pdf)
 - [OEM and packaging brief (PDF)](https://portmotif.com/assets/details/OEM-brief.pdf)
 - [Sample inspection record (PDF)](https://portmotif.com/assets/details/inspection-record.pdf)
 - [Compliance document review (PDF)](https://portmotif.com/assets/details/document-review.pdf)
@@ -15,7 +15,7 @@ Product images are concept renders. Confirm the exact variant and sample before 
 
 ### [Wholesale Cell Phone & Tablet Accessories](https://portmotif.com/)
 
-Port & Form is a trading company in China. We work with partner factories to source chargers, USB-C cables, phone cases and iPad accessories for brands and distributors.
+PortMotif is a trading company in China. We work with partner factories to source chargers, USB-C cables, phone cases and iPad accessories for brands and distributors.
 
 - **Specifications** — List quantities by model. For a charger and cable bundle, specify both connector ends and the output you need.
 - **Customization and samples** — Share logo placement, colors and pack design. Ask for a sample of the exact configuration before approving a production run.
@@ -23,12 +23,12 @@ Port & Form is a trading company in China. We work with partner factories to sou
 
 ### [Wholesale accessory sourcing](https://portmotif.com/about/)
 
-Port & Form is a China-based trading company serving importers, wholesalers and private label brands.
+PortMotif is a China-based trading company serving importers, wholesalers and private label brands.
 
 Suppose you need 100 charger kits, 20 spare cables and 40 phone cases. After reviewing the sample, your team changes the cable from 1 m to 2 m. Which parts of the order need another check?
 
 - **Your purchasing team** — Set target specifications, quantities by version and the destination market. Approve the sample, packaging proof and any agreed changes.
-- **Port & Form** — We turn the request into separate order lines, ask the relevant factories about feasibility and flag differences in minimums, timing or available documentation.
+- **PortMotif** — We turn the request into separate order lines, ask the relevant factories about feasibility and flag differences in minimums, timing or available documentation.
 - **Partner factories** — Each factory confirms its production options and sample terms. The selected factory makes the goods to the agreed specification and provides the records available for that version.
 - **Order lines** — Tell us whether the change applies to all 120 cables or only the 100 going into kits. We ask the cable factory to check the rating, price, minimum and ready date for the new length.
 - **Sample and print** — A longer coil may need a deeper insert. We ask the packing partner to check the fit with the charger in place. Your team reviews the revised cable, box dimensions and length printed on the sleeve.
@@ -36,7 +36,7 @@ Suppose you need 100 charger kits, 20 spare cables and 40 phone cases. After rev
 
 ### [Coordinating a mixed accessory order](https://portmotif.com/manufacturing-partners/)
 
-One purchase request can include goods from several factories. Port & Form checks each item separately, then brings the sample, packaging and delivery requirements together.
+One purchase request can include goods from several factories. PortMotif checks each item separately, then brings the sample, packaging and delivery requirements together.
 
 - **Model & factory fit** — We check the requested configuration with a partner factory. A 65W charger, for example, needs a matching plug and an output table for the intended devices. A case needs a mold for the exact phone.
 - **Minimums & pricing** — Ask for separate figures for each model, color, artwork revision and package. Shared packaging may have a different minimum from the items inside it.
@@ -60,7 +60,7 @@ Include the inspection provider, stage, sampling plan and report requirements. A
 
 ### [Quality checks for mobile accessories](https://portmotif.com/quality-control/)
 
-Start with the exact model, the approved sample and a written list of checks. Port & Form coordinates the requirements with the partner factory. Agree on who performs the inspection, how many units to check and what results you need before placing the order.
+Start with the exact model, the approved sample and a written list of checks. PortMotif coordinates the requirements with the partner factory. Agree on who performs the inspection, how many units to check and what results you need before placing the order.
 
 Use the model checklist to record sample IDs, findings and follow-up decisions. A downloaded checklist records buyer observations only. Factory evidence and approval are separate.
 
@@ -90,7 +90,7 @@ Inspection arrangements depend on the order. Specify the provider, location, sam
 
 ### [OEM branding & custom packaging](https://portmotif.com/customization/)
 
-Send us a model, the quantity per version and a description of the finished pack. Port & Form checks the options with the partner factory for each product.
+Send us a model, the quantity per version and a description of the finished pack. PortMotif checks the options with the partner factory for each product.
 
 Include the artwork revision, packs per carton and any print proof or packed sample photo requirements. For a kit, count the finished pack once.
 
@@ -142,7 +142,7 @@ Use these six steps to agree on a sample, check the invoice and decide what evid
 
 #### Define the order
 
-Send one line per SKU and version. Port & Form checks the request with the relevant partner factory in China.
+Send one line per SKU and version. PortMotif checks the request with the relevant partner factory in China.
 
 - **Product details** — For a charger, specify the plug and device. For a cable, list both connectors, power and data speed. For a case, give the exact phone or iPad model.
 - **Quantity split** — Separate each color, artwork revision and retail pack. Ask which quantities can be combined and which require separate minimums.
@@ -190,7 +190,7 @@ Report shortages, damage or a mismatch with the approved sample as soon as you f
 
 ### [Shipping & delivery](https://portmotif.com/shipping-delivery/)
 
-Send the destination, quantities and required arrival date. Port & Form checks the packing plan and factory ready dates before comparing freight options for your order.
+Send the destination, quantities and required arrival date. PortMotif checks the packing plan and factory ready dates before comparing freight options for your order.
 
 For identical cartons, multiply length, width and height in centimeters by the carton count and divide by 1,000,000 to obtain cubic meters. Multiply gross kilograms per carton by carton count for total gross weight. Add the results for all carton groups. Example measurements are illustrative. Ask the forwarder to confirm chargeable weight and freight costs.
 
@@ -217,7 +217,7 @@ For a mixed shipment, compare waiting for all items with sending ready lines sep
 
 **Are you a factory or a trading company?**
 
-Port & Form is a China-based trading company. We check specifications, minimums and sample terms with the partner factory for each item.
+PortMotif is a China-based trading company. We check specifications, minimums and sample terms with the partner factory for each item.
 
 **How do I choose a charger and cable for a kit?**
 
@@ -319,11 +319,11 @@ Prepare a wholesale request with product SKUs, quantities and packaging requirem
 
 List the SKU, quantity per version, customization, destination and any sample or document requirements. To combine categories, select models and use Save in this tab. Review the saved list and add quantities. The quote tool prepares a draft. Send it from your email application to complete the inquiry.
 
-### [Contact Port & Form](https://portmotif.com/contact/)
+### [Contact PortMotif](https://portmotif.com/contact/)
 
-Contact Port & Form in China about bulk accessory orders, private label packaging, samples, shipping or an existing purchase.
+Contact PortMotif in China about bulk accessory orders, private label packaging, samples, shipping or an existing purchase.
 
-Email [Port & Form](mailto:sales@hontan.com.cn). Review the draft and send it from your email application.
+Email [PortMotif](mailto:sales@hontan.com.cn). Review the draft and send it from your email application.
 
 ## Product categories
 
@@ -459,7 +459,7 @@ Yes. Add the separate product codes and quantities on the quote page, and includ
 
 ### [Bulk iPhone Chargers](https://portmotif.com/phone-chargers/bulk-iphone-chargers/)
 
-Choose a USB-C wall charger for your iPhone range, then add cables if you need complete sets. Port & Form coordinates samples, packaging and wholesale orders with partner factories in China.
+Choose a USB-C wall charger for your iPhone range, then add cables if you need complete sets. PortMotif coordinates samples, packaging and wholesale orders with partner factories in China.
 
 **Match the phone connector** — USB-C iPhones, including the iPhone 15 family, can use a USB-C to USB-C cable. A phone with a Lightning port needs a different device end. Keep those quantities separate and ask about sourcing before planning a mixed order.
 
@@ -744,7 +744,7 @@ A compact 20W USB-C wall charger with a US plug and USB-C Power Delivery. Suitab
 #### Customization and order terms
 
 - **Artwork & packaging** — Mark the logo position away from electrical ratings. Specify if a cable belongs in the carton.
-- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request the US plug drawing, PD output profiles and a safety report matching the adapter model. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -780,7 +780,7 @@ A multiport GaN charger with a built-in retractable USB-C cable, a separate USB-
 #### Customization and order terms
 
 - **Artwork & packaging** — Identify the fixed print area and keep artwork clear of the moving cable and its recess.
-- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request the output matrix for all three connections and a retraction test summary with cycle count. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -816,7 +816,7 @@ This compact single-port charger supports a phone charging kit with a separate U
 #### Customization and order terms
 
 - **Artwork & packaging** — Request a scaled logo proof for the small housing and check the space left for the rating label.
-- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Ask for the PPS voltage and current range and model-specific reports for the US plug version. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -835,7 +835,7 @@ The phone selects a compatible voltage and current. Check the charging profile o
 
 **How do I request a branded sample and MOQ?**
 
-Use CH-003 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CH-003 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -853,7 +853,7 @@ The slim housing suits a shallow accessory tray. This listing covers the single 
 #### Customization and order terms
 
 - **Artwork & packaging** — Provide tray dimensions and a logo orientation for the broad face. Allow room for the plug and cable bend.
-- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request a dimensioned drawing showing the blades and a list of fixed and programmable output profiles. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -868,7 +868,7 @@ Treat 14.5 mm as the listed housing thickness. Check the complete plug envelope 
 
 **How do I request a branded sample and MOQ?**
 
-Use CH-004 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CH-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -887,7 +887,7 @@ Two USB-C ports let buyers specify a laptop and phone bundle with separate cable
 #### Customization and order terms
 
 - **Artwork & packaging** — Send a logo file and indicate which side faces out in the box. Ask for a proof showing both port labels.
-- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request the C1, C2 and combined output table, plus a report with the matching model, plug and rating. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -902,7 +902,7 @@ No. The two ports share the available output. Confirm the split before selecting
 
 **How do I request a branded sample and MOQ?**
 
-Use CH-005 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CH-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -920,7 +920,7 @@ Two USB-C ports and one USB-A port accommodate both current and older cables. Us
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify the port legend and the cable mix. Check the packing layout with all three cables if supplied.
-- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Ask for the two-port and three-port allocation tables and a thermal test summary for sustained use. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -935,7 +935,7 @@ Include the required port and voltage profile. Confirm its single-port rating wi
 
 **How do I request a branded sample and MOQ?**
 
-Use CH-006 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CH-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -953,7 +953,7 @@ A USB-C to USB-C charging cable with a braided jacket for accessory assortments 
 #### Customization and order terms
 
 - **Artwork & packaging** — Provide a braid color reference and ask for logo locations on the housing or cable tie.
-- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Ask for the current rating, data specification and bend-test method for the quoted length. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -982,7 +982,7 @@ A braided USB-C to USB-C charge and sync cable. It supports charging up to 100W 
 #### Customization and order terms
 
 - **Artwork & packaging** — Request print dimensions for the connector shell. Specify if the band must display a power rating.
-- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Ask for the 5A electronic marker readout and voltage-drop results for the actual production length. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1022,7 +1022,7 @@ A 3A braided cable for USB-C phone and tablet bundles. Choose a 1 m pack-in cabl
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify the braid shade and a distinct length label or barcode for each pack size.
-- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request 3A voltage-drop results for each length and a USB 2.0 data check. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1041,7 +1041,7 @@ At 20V, 3A limits the cable to 60W. For a device that needs more than 3A, reques
 
 **How do I request a branded sample and MOQ?**
 
-Use CB-003 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CB-003 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1061,7 +1061,7 @@ This high-power cable pairs a braided jacket with metal connector shells. Reachi
 #### Customization and order terms
 
 - **Artwork & packaging** — Confirm whether the logo fits beside any required power marking. Separate pack artwork and barcodes by length.
-- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request the cable identity readout showing 5A and EPR capability, plus test results for the selected length. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1076,7 +1076,7 @@ The reference specifies USB 2.0 data. For display use, request explicit video ca
 
 **How do I request a branded sample and MOQ?**
 
-Use CB-004 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CB-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1096,7 +1096,7 @@ Use this cable where the power source has a rectangular USB-A port and the devic
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify braid colors and show both plug shapes on the pack so staff can identify the USB-A end.
-- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Ask for a pinout, a data test and voltage-drop results at the quoted current and length. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1111,7 +1111,7 @@ The USB-A plug needs a USB-A socket. Choose a USB-C to USB-C cable for an adapte
 
 **How do I request a branded sample and MOQ?**
 
-Use CB-005 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CB-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1131,7 +1131,7 @@ A retractable cable for travel kits where loose cable length is a concern. The r
 #### Customization and order terms
 
 - **Artwork & packaging** — Supply a centered logo for the reel and request a proof showing the direction of pull.
-- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request the rated voltage, supported power profiles, marker data and reel cycle test results. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1146,7 +1146,7 @@ Current alone is insufficient. The supported voltage, charger and connected devi
 
 **How do I request a branded sample and MOQ?**
 
-Use CB-006 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CB-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1165,7 +1165,7 @@ A magnetic TPU and polycarbonate phone case with an in-mold decoration finish. L
 #### Customization and order terms
 
 - **Artwork & packaging** — Send artwork for each camera layout. Ask how in-mold decoration affects setup costs for separate shells.
-- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request a dimensioned ring layout and fit results for each phone and accessory combination. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1194,7 +1194,7 @@ A flexible clear shell keeps the phone color visible. Select a separate mold for
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify the desired clarity and decide whether the logo belongs on the clear shell or a removable insert.
-- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request the TPU grade and aging test method before specifying resistance to discoloration. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1217,7 +1217,7 @@ Only use a claim supported by test results for the selected material. Include yo
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-002 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-002 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1235,7 +1235,7 @@ The clear back and colored bumper let buyers plan a color assortment around a ma
 #### Customization and order terms
 
 - **Artwork & packaging** — Provide bumper color references and specify whether the ring should match or contrast with the trim.
-- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Ask for the shell drawing, ring location and a compatibility check for the intended magnetic accessory. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1250,7 +1250,7 @@ No. If your listing needs a licensed mark, request documentation for the exact p
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-003 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-003 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1268,7 +1268,7 @@ A soft silicone exterior and microfiber lining give this iPhone 15 Plus shell a 
 #### Customization and order terms
 
 - **Artwork & packaging** — Identify the approved silicone swatch by code and revision. Ask for a logo sample on the actual finish.
-- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request material details for the exterior and lining plus a color approval record for each batch. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1283,7 +1283,7 @@ Order by the full device name. The 15 Plus reference does not establish fit for 
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-004 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1301,7 +1301,7 @@ The integrated stand supports hands-free viewing. The shell combines a rigid ext
 #### Customization and order terms
 
 - **Artwork & packaging** — Mark the proposed logo away from the hinge and specify whether the stand and frame should match.
-- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request hinge cycle results and a model-specific drop test before printing any protection claim. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1316,7 +1316,7 @@ No drop rating is confirmed here. Verify the report for the exact shell, phone m
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-005 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1340,7 +1340,7 @@ Plan private label runs by phone model and artwork. This two-layer case carries 
 #### Customization and order terms
 
 - **Artwork & packaging** — Supply one artwork file per mold with a color target. Mark the safe area around the camera and edges on the proof.
-- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request the print template, print method and rub-test results for the chosen finish. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1359,7 +1359,7 @@ Start with the same artwork, then adjust the print template for each shell. Keep
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-006 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1378,7 +1378,7 @@ A fold-over PU folio cover for iPad. Order by the device model and generation so
 #### Customization and order terms
 
 - **Artwork & packaging** — Indicate logo orientation with the cover closed. Keep artwork clear of the fold and stitching.
-- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request the shell fit list and an opening-cycle check for the hinge material. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1412,7 +1412,7 @@ An aluminum-alloy magnetic keyboard case with a multi-touch trackpad and a three
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify key legends, layout and sleeve artwork. Match box labels to the exact iPad and keyboard language.
-- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request a contact alignment drawing, key map and iPadOS test record for the ordered version. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1444,7 +1444,7 @@ A USB-C rechargeable active stylus with palm rejection and tilt support on compa
 #### Customization and order terms
 
 - **Artwork & packaging** — Provide a barrel logo size and list spare tips or charging accessories to quote separately.
-- **MOQ & lead time** — List units by barrel finish and accessory pack. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by barrel finish and accessory pack. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Ask for a tested iPad and app list, charging instructions and any required battery transport documents. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1473,7 +1473,7 @@ For field teams moving between handheld and desktop use, this case combines a re
 #### Customization and order terms
 
 - **Artwork & packaging** — Mark an asset label area that stays visible with the strap attached and the stand folded.
-- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request the strap attachment drawing and test conditions for stand and anchor durability. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1488,7 +1488,7 @@ Include your test method, device and acceptance criteria. Request a matching rep
 
 **How do I request a branded sample and MOQ?**
 
-Use TA-004 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use TA-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1506,7 +1506,7 @@ The handle and two-position stand suit shared classroom tablets. Separate older 
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify class colors and a location for asset IDs. Ask for a label sample on the textured EVA surface.
-- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Request outside dimensions with the handle included, plus material documents for the school purchasing policy. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1521,7 +1521,7 @@ Measure slot width, depth and overhead clearance with the cable attached. Approv
 
 **How do I request a branded sample and MOQ?**
 
-Use TA-005 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use TA-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 
@@ -1539,7 +1539,7 @@ This configuration lets users remove the keyboard while keeping the shell on the
 #### Customization and order terms
 
 - **Artwork & packaging** — Request a key map and packaging insert showing pairing and charging steps in the buyer’s language.
-- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
 - **Documentation** — Ask for the Bluetooth model ID, applicable radio documents and battery shipping records for the quoted keyboard. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1554,7 +1554,7 @@ TA-002 uses three contact pins. TA-006 needs Bluetooth pairing. Confirm how the 
 
 **How do I request a branded sample and MOQ?**
 
-Use TA-006 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use TA-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
 
 **Which compliance documents are available?**
 

@@ -12,7 +12,7 @@
     button.addEventListener('click',()=>{
       if(!body.value || !open.hasAttribute('href'))return;
       try {
-        const subject=new URL(open.href).searchParams.get('subject')||'Port & Form inquiry';
+        const subject=new URL(open.href).searchParams.get('subject')||'PortMotif inquiry';
         // Keep the headers independent of user input, including non-ASCII product notes.
         const safe=subject.replace(/[^\x20-\x7e]/g,' ').slice(0,120);
         const bytes=new TextEncoder().encode(body.value.replace(/\r\n?|\n/g,'\r\n'));
@@ -21,7 +21,7 @@
         for(let i=0;i<bytes.length;i+=57)lines.push(btoa(String.fromCharCode(...bytes.subarray(i,i+57))));
         const file=new Blob([lines.join('\r\n')+'\r\n'],{type:'message/rfc822'});
         const a=document.createElement('a');
-        a.download=quote?'Port-and-Form-quote.eml':'Port-and-Form-inquiry.eml';
+        a.download=quote?'PortMotif-quote.eml':'PortMotif-inquiry.eml';
         a.href=URL.createObjectURL(file);
         a.click();
         setTimeout(()=>URL.revokeObjectURL(a.href),30000);

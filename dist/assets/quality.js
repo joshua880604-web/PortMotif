@@ -59,7 +59,7 @@
     record();
     const keys = all ? Array.from(work.keys()) : [current];
     const rows = [
-      "Port & Form  |  Buyer sample checklist",
+      "PortMotif  |  Buyer sample checklist",
       "Prepared " + new Date().toISOString().slice(0,10) + " UTC",
       "A check indicates review only. This worksheet is not a test report or certificate.",
       "A production release requires separate written approval."
@@ -78,7 +78,7 @@
     });
     const file = URL.createObjectURL(new Blob(["\ufeff", rows.join("\r\n")], {type:"text/plain;charset=utf-8"}));
     const anchor = document.createElement("a");
-    anchor.download = all ? "Port-and-Form-sample-reviews.txt" : current + "-sample-checklist.txt";
+    anchor.download = all ? "PortMotif-sample-reviews.txt" : current + "-sample-checklist.txt";
     anchor.href = file;
     document.body.append(anchor);
     anchor.click();
