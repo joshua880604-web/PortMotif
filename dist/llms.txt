@@ -1,6 +1,6 @@
 # PortMotif
 
-> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, USB-C cables, phone cases and tablet accessories.
+> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, wireless chargers, USB-C cables, phone cases and tablet accessories.
 
 Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
@@ -92,3 +92,13 @@ Product images are concept renders. Confirm the exact variant and sample before 
 - [What Is a GaN Charger?](https://portmotif.com/guides/what-is-a-gan-charger/)
 - [What Is a MagSafe Case?](https://portmotif.com/guides/what-is-a-magsafe-case/)
 - [What Is a PD Charger?](https://portmotif.com/guides/what-is-a-pd-charger/)
+
+## Wireless chargers
+
+- [Wholesale Wireless Chargers](https://portmotif.com/wireless-chargers/)
+- [Custom Wireless Chargers with Logo](https://portmotif.com/wireless-chargers/custom-wireless-chargers/)
+- [Slim Wireless Charging Pad](https://portmotif.com/wireless-chargers/slim-wireless-charging-pad/)
+- [Magnetic Wireless Charger](https://portmotif.com/wireless-chargers/magnetic-wireless-charger/)
+- [Foldable Wireless Charging Stand](https://portmotif.com/wireless-chargers/foldable-wireless-charging-stand/)
+- [3-in-1 Wireless Charging Station](https://portmotif.com/wireless-chargers/3-in-1-wireless-charging-station/)
+- [Wireless model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-wireless.pdf)

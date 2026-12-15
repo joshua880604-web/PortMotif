@@ -381,3 +381,9 @@
 .custom-center .pack-example .pack-guide{margin:0}
 @media(max-width:840px){.pack-example{grid-template-columns:1fr;gap:20px}}
 #inspection-plan,#kit-packing,#process-title{scroll-margin-top:100px}
+
+@media(max-width:1099px){
+ [data-oem-ui] .wide-nav{display:none}
+ [data-oem-ui] .compact-nav{display:block}
+}
+.sourcing-cards .wireless-row{grid-column:1/-1}
