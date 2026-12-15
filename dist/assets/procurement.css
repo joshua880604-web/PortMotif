@@ -43,11 +43,17 @@ h1,h2{font-weight:800}
 .sourcing-process{background:#fff;border-block:1px solid var(--line)}
 .sourcing-process-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:59px}
 .sourcing-process .lead{font-size:1rem}
-.sourcing-steps{margin:0}
-.sourcing-steps div{display:grid;grid-template-columns:minmax(120px,.75fr) minmax(0,1.3fr);gap:16px;border-top:1px solid var(--line);padding:12px 0}
-.sourcing-steps div:last-child{border-bottom:1px solid var(--line)}
-.sourcing-steps dt{font-weight:800}
-.sourcing-steps dd{margin:0;color:var(--muted);font-size:.91rem}
+.process-links{display:grid;margin-top:22px;max-width:24rem}
+.process-links .link-label{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:44px;padding:9px 0;border-top:1px solid var(--line)}
+.process-links svg{flex:none}
+.process-overview,.sourcing-steps{margin:0;padding:0}
+.sourcing-steps{list-style:none}
+.sourcing-steps li{display:grid;grid-template-columns:clamp(96px,10vw,126px) 1fr;gap:5px 20px;align-content:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.sourcing-steps li:first-child{padding-top:0}
+.sourcing-steps img{grid-row:1/3;align-self:center;width:100%;height:auto;border-radius:5px}
+.sourcing-steps h3{align-self:end;font-size:1.04rem;line-height:1.3;letter-spacing:-.02em}
+.sourcing-steps p{color:var(--muted);font-size:.91rem;line-height:1.55}
+.process-overview figcaption{margin-top:12px;color:var(--muted);font-size:.8rem;line-height:1.5}
 .guide-band{background:#eef1f2;border-color:var(--line)}
 .guide-list,.guide-list .guide-card{border-color:#cad4d7}
 .guides-layout{gap:59px}
@@ -86,6 +92,15 @@ h1,h2{font-weight:800}
  .sourcing-cards .quick-row strong{font-size:.9rem}
  .sourcing-cards .quick-row small{font-size:.77rem}
  .sourcing-process-layout,.guides-layout{grid-template-columns:1fr;gap:17px}
- .sourcing-steps div{gap:12px}
+ .sourcing-process-layout{gap:0}
+ .process-links{max-width:none;margin-top:14px}
+ .sourcing-steps li{gap:5px 14px}
+ .sourcing-steps li:first-child{border-top:1px solid var(--line);padding-top:16px}
 }
 @media(max-width:350px){.wrap{width:calc(100% - 28px)}.buying-brief li{font-size:.67rem;padding-inline:5px}}
+@media(max-width:520px){
+ .sourcing-steps li{grid-template-columns:clamp(72px,21vw,90px) 1fr;gap:10px 14px}
+ .sourcing-steps img{grid-row:1}
+ .sourcing-steps h3{align-self:center;font-size:1rem}
+ .sourcing-steps p{grid-column:1/-1}
+}

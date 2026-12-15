@@ -374,14 +374,10 @@
  .site-header:has(.compact-nav[open]){transform:none}
 }
 
-.sourcing-process .process-gallery{margin:0 auto;padding-bottom:clamp(30px,4vw,52px)}
-.process-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
-.process-photos img,.process-photo img{width:100%;height:auto;display:block;border-radius:6px}
-.process-photos strong{display:block;font-size:1.06rem;letter-spacing:-.02em;margin-top:10px}
-.process-gallery figcaption,.process-photo figcaption{margin-top:8px;color:var(--muted);font-size:.86rem;line-height:1.55}
+.process-photo img{width:100%;height:auto;display:block;border-radius:6px}
+.process-photo figcaption{margin-top:8px;color:var(--muted);font-size:.86rem;line-height:1.55}
 .company-row .process-photo{margin-top:22px}
 .pack-example{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:clamp(28px,4vw,64px);margin-top:26px}
 .custom-center .pack-example .pack-guide{margin:0}
 @media(max-width:840px){.pack-example{grid-template-columns:1fr;gap:20px}}
-@media(max-width:720px){.process-photos{grid-template-columns:1fr;gap:22px}.process-photos strong{margin-top:7px}}
 #inspection-plan,#kit-packing,#process-title{scroll-margin-top:100px}
