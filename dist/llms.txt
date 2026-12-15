@@ -1,44 +1,44 @@
 # PortMotif
 
-> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories, screen protectors and phone stands.
+> PortMotif coordinates product selection, samples, packaging and made-to-order production for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories, screen protectors and phone stands.
 
-Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
+All products require production. PortMotif holds no finished inventory for immediate dispatch. Catalog models are references for specifications and project quotations. Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
 ## Catalog reference
 
-- [Wholesale catalog with 40 spec sheets and three worksheets (PDF)](https://portmotif.com/assets/details/PortMotif-catalog.pdf)
+- [OEM catalog with 40 spec sheets and three worksheets (PDF)](https://portmotif.com/assets/details/PortMotif-catalog.pdf)
 - [Full catalog and purchasing guide](https://portmotif.com/llms-full.txt)
 
 ## Company and purchasing
 
-- [Wholesale Cell Phone & Tablet Accessories](https://portmotif.com/) — Source wholesale cell phone accessories from China. Compare chargers, USB-C cables, phone cases and iPad accessories and request bulk pricing and custom packaging.
-- [Wholesale accessory sourcing](https://portmotif.com/about/) — PortMotif coordinates product selection, samples and wholesale orders for mobile and tablet accessories.
+- [Made-to-Order Mobile Accessories](https://portmotif.com/) — Made-to-order chargers, USB-C cables, phone cases and tablet accessories for OEM projects. Request sample terms, order minimums and production lead times.
+- [Made-to-order accessory projects](https://portmotif.com/about/) — PortMotif coordinates specifications, samples and production for made-to-order mobile and tablet accessories.
 - [Coordinating a mixed accessory order](https://portmotif.com/manufacturing-partners/) — Plan a mixed mobile accessory order with PortMotif. Compare model minimums, sample terms, shared packaging, assembly and shipment timing.
-- [Quality checks for mobile accessories](https://portmotif.com/quality-control/) — Review product-specific sample inspection checklists for chargers, cables, phone cases and iPad accessories. Plan quality checks and document review for bulk orders.
+- [Quality checks for mobile accessories](https://portmotif.com/quality-control/) — Review product-specific sample inspection checklists for chargers, cables, phone cases and iPad accessories. Plan quality checks and document review for production orders.
 - [OEM branding & custom packaging](https://portmotif.com/customization/) — Prepare a private label quote for phone cases, chargers, USB-C cables and tablet accessories. Review artwork, packaging, sample and minimum order requirements.
-- [Wholesale order process](https://portmotif.com/order-process/) — Plan a wholesale accessory order from China. Confirm samples, payment milestones, inspection criteria, shipping documents and after-sales support.
-- [Shipping & delivery](https://portmotif.com/shipping-delivery/) — Plan sample shipments and bulk delivery from China. Compare courier, air and ocean freight, calculate carton volume and prepare your shipping request.
-- [Wholesale buyer FAQ](https://portmotif.com/faq/) — Find wholesale buying answers about order minimums, private label samples, logo proofs, inspection documents, custom kits and shipping from China.
-- [Request a quote](https://portmotif.com/request-a-quote/) — Prepare a wholesale request with product SKUs, quantities and packaging requirements.
-- [Contact PortMotif](https://portmotif.com/contact/) — Contact PortMotif in China about bulk accessory orders, private label packaging, samples, shipping or an existing purchase.
+- [From specification to shipment](https://portmotif.com/order-process/) — Plan a made-to-order accessory project. Confirm specifications, sample terms, payment milestones, inspection criteria, shipping documents and after-sales support.
+- [Shipping & delivery](https://portmotif.com/shipping-delivery/) — Plan sample shipments and production shipments from China. Compare courier, air and ocean freight, calculate carton volume and prepare your shipping request.
+- [OEM procurement FAQ](https://portmotif.com/faq/) — Review the made-to-order process, production minimums, sample approval, inspection documents, packaging and delivery for OEM projects.
+- [Request a quote](https://portmotif.com/request-a-quote/) — Request an OEM production quote with specifications, quantities, destination and target delivery date. Confirm sample costs, minimums and production timing.
+- [Contact PortMotif](https://portmotif.com/contact/) — Contact PortMotif in China about accessory production projects, private label packaging, samples, shipping or an existing purchase.
 
 ## Product categories
 
-- [Wholesale Phone Chargers](https://portmotif.com/phone-chargers/) — Compare bulk phone chargers with US plugs. Review 20W USB-C PD and 65W retractable GaN models, cable bundles, sample requirements and packaging options.
-- [Bulk USB-C Cables](https://portmotif.com/usb-c-cables/) — Source braided USB-C to USB-C cables in bulk. Compare charging power and data speeds, then request lengths, colors, branding or a charger bundle.
-- [Wholesale Phone Cases](https://portmotif.com/phone-cases/) — Source clear, magnetic and custom printed iPhone cases in bulk. Compare model fit, TPU and polycarbonate construction, logo placement and retail packaging requirements.
-- [Wholesale Tablet Accessories](https://portmotif.com/tablet-accessories/) — Compare iPad folios, keyboard cases and active styluses for bulk orders. Check model numbers, keyboard layouts and compatibility before requesting pricing.
+- [OEM Phone Chargers](https://portmotif.com/phone-chargers/) — Compare 20W to 100W USB-C chargers for OEM projects. Specify the plug, output profiles, cable and packaging for each production run.
+- [Custom USB-C Cables](https://portmotif.com/usb-c-cables/) — Specify braided USB-C cables for OEM projects. Compare power ratings and data transfer speeds, then request cable lengths, finishes and packaging by version.
+- [OEM Phone Cases](https://portmotif.com/phone-cases/) — Source clear, magnetic and custom printed iPhone cases. Compare model fit, TPU and polycarbonate construction, logo placement and retail packaging requirements.
+- [OEM Tablet Accessories](https://portmotif.com/tablet-accessories/) — Compare iPad folios, keyboard cases and active styluses for production orders. Check model numbers, keyboard layouts and compatibility before requesting pricing.
 
 ## Custom orders and buyer programs
 
-- [Bulk iPhone Chargers](https://portmotif.com/phone-chargers/bulk-iphone-chargers/) — Compare 20W and 30W USB-C chargers for iPhone bulk orders. Select adapters and cables separately, specify US plugs and request a packed sample.
-- [Custom Phone Chargers with Your Logo](https://portmotif.com/phone-chargers/custom-phone-chargers/) — Compare 20W, 30W, 45W and 65W USB-C wall chargers for bulk logo orders. Request a branding proof, custom box and sample terms for each plug version.
-- [Custom Charging Cables](https://portmotif.com/usb-c-cables/custom-charging-cables/) — Compare custom charging cables for promotional orders. Select USB-A or USB-C, length, braid color, logo placement and packaging for a bulk quote.
+- [USB-C Chargers for iPhone Projects](https://portmotif.com/phone-chargers/usb-c-chargers-for-iphone/) — Compare 20W and 30W USB-C chargers for iPhone production orders. Select adapters and cables separately, specify US plugs and request a packed sample.
+- [Custom Phone Chargers with Your Logo](https://portmotif.com/phone-chargers/custom-phone-chargers/) — Compare 20W, 30W, 45W and 65W USB-C wall chargers for custom logo projects. Request a branding proof, custom box and sample terms for each plug version.
+- [Custom Charging Cables](https://portmotif.com/usb-c-cables/custom-charging-cables/) — Compare custom charging cables for promotional orders. Select USB-A or USB-C, length, braid color, logo placement and packaging for a project quote.
 - [Private Label Phone Cases](https://portmotif.com/phone-cases/private-label-phone-cases/) — Compare private label and promotional phone cases. Split quantities by iPhone model, choose logo placement and plan sample approval for an event or retail launch.
 - [iPad Cases for Schools](https://portmotif.com/tablet-accessories/ipad-cases-for-schools/) — Compare iPad cases and covers for schools. Group tablets by model, check charging cart fit and request samples with school logos or asset labels.
-- [Custom Charging Kits](https://portmotif.com/custom-charging-kits/) — Pair a 20W, 30W, 65W or 100W wall charger with a USB-C cable. Compare custom charging kits, logo placement, sample checks and shared packaging for bulk orders.
+- [Custom Charging Kits](https://portmotif.com/custom-charging-kits/) — Pair a 20W, 30W, 65W or 100W wall charger with a USB-C cable. Compare custom charging kits, logo placement, sample checks and shared packaging for production orders.
 - [Promotional Phone Accessories](https://portmotif.com/promotional-phone-accessories/) — Compare custom printed phone cases, braided cables and USB-C chargers for events. Choose promotional phone accessories and request pricing by model and finish.
-- [Corporate Tech Gifts](https://portmotif.com/corporate-tech-gifts/) — Plan branded corporate tech gifts for onboarding, client events and tablet programs. Compare sets, sample requirements, logo placement and packaging for bulk quotes.
+- [Corporate Tech Gifts](https://portmotif.com/corporate-tech-gifts/) — Plan branded corporate tech gifts for onboarding, client events and tablet programs. Compare sets, sample requirements, logo placement and packaging for project quotes.
 
 ## Phone chargers
 
@@ -65,7 +65,7 @@ Product images are concept renders. Confirm the exact variant and sample before 
 - [PC-003 · Clear Magnetic iPhone Case](https://portmotif.com/phone-cases/clear-magnetic-iphone-case/)
 - [PC-004 · Liquid Silicone Case for iPhone 15 Plus](https://portmotif.com/phone-cases/liquid-silicone-iphone-case/)
 - [PC-005 · Rugged iPhone Case with Kickstand](https://portmotif.com/phone-cases/rugged-iphone-case-kickstand/)
-- [PC-006 · Custom Printed iPhone Cases in Bulk](https://portmotif.com/phone-cases/custom-printed-iphone-cases/)
+- [PC-006 · Custom Printed iPhone Cases](https://portmotif.com/phone-cases/custom-printed-iphone-cases/)
 
 ## Tablet accessories
 
@@ -79,7 +79,7 @@ Product images are concept renders. Confirm the exact variant and sample before 
 ## Buying guides
 
 - [Product selection guides](https://portmotif.com/guides/)
-- [How to Buy Phone Cases in Bulk](https://portmotif.com/guides/buy-phone-cases-in-bulk/)
+- [How to Specify Phone Cases for Production](https://portmotif.com/guides/phone-case-production-specifications/)
 - [How to Choose iPad Cases for Schools](https://portmotif.com/guides/choose-ipad-cases-for-schools/)
 - [How to Choose USB-C Wall Chargers for Your Brand](https://portmotif.com/guides/choose-usb-c-wall-chargers/)
 - [How to Connect an iPad Keyboard Case](https://portmotif.com/guides/connect-ipad-keyboard-case/)
@@ -87,7 +87,7 @@ Product images are concept renders. Confirm the exact variant and sample before 
 - [How to Tell Which iPad Model You Have](https://portmotif.com/guides/identify-ipad-model-case-compatibility/)
 - [Do iPhone 16 Cases Fit iPhone 17?](https://portmotif.com/guides/iphone-16-vs-17-case-fit/)
 - [What Is a Magnetic Phone Case?](https://portmotif.com/guides/magnetic-phone-cases/)
-- [How to Order Custom Charging Cables in Bulk](https://portmotif.com/guides/order-custom-charging-cables/)
+- [How to Specify Custom Charging Cables](https://portmotif.com/guides/order-custom-charging-cables/)
 - [TPU vs. PC Phone Cases for Private Label Orders](https://portmotif.com/guides/tpu-vs-pc-phone-cases/)
 - [Are All USB-C Cables the Same?](https://portmotif.com/guides/usb-c-cable-charging-and-data/)
 - [What Is a GaN Charger?](https://portmotif.com/guides/what-is-a-gan-charger/)
@@ -96,7 +96,7 @@ Product images are concept renders. Confirm the exact variant and sample before 
 
 ## Wireless chargers
 
-- [Wholesale Wireless Chargers](https://portmotif.com/wireless-chargers/)
+- [OEM Wireless Chargers](https://portmotif.com/wireless-chargers/)
 - [Custom Wireless Chargers with Logo](https://portmotif.com/wireless-chargers/custom-wireless-chargers/)
 - [Slim Wireless Charging Pad](https://portmotif.com/wireless-chargers/slim-wireless-charging-pad/)
 - [Magnetic Wireless Charger](https://portmotif.com/wireless-chargers/magnetic-wireless-charger/)
@@ -106,7 +106,7 @@ Product images are concept renders. Confirm the exact variant and sample before 
 
 ## Screen protectors
 
-- [Wholesale Screen Protectors](https://portmotif.com/screen-protectors/)
+- [Custom Screen Protectors](https://portmotif.com/screen-protectors/)
 - [Private Label Screen Protectors](https://portmotif.com/screen-protectors/private-label-screen-protectors/)
 - [Clear Tempered Glass Screen Protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/)
 - [Privacy Phone Screen Protector](https://portmotif.com/screen-protectors/privacy-phone-screen-protector/)
@@ -116,7 +116,7 @@ Product images are concept renders. Confirm the exact variant and sample before 
 
 ## Car chargers
 
-- [Wholesale Car Chargers](https://portmotif.com/car-chargers/)
+- [OEM Car Chargers](https://portmotif.com/car-chargers/)
 - [Custom Car Chargers with Logo](https://portmotif.com/car-chargers/custom-car-chargers/)
 - [20W Dual Port USB Car Charger](https://portmotif.com/car-chargers/dual-port-usb-car-charger/)
 - [Retractable USB-C Car Charger](https://portmotif.com/car-chargers/retractable-usb-c-car-charger/)
@@ -126,7 +126,7 @@ Product images are concept renders. Confirm the exact variant and sample before 
 
 ## Phone stands
 
-- [Wholesale Phone Stands](https://portmotif.com/phone-stands/)
+- [Custom Phone Stands](https://portmotif.com/phone-stands/)
 - [Custom Phone Stands with Logo](https://portmotif.com/phone-stands/custom-phone-stands/)
 - [Foldable Desk Phone Stand](https://portmotif.com/phone-stands/foldable-desk-phone-stand/)
 - [Magnetic Phone Ring Stand](https://portmotif.com/phone-stands/magnetic-phone-ring-stand/)

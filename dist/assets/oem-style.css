@@ -308,7 +308,7 @@
 #quote-form .terms-check input{width:18px;height:18px;min-height:18px;flex:none;margin:3px 0 0;accent-color:var(--blue)}
 #quote-form .terms-link{display:inline-block;margin:6px 0 0 29px;color:var(--blue-dark);font-size:.9rem;text-underline-offset:4px}
 
-/* Wholesale catalog and purchasing worksheets */
+/* OEM catalog and purchasing worksheets */
 .pf-directory,.pf-files{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;margin-bottom:24px}
 .sourcing-catalog .pf-directory h2{margin:0}
 .pf-directory a,.pf-files a,.pf-pdf a{display:inline-flex;align-items:center;min-height:42px;font-size:.94rem;line-height:1.5;color:#22555d;text-decoration:underline;text-underline-offset:4px;font-weight:650}
@@ -421,3 +421,13 @@
 }
 .pf-catalog + .pf-catalog{display:block;width:fit-content}
 .quote-catalog a{display:inline-block;color:#20555d;font-weight:650;text-decoration:underline;text-underline-offset:.2em;font-size:.94rem;padding:10px 0}
+
+.sourcing-copy .eyebrow{color:#20565d;margin:0 0 14px}
+.program-entry .other-projects{margin:20px 0 0;font-size:.94rem}
+.other-projects a{color:#20565d;font-weight:650;text-underline-offset:3px;margin-inline:6px}
+.pf-model .production-terms{font-size:.93rem;line-height:1.55;color:#294950;margin:18px 0 12px}
+#quote-form .project-brief{min-width:0;border:0;border-top:1px solid var(--line);padding:12px 0 0;margin:18px 0}
+#quote-form .project-brief legend{padding:0 14px 0 0;font-weight:700;color:var(--ink)}
+#quote-form .project-brief label{min-width:0}
+#quote-form .project-brief :is(input,select){box-sizing:border-box;min-width:0;min-height:46px}
+@media(max-width:660px){#quote-form .project-brief .two-grid{grid-template-columns:minmax(0,1fr)}}

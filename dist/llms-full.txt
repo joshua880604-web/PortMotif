@@ -1,29 +1,29 @@
-# PortMotif wholesale catalog and purchasing guide
+# PortMotif OEM catalog and purchasing guide
 
-> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories, screen protectors and phone stands.
+> PortMotif coordinates product selection, samples, packaging and made-to-order production for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories, screen protectors and phone stands.
 
-Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
+All products require production. PortMotif holds no finished inventory for immediate dispatch. Catalog models are references for specifications and project quotations. Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
 ## Buyer downloads
 
-- [Wholesale catalog with 40 spec sheets and three worksheets (PDF)](https://portmotif.com/assets/details/PortMotif-catalog.pdf)
+- [OEM catalog with 40 spec sheets and three worksheets (PDF)](https://portmotif.com/assets/details/PortMotif-catalog.pdf)
 - [OEM and packaging brief (PDF)](https://portmotif.com/assets/details/OEM-brief.pdf)
 - [Sample inspection record (PDF)](https://portmotif.com/assets/details/inspection-record.pdf)
 - [Compliance document review (PDF)](https://portmotif.com/assets/details/document-review.pdf)
 
 ## Company and purchasing
 
-### [Wholesale Cell Phone & Tablet Accessories](https://portmotif.com/)
+### [Made-to-Order Mobile Accessories](https://portmotif.com/)
 
-PortMotif helps brands and distributors order chargers, USB-C cables, phone cases and iPad accessories in bulk. Compare models, request samples and specify your packaging in one quote.
+All chargers, cables, cases and tablet accessories are made to order. We hold no finished stock. Send your specifications, quantities and target date for a production quote.
 
 - **Specifications** — List quantities by model. For a charger and cable bundle, specify both connector ends and the output you need.
 - **Customization and samples** — Share logo placement, colors and pack design. Ask for a sample of the exact configuration before approving a production run.
 - **Quality and documentation** — Specify the destination market and inspection criteria. We check which test reports and compliance documents cover the selected model.
 
-### [Wholesale accessory sourcing](https://portmotif.com/about/)
+### [Made-to-order accessory projects](https://portmotif.com/about/)
 
-PortMotif helps importers, wholesalers and private label brands plan mobile accessory orders from China.
+PortMotif works with procurement teams, equipment brands and system integrators on made-to-order mobile accessories. Every order requires production. We hold no finished stock.
 
 Suppose you need 100 charger kits, 20 spare cables and 40 phone cases. After reviewing the sample, your team changes the cable from 1 m to 2 m. Which parts of the order need another check?
 
@@ -90,7 +90,7 @@ Inspection arrangements depend on the order. Specify the provider, location, sam
 
 ### [OEM branding & custom packaging](https://portmotif.com/customization/)
 
-Send us a model, the quantity per version and a description of the finished pack. PortMotif checks the options for each product.
+Every order is made to your approved specifications. Share the model, quantity per version, artwork and packaging requirements.
 
 The OEM request form covers 40 models across eight categories. Example configurations include a logo on CH-003, a printed paper band on CB-003, a marked PS-004 stand with a retail carton and a boxed CH-003 plus CB-003 kit. Illustrations show design concepts. Verify the print area, method, fit and finish on a sample before ordering.
 
@@ -138,9 +138,9 @@ Send the revised file and mark the changed areas. Ask us to check any new setup 
 
 Send the destination market, intended claim and exact product version. Check the applicable documentation and permission to use the mark before approving the printed artwork. A concept image cannot establish coverage.
 
-### [Wholesale order process](https://portmotif.com/order-process/)
+### [From specification to shipment](https://portmotif.com/order-process/)
 
-Use these six steps to agree on a sample, check the invoice and decide what evidence you need before shipment. Your written order sets the terms for each purchase.
+Every order requires production. We hold no ready-to-ship inventory. Agree on the specification, sample requirements and production schedule in writing before placing your order.
 
 #### Define the order
 
@@ -152,9 +152,9 @@ Send one line per SKU and version. PortMotif reviews the quantities, specificati
 
 #### Approve a sample
 
-A stock unit can help you assess fit and function. A decorated sample shows the proposed print, finish and packaging.
+Agree on the sample specification, cost and preparation time. Check fit and function on the sample, then review the proposed finish, print and packaging before production.
 
-- **Sample costs** — Confirm availability, sample and setup charges, courier costs and dispatch timing before requesting a shipment. Ask whether a sample charge can be credited against a specific order.
+- **Sample costs** — Confirm sample preparation time, sample and setup charges, courier costs and dispatch timing before requesting a shipment. Ask whether a sample charge can be credited against a specific order.
 - **Artwork proof** — Mark the print area, dimensions and color reference. Review the model label and barcode on the intended package. A digital proof alone cannot establish material or fit.
 - **Approved version** — Record the sample ID, product version, artwork revision and approval date. Keep a reference unit or agreed photos and note which changes need another sample.
 
@@ -213,7 +213,19 @@ Check the invoice and packing list against the approved order. Confirm carton ma
 
 For a mixed shipment, compare waiting for all items with sending ready lines separately. Confirm charges and dates for each route.
 
-### [Wholesale buyer FAQ](https://portmotif.com/faq/)
+### [OEM procurement FAQ](https://portmotif.com/faq/)
+
+**Do you keep finished products in stock?**
+
+No. All products are made to order. The catalog shows reference designs. We confirm the specification, order minimum, sample terms and production lead time for each project.
+
+**What should an engineering or procurement team send for an RFQ?**
+
+Include the application, target device, drawing or specification revision, quantity per version, inspection criteria, destination and target date. Attach drawings and the bill of materials in your email app.
+
+**When does production start?**
+
+We agree on the production start date after confirming the specifications, any required sample approval and the order terms. Allow separate time for sampling, production, inspection and transport.
 
 #### Products & samples
 
@@ -229,7 +241,7 @@ Start with the destination plug, device and charging profile. Check the output o
 
 List the exact phone model or the iPad A-number. Check the camera opening, buttons and charging port on a fitted sample. For keyboard cases, specify the layout and connection type.
 
-**Can I request a sample before ordering in bulk?**
+**Can I request a sample before approving production?**
 
 Include the SKU, finish, delivery country and whether you need a standard or branded sample. We check the sample cost, preparation time and shipping options.
 
@@ -297,7 +309,7 @@ The quote page prepares an editable draft. Open your email app, review the recip
 
 **Are samples free for a custom order?**
 
-Ask for written confirmation of sample, artwork, setup and courier charges. Any credit toward a bulk order depends on the model, quantity and agreed conditions.
+Ask for written confirmation of sample, artwork, setup and courier charges. Any credit toward a production order depends on the model, quantity and agreed conditions.
 
 **Can I pay by bank transfer or letter of credit?**
 
@@ -317,19 +329,19 @@ Ask for the coverage period, start date, exclusions, claim process and freight r
 
 ### [Request a quote](https://portmotif.com/request-a-quote/)
 
-Prepare a wholesale request with product SKUs, quantities and packaging requirements.
+Request an OEM production quote with specifications, quantities, destination and target delivery date. Confirm sample costs, minimums and production timing.
 
 List the SKU, quantity per version, customization, destination and any sample or document requirements. To combine categories, select models and use Save in this tab. Review the saved list and add quantities. The quote tool prepares a draft. Send it from your email application to complete the inquiry.
 
 ### [Contact PortMotif](https://portmotif.com/contact/)
 
-Contact PortMotif in China about bulk accessory orders, private label packaging, samples, shipping or an existing purchase.
+Contact PortMotif in China about accessory production projects, private label packaging, samples, shipping or an existing purchase.
 
 Email [PortMotif](mailto:sales@hontan.com.cn). Review the draft and send it from your email application.
 
 ## Product categories
 
-### [Wholesale Phone Chargers](https://portmotif.com/phone-chargers/)
+### [OEM Phone Chargers](https://portmotif.com/phone-chargers/)
 
 Compare 20W to 100W models with US plug options for single-device and multiport use. Request pricing by model, quantity and pack type.
 
@@ -357,11 +369,11 @@ CH-001 has a US plug. The other five references list a US option. Confirm the pl
 
 Check the output table for the selected model and port combination. A maximum listed rating alone does not specify the power available at each port.
 
-**What should I include in a bulk charger request?**
+**What should I include in a charger RFQ?**
 
 List the destination market, plug, model, unit count, and target output. For a bundle, add the cable type, length, and packaging requirements.
 
-### [Bulk USB-C Cables](https://portmotif.com/usb-c-cables/)
+### [Custom USB-C Cables](https://portmotif.com/usb-c-cables/)
 
 Compare braided and retractable USB-C cables by connector, length, charging power and data rate. Specify quantities for each version in one request.
 
@@ -393,9 +405,9 @@ Check the rated cable power and the USB-C charging profiles supported by both th
 
 List each requested length, color, and quantity. We can check available configurations and minimums for the quote.
 
-### [Wholesale Phone Cases](https://portmotif.com/phone-cases/)
+### [OEM Phone Cases](https://portmotif.com/phone-cases/)
 
-Compare clear, magnetic, silicone, rugged and custom printed cases by phone model. Add a separate quantity and finish for each variant in your bulk request.
+Compare clear, magnetic, silicone, rugged and custom printed cases by phone model. Add a separate quantity and finish for each variant in your project request.
 
 **How do I choose between a clear TPU case and a clear magnetic case?**
 
@@ -425,7 +437,7 @@ Choose the case made for the exact device model. Housing dimensions and camera o
 
 Include artwork placement, the finish you need, and target packaging. We check the available options for the selected case variant.
 
-### [Wholesale Tablet Accessories](https://portmotif.com/tablet-accessories/)
+### [OEM Tablet Accessories](https://portmotif.com/tablet-accessories/)
 
 Match iPad folios, rugged cases, keyboard cases and active styluses to each device model. Group quantities by iPad generation and keyboard layout.
 
@@ -441,7 +453,7 @@ Measure the slot width, depth and cable clearance. Compare the outside dimension
 
 Include the numbering format, label size, placement and quantities by class. We check the method on the chosen surface and confirm setup charges before you approve a sample.
 
-**What should a school include in a bulk iPad case request?**
+**What should a school include in an iPad case request?**
 
 List device models, unit counts, asset label locations and charging cart clearances. If you need a specific drop rating, include the test requirement so we can check for a matching model and report.
 
@@ -459,9 +471,9 @@ Yes. Add the separate product codes and quantities on the quote page, and includ
 
 ## Custom orders and buyer programs
 
-### [Bulk iPhone Chargers](https://portmotif.com/phone-chargers/bulk-iphone-chargers/)
+### [USB-C Chargers for iPhone Projects](https://portmotif.com/phone-chargers/usb-c-chargers-for-iphone/)
 
-Choose a USB-C wall charger for your iPhone range, then add cables if you need complete sets. PortMotif coordinates samples, packaging and wholesale orders for mobile accessories.
+Choose a USB-C wall charger for your iPhone range, then add cables if you need complete sets. PortMotif coordinates samples, packaging and made-to-order production for mobile accessories.
 
 **Match the phone connector** — USB-C iPhones, including the iPhone 15 family, can use a USB-C to USB-C cable. A phone with a Lightning port needs a different device end. Keep those quantities separate and ask about sourcing before planning a mixed order.
 
@@ -473,7 +485,7 @@ Choose a USB-C wall charger for your iPhone range, then add cables if you need c
 
 These are third-party charger concepts for compatible devices. We do not represent them as Apple originals or claim Apple authorization.
 
-**Can we mix 20W and 30W models in a wholesale order?**
+**Can we include both 20W and 30W models in one project?**
 
 List quantities by adapter and box design. We check unit costs, sample charges, setup costs and minimums for each version.
 
@@ -591,7 +603,7 @@ Choose a printed case, branded packaging or both. For a giveaway, group orders b
 
 **Check the handout packs** — Fit the sample to the intended phone. Scan the barcode, check the printed model name and photograph the approved package with its revision number.
 
-**Can I request custom phone cases in bulk with several designs?**
+**Can I request several designs in one phone case production run?**
 
 List the quantity for each design and phone combination. We check whether runs can be combined and which setup charges apply to each artwork file.
 
@@ -631,7 +643,7 @@ Do not assume the shells match. Send the model number for each group. We check t
 
 Send the slot width, height and depth, the door clearance and the plug dimensions. Try a case with the school’s cable in the narrowest slot and close the door without bending the plug.
 
-**Can we order bulk iPad cases for different generations?**
+**Can we order iPad cases for different generations?**
 
 Yes. Add a line for each generation and case style. We check shell availability and minimum quantities for each combination.
 
@@ -667,7 +679,7 @@ Specify the countries, plug requirements, device mix and packed dimensions. The 
 
 The order minimums for the adapter, cable and packaging can differ. We check the proposed quantity against each component and the shared print run.
 
-**Can I approve the assembled kit before bulk production?**
+**Can I approve the assembled kit before series production?**
 
 Request a decorated sample with the proposed insert, label and retail sleeve. Confirm sample costs and timing, then record the accepted artwork revision and packing layout.
 
@@ -1205,7 +1217,7 @@ A flexible clear shell keeps the phone color visible. Select a separate mold for
 - Check all four corners reseat after removing and refitting the shell.
 - Press every covered button and test the widest cable plug in the kit.
 
-**How do I split a bulk order across iPhone models?**
+**How do I split a production order across iPhone models?**
 
 For example, list 150 iPhone 15 cases and 100 iPhone 16 cases on separate lines. Confirm the exact variant, mold, minimum quantity and barcode for each line. These quantities are illustrative.
 
@@ -1324,7 +1336,7 @@ Use PC-005 and list quantities by variant, logo position and packaging. PortMoti
 
 Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
-### [PC-006 · Custom Printed iPhone Cases in Bulk](https://portmotif.com/phone-cases/custom-printed-iphone-cases/)
+### [PC-006 · Custom Printed iPhone Cases](https://portmotif.com/phone-cases/custom-printed-iphone-cases/)
 
 Plan private label runs by phone model and artwork. This two-layer case carries the design on the hard outer shell and uses a soft inner liner.
 
@@ -1566,9 +1578,9 @@ Specify the destination market and required reports. We check the model number a
 
 ### [Product selection guides](https://portmotif.com/guides/)
 
-Compare specifications, check samples and prepare a bulk order by model.
+Compare specifications, check samples and prepare a production order by model.
 
-### [How to Buy Phone Cases in Bulk](https://portmotif.com/guides/buy-phone-cases-in-bulk/)
+### [How to Specify Phone Cases for Production](https://portmotif.com/guides/phone-case-production-specifications/)
 
 Build a quantity list by phone model, finish and packaging version. A total quantity alone leaves the supplier guessing how many shells and printed packs to price.
 
@@ -1660,7 +1672,7 @@ The cart and packaging illustrations are concepts. Dimensions in the example are
 
 ### [How to Choose USB-C Wall Chargers for Your Brand](https://portmotif.com/guides/choose-usb-c-wall-chargers/)
 
-Compare power profiles, shared output and packaging minimums before approving a bulk order. Download a checklist for your sample review.
+Compare power profiles, shared output and packaging minimums before approving a production order. Download a checklist for your sample review.
 
 #### Start with what plugs into each port
 
@@ -1681,7 +1693,7 @@ For programmable power supply (PPS), check the voltage range, current limit and 
 
 A laptop requiring 45W and a phone requiring 18W add up to 63W. A unit labeled 65W may still fail that requirement if the second port supplies only 12W when both are in use. Ask for the split before choosing a model.
 
-For a three-device desk, ask for the power split on the 100W multiport charger with all three ports occupied. For phone-only replenishment, compare 20W and 30W adapters for bulk iPhone orders and confirm whether a cable belongs in each pack.
+For a three-device desk, ask for the power split on the 100W multiport charger with all three ports occupied. For phone-only replenishment, compare 20W and 30W adapters for iPhone deployments and confirm whether a cable belongs in each pack.
 
 #### Set a separate quantity for each artwork file
 
@@ -1764,7 +1776,7 @@ For example, Apple specifies a 40W or higher adapter for its wired iPhone 17 fas
 
 Reference · [Apple’s wired fast-charge requirements](https://support.apple.com/en-us/102574)
 
-For iPhone charger orders in bulk, separate the adapter count from the cable count. Record the phone generation and connector for each line so the quotation covers older Lightning devices and newer USB-C devices correctly.
+For iPhone charger project requirements, separate the adapter count from the cable count. Record the phone generation and connector for each line so the quotation covers older Lightning devices and newer USB-C devices correctly.
 
 #### Compare two quotes for the same kit
 
@@ -1784,7 +1796,7 @@ The adapter still has a 20W ceiling. Check the cable specifications for connecto
 
 ### [How to Tell Which iPad Model You Have](https://portmotif.com/guides/identify-ipad-model-case-compatibility/)
 
-Use the iPad’s A-number to identify the device, then confirm which case, keyboard or stylus fits before ordering accessories in bulk.
+Use the iPad’s A-number to identify the device, then confirm which case, keyboard or stylus fits before ordering accessories.
 
 #### Find the iPad model number
 
@@ -1804,7 +1816,7 @@ Use the iPad’s A-number to identify the device, then confirm which case, keybo
 
 Remove the old case and measure the device’s height, width and depth in millimeters. Note any raised camera area separately. Check an actual sample for button clearance and room for the charging plug, particularly if your fleet uses bulky cable ends.
 
-#### What to include in a bulk inquiry
+#### What to include in a project RFQ
 
 List the iPad A-number, accessory SKU and quantity for each variant. Add color, keyboard layout or packaging requirements as applicable. If you plan to sell one accessory for multiple iPad models, confirm each A-number on the packaging list before approving it.
 
@@ -1834,7 +1846,7 @@ Apple lists the following body dimensions. These measurements apply to the base 
 
 Dimensions from Apple · [iPhone 16](https://support.apple.com/en-us/121029) and [iPhone 17](https://support.apple.com/en-us/125089)
 
-#### Check a case sample before placing a bulk order
+#### Check a case sample before placing a production order
 
 1. Fit the exact device to the sample. Press lightly along each edge and check that the lip seats evenly around all four corners.
 2. Check the camera opening and flash clearance. Try the buttons, Camera Control and the widest USB-C plug you intend to bundle.
@@ -1882,7 +1894,7 @@ Mark the print area on the case drawing and request a decorated sample. Check th
 
 Confirm shell dimensions and cutouts first. A shared ring position alone cannot establish fit.
 
-### [How to Order Custom Charging Cables in Bulk](https://portmotif.com/guides/order-custom-charging-cables/)
+### [How to Specify Custom Charging Cables](https://portmotif.com/guides/order-custom-charging-cables/)
 
 Specify both connectors, split quantities by length and review logo placement. Use the downloadable checklist to record sample results.
 
@@ -1936,7 +1948,7 @@ Use the same destination and shipping terms. Separate the cable, print setup, sa
 
 ### [TPU vs. PC Phone Cases for Private Label Orders](https://portmotif.com/guides/tpu-vs-pc-phone-cases/)
 
-Compare clear TPU, rigid polycarbonate and hybrid phone cases. Check print areas, fit and minimum quantities for each model before approving a bulk order.
+Compare clear TPU, rigid polycarbonate and hybrid phone cases. Check print areas, fit and minimum quantities for each model before approving a production order.
 
 #### Which part of the case needs to flex?
 
@@ -1985,7 +1997,7 @@ Illustrations show original design concepts. Use the actual mold drawing for dim
 
 ### [Are All USB-C Cables the Same?](https://portmotif.com/guides/usb-c-cable-charging-and-data/)
 
-USB-C cables share the same plug shape on the USB-C end. Check connector type at both ends, charging wattage and data speed when comparing cables for a bulk order.
+USB-C cables share the same plug shape on the USB-C end. Check connector type at both ends, charging wattage and data speed when comparing cables for a production order.
 
 #### Compare charging power and data speed
 
@@ -2007,7 +2019,7 @@ Connect a device with a known data port to a computer using the sample. Unlock t
 
 To check wattage, match the printed rating or model number to the specification for that length. A successful file transfer tells you nothing about the cable’s maximum current.
 
-#### What to include in a bulk inquiry
+#### What to include in a project RFQ
 
 List the SKU, target devices and charger ports, required wattage and data speed, cable length and quantity by variant. Include logo or packaging requirements when relevant. To approve a sample, check both charging and file transfer on the equipment your buyers will use.
 
@@ -2130,7 +2142,7 @@ USB-C identifies the connector. Confirm Power Delivery support and the offered p
 
 ## Wireless chargers
 
-- [Wholesale Wireless Chargers](https://portmotif.com/wireless-chargers/) — Compare bulk wireless chargers for welcome kits, office desks and branded gifts. Choose a charging format, check the power source and request samples by model.
+- [OEM Wireless Chargers](https://portmotif.com/wireless-chargers/) — Compare wireless charging pads, stands and multi-device stations for office and equipment kits. Check input power, device compatibility and sample requirements.
 - [Custom Wireless Chargers with Logo](https://portmotif.com/wireless-chargers/custom-wireless-chargers/) — Plan promotional wireless chargers for events, staff kits and client gifts. Compare logo placement, box inserts and sample checks before committing to a print run.
 - [Slim Wireless Charging Pad](https://portmotif.com/wireless-chargers/slim-wireless-charging-pad/) — A low-profile pad for welcome kits and hotel nightstands. The reference pad takes Micro-USB power. Specify a USB-C alternative separately. WC-001. Wireless output: Up to 10W (device dependent). Power input: Micro-USB. Input profiles: 5V/1A, 5V/2A or 9V/2A. Housing: ABS top and aluminum base. Size and weight: 98 × 98 × 6.5 mm, 63 g. Cable to quote: 1 m USB-A to Micro-USB. Request the input label and the test report for the exact connector version.
 - [Magnetic Wireless Charger](https://portmotif.com/wireless-chargers/magnetic-wireless-charger/) — A compact magnetic puck with a built-in USB-C cable for travel kits. Check alignment and holding strength with the exact phone and case. WC-002. Wireless output: Up to 15W (device dependent). Power input: Fixed USB-C lead. Input profiles: 5V/2A, 9V/2A or 12V/1.5A. Housing: ABS, folding zinc alloy ring on reverse. Size and weight: 60 mm diameter × 8 mm, 50 g. Cable length: 1 m, attached. Match the model and revision to the report. Ask for a listing ID before specifying a certification mark.
@@ -2140,7 +2152,7 @@ USB-C identifies the connector. Confirm Power Delivery support and the offered p
 
 ## Screen protectors
 
-- [Wholesale Screen Protectors](https://portmotif.com/screen-protectors/) — Compare bulk screen protectors for phones and tablets. Choose clear tempered glass, a privacy filter or a textured writing film, then request pricing by device model.
+- [Custom Screen Protectors](https://portmotif.com/screen-protectors/) — Specify tempered glass, privacy filters or textured films for phone and tablet deployments. Confirm the cut, finish and installation kit for each device.
 - [Private Label Screen Protectors](https://portmotif.com/screen-protectors/private-label-screen-protectors/) — Plan a private label screen protector range with model-specific labels, installation kits and retail packaging. Compare samples and print minimums across device sizes.
 - [Clear Tempered Glass Screen Protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/) — Borderless clear glass for phone repair counters and retail packs. Match the earpiece opening, corner radius and case clearance to each phone model. SP-001. Device: Phone. Finish: Clear. Construction: Tempered glass, no printed border. Edge profile: 2.5D polished edge. Speaker area: Verify opening or integrated mesh by model. Thickness: Request glass and total thickness separately. Request a dimensioned drawing for each phone and the glass and adhesive specifications.
 - [Privacy Phone Screen Protector](https://portmotif.com/screen-protectors/privacy-phone-screen-protector/) — A micro-louver layer limits side views on a phone. Compare front brightness and side visibility at the same screen settings before choosing a privacy version. SP-002. Device: Phone. Finish: Privacy. Filter: Micro-louver privacy layer. Edge profile: 2.5D polished edge. Viewing direction: Check portrait and landscape separately. Privacy angle: Confirm test method and measured range. Request a filter diagram, viewing-angle test conditions and device-specific unlock results.
@@ -2150,7 +2162,7 @@ USB-C identifies the connector. Confirm Power Delivery support and the offered p
 
 ## Car chargers
 
-- [Wholesale Car Chargers](https://portmotif.com/car-chargers/) — Compare wholesale USB car chargers for dealer kits, fleet vehicles and retail packs. Match the outlet rating, device mix and cable type before placing a bulk order.
+- [OEM Car Chargers](https://portmotif.com/car-chargers/) — Specify USB car chargers for fleet vehicles and installation kits. Match the input voltage, port layout and output per device to the vehicle and equipment.
 - [Custom Car Chargers with Logo](https://portmotif.com/car-chargers/custom-car-chargers/) — Plan custom car chargers for dealerships, fleet teams and promotional gifts. Compare logo areas, printed boxes and cable options before requesting a proof.
 - [20W Dual Port USB Car Charger](https://portmotif.com/car-chargers/dual-port-usb-car-charger/) — A compact USB-C and USB-A adapter for dealership handovers and rental cars. The USB-C port has a 20W single-device rating. Check the split for two phones. CC-001. Single output: 20W USB-C reference. Connections: 1C + 1A (C = USB-C, A = USB-A). Socket input: 12-24V DC. USB-C PD: 5V/3A, 9V/2.22A or 12V/1.67A. USB-A QC: 5V/3A, 9V/2A or 12V/1.5A. Both ports: Request a two-device output table. Size and weight: 67 × 25 × 25 mm, 25 g reference. Request a product drawing, shared output table and reports matching the selected model.
 - [Retractable USB-C Car Charger](https://portmotif.com/car-chargers/retractable-usb-c-car-charger/) — A retractable USB-C lead keeps a shared vehicle tidy. This design brief uses a 70 cm cable and two spare sockets. Confirm reel travel and output on a sample. CC-002. Single output: 60W lead reference. Connections: 1C + 1A + lead (C = USB-C, A = USB-A). Socket input: 12-24V DC reference. Built-in USB-C: 70 cm target, up to 20V/3A on the lead. Spare ports: USB-C and USB-A, 30W each when used alone. Shared output: 90W design target, confirm each combination. Availability: Subject to matching hardware and sample approval. Request a reel cycle report, dimensioned drawing and power table for the proposed version.
@@ -2160,7 +2172,7 @@ USB-C identifies the connector. Confirm Power Delivery support and the offered p
 
 ## Phone stands
 
-- [Wholesale Phone Stands](https://portmotif.com/phone-stands/) — Compare bulk phone stands for desks, phone cases and vehicle vents. Choose a mounting style and check device fit before requesting wholesale pricing.
+- [Custom Phone Stands](https://portmotif.com/phone-stands/) — Compare desk stands, magnetic rings and vehicle mounts for device deployments. Specify the device dimensions, weight and mounting requirements for your production run.
 - [Custom Phone Stands with Logo](https://portmotif.com/phone-stands/custom-phone-stands/) — Plan custom phone stands with your logo for events, welcome kits and retail bundles. Compare imprint locations, packaging and proof requirements across four designs.
 - [Foldable Desk Phone Stand](https://portmotif.com/phone-stands/foldable-desk-phone-stand/) — A compact folding stand for conference packs and desk kits. Check that the lower hooks hold the phone in its case and leave room for the charging plug. PS-001. Placement: Desk. Support: Folding cradle. Materials: ABS and PC with silicone contact pads. Tilt range: 0-100 degrees, reference design. Listed dimensions: 135 × 74 × 15 mm, confirm folded size. Fit check: Case thickness and lower hook depth. Request the folded drawing, cradle dimensions and hinge test conditions for the selected version.
 - [Magnetic Phone Ring Stand](https://portmotif.com/phone-stands/magnetic-phone-ring-stand/) — A removable magnetic ring that doubles as a phone grip and kickstand. Match the ring to the exact phone or case. The stand has no charging function. PS-002. Placement: Phone back. Support: Magnetic ring. Adjustment: 360-degree rotation, reference design. Attachment: Compatible magnetic back or case required. Ring size: Request inner and outer diameters. Holding force: Verify with the target case and phone weight. Ask for the magnet specification, retention test method and hinge cycle results on the matching case.

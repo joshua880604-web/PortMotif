@@ -82,7 +82,7 @@
   .catalog-media .photo { aspect-ratio: 4 / 2.7; }
 }
 
-/* Wholesale catalog and comparison */
+/* OEM catalog and comparison */
 .category-heading .lead{max-width:76ch}
 .section-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px;margin:20px 0 28px}
 .section-links a,#compare-models>a{font-size:.94rem;font-weight:680;color:var(--blue-dark);text-underline-offset:5px}

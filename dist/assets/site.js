@@ -94,7 +94,7 @@ if (form) {
 
   const params = new URLSearchParams(location.search);
   const projectNotes = new Map(Object.entries({
-    "iphone-bulk": "Bulk chargers for iPhone. Confirm target devices, plug, output profiles, sample terms and minimums. Quote adapters, cables and packing separately.",
+    "iphone-project": "USB-C chargers for iPhone projects. Confirm target devices, plug, output profiles, sample terms and minimums. Quote adapters, cables and packing separately.",
     "clear-cases": "Clear TPU cases. Confirm each mold and minimum quantity separately. Quote individual model labels.",
     "assortment": "Mixed accessory order. Please quote each item, kit assembly and packaging separately, with minimums by model.",
     "education": "School iPad cases. Please confirm model fit, sample terms, minimums by device and options for classroom labels.",
@@ -108,7 +108,7 @@ if (form) {
   if (params.get("terms") === "review") termsCheck.checked = true;
   const project = params.get("project");
   const brandingOptions = new Map(Object.entries({
-    "iphone-bulk": {"shared":"One box per set","separate":"Separate packs","sleeve":"Branded sleeve"},
+    "iphone-project": {"shared":"One box per set","separate":"Separate packs","sleeve":"Branded sleeve"},
     "education": {
         "school": "School logo",
         "asset": "Individual asset labels",
@@ -136,7 +136,7 @@ if (form) {
   const selected = choices && Object.hasOwn(choices, choice) ? choices[choice] : "";
   const examples = new Map(Object.entries({
   "clear": {"project":"clear-cases","rows":[["PC-002","iPhone 15",150],["PC-002","iPhone 16",100]],"note":"Please separate the two batches by model and check the barcode for each."},
-  "iphone": {"project":"iphone-bulk","rows":[["CH-001","US plug",220],["CB-003","1 m",200]],"note":"Pack 200 adapter and cable sets and 20 extra adapters separately."},
+  "iphone": {"project":"iphone-project","rows":[["CH-001","US plug",220],["CB-003","1 m",200]],"note":"Pack 200 adapter and cable sets and 20 extra adapters separately."},
   "cases": {
     "project": "private-label",
     "rows": [
@@ -468,14 +468,14 @@ if (form) {
   const packRequests = kitPack
     ? ["Shared two-piece box with a fitted insert", "Paper band around the coil, in the same box as the adapter"]
     : fromDetail && !isCustom ? [singlePack.get(packCode)] : [];
-  const projectForms = ['branded-cables','branded-chargers','education','iphone-bulk','private-label'];
+  const projectForms = ['branded-cables','branded-chargers','education','iphone-project','private-label'];
   const configured = projectForms.includes(project) && !useExample && params.get('configure') === '1';
   const field = key => (params.get(key) || '').replace(/[\u0000-\u001f\u007f]+/g,' ').trim().slice(0,60);
   const projectPack = configured && project === 'branded-cables'
     ? new Map([['sleeve','Printed paper sleeve'],['carton','Individual retail box'],['bulk','Bulk packing']]).get(params.get('wrap')) : '';
   const brief = [];
   if (configured && project === 'branded-cables' && field('braid')) brief.push('Requested braid color: ' + field('braid'));
-  if (configured && project === 'iphone-bulk' && field('device')) brief.push('Target devices: ' + field('device'));
+  if (configured && project === 'iphone-project' && field('device')) brief.push('Target devices: ' + field('device'));
   if (configured && params.get('sample') === '1') brief.push('Please quote sample costs and timing before the production order.');
   function requestedLine(sku, index) {
     let qty = useExample ? example.rows[index][2] : quantity;
@@ -528,6 +528,12 @@ if (form) {
   form.addEventListener("change", invalidateDraft);
   document.querySelector("#add-line").addEventListener("click", () => addLine().focus());
 
+  function projectDetails(data) {
+    return [["application","Application"],["revision","Part or drawing revision"],
+      ["stage","Project stage"],["target","Target delivery date"]]
+      .filter(([key]) => data.get(key)?.trim())
+      .map(([key, label]) => label + ": " + data.get(key).trim());
+  }
   form.addEventListener("submit", event => {
     event.preventDefault();
     const data = new FormData(form);
@@ -540,7 +546,7 @@ if (form) {
       return `- ${product} × ${quantity}${variant ? " — " + variant : ""}` + (packaging ? "\n  Packaging requested: " + packaging : "");
     });
     draft.value = [
-      "Wholesale quote request",
+      "Request for quotation - made-to-order production",
       ...(data.get("contact")?.trim() ? [`Name: ${data.get("contact").trim()}`] : []),
       `Company: ${data.get("company")}`,
       `Work email: ${data.get("email")}`,
@@ -550,7 +556,9 @@ if (form) {
       ...requests,
       "",
       "Specifications or packaging requirements",
-      data.get("requirements").trim() || "None specified",
+      ...projectDetails(data),
+      "Please confirm the minimum quantity, sample terms and production lead time for each version.",
+      ...(data.get("requirements").trim() ? [data.get("requirements").trim()] : []),
       ...(termsCheck.checked ? ["", "Please confirm in writing for each version:",
         "- Sample fees, freight, credit conditions and production lead time after approval.",
         "- Payment method, currency, fees and milestones.",
@@ -558,7 +566,7 @@ if (form) {
         "- Warranty start, exclusions, claim deadlines and return freight responsibility."] : []),
     ].join("\n");
     const recipient = form.dataset.quoteRecipient;
-    const subject = encodeURIComponent("PortMotif wholesale quote request");
+    const subject = encodeURIComponent("PortMotif OEM production RFQ");
     const prefix = `mailto:${recipient}?subject=${subject}`;
     const encoded = `${prefix}&body=${encodeURIComponent(draft.value.replace(/\n/g, "\r\n"))}`;
     const hasBody = encoded.length <= 1900;
@@ -616,7 +624,7 @@ if (form) {
   document.querySelector("#download-quote").addEventListener("click", () => {
     const file = new Blob([draft.value], {type:"text/plain;charset=utf-8"});
     const link = document.createElement("a");
-    link.download = "wholesale-quote-request.txt";
+    link.download = "production-rfq.txt";
     link.href = URL.createObjectURL(file);
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
