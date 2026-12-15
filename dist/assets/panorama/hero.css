@@ -1,0 +1,148 @@
+.pm-hero {--petrol:#174e55;--ink:#172932;background:#fff;border-bottom:1px solid #d9e1e3;color:var(--ink)}
+.pm-stage{display:grid;position:relative;isolation:isolate;background:#e4e5e7;touch-action:pan-y pinch-zoom;min-height:33.33334vw}
+.pm-slide{grid-area:1/1;display:flex;position:relative;align-items:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease-out,visibility 0s .35s}
+.pm-slide[data-active]{opacity:1;pointer-events:auto;visibility:visible;z-index:1;transition-delay:0s}
+.pm-slide picture,.pm-slide img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;user-select:none}
+.pm-copy{position:relative;padding-block:36px}
+.pm-copy .pm-title{font:800 clamp(32px,4.2vw,72px)/1.08 Manrope,sans-serif;letter-spacing:-.04em;color:var(--ink);margin:0;max-width:none}
+.pm-copy p{font-size:clamp(15px,1.23vw,19px);line-height:1.65;color:#3e4c56;font-weight:500;margin:1.15em 0 0;max-width:min(38vw,46ch)}
+.pm-actions{margin-top:clamp(20px,2vw,32px);display:flex;gap:clamp(18px,2vw,34px);align-items:center}
+.pm-actions a{font-size:clamp(14px,1.07vw,17px);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:48px;gap:12px;font-weight:750;line-height:1.25;transition:background .15s}
+.pm-actions .pm-action{background:var(--petrol);color:#fff;border-radius:5px;padding:14px 21px}
+.pm-actions .pm-action:hover{background:#10393e}
+.pm-actions svg{width:18px;height:18px;stroke-width:1.9}
+.pm-actions .pm-text{gap:7px;color:#193940}
+.pm-text:hover{text-decoration:underline;text-underline-offset:5px}
+.pm-inspection{--ink:#fff;background:#102426}
+.pm-inspection .pm-copy p,.pm-inspection .pm-text{color:#f3f8f8}
+.pm-inspection .pm-action{color:#143c42;background:white}
+.pm-inspection .pm-action:hover{background:#e1edef}
+.pm-bar:not([hidden]),.pm-choices,.pm-controls,.pm-bar button{display:flex;align-items:center}
+.pm-bar{justify-content:space-between;gap:18px}
+.pm-bar button{font:inherit;color:#4a5b63;cursor:pointer;justify-content:center;gap:12px;margin:0;background:transparent;border:0;padding:0;min-width:42px;min-height:44px}
+.pm-choices{align-self:stretch;flex:1;max-width:865px}
+.pm-choices button{position:relative;flex:1;justify-content:flex-start;min-height:clamp(70px,5.6vw,88px);font-weight:700;font-size:clamp(14px,1.13vw,17px);letter-spacing:-.01em}
+.pm-choices button:before{content:"";position:absolute;top:0;height:3px;left:0;right:15%;background:transparent}
+.pm-choices button[aria-pressed=true]:before{background:#21636a}
+.pm-choices button:is([aria-pressed=true],:hover){color:#14545c}
+.pm-choices button svg{width:25px;height:25px;stroke-width:1.6}
+.pm-choices button[aria-pressed=false] svg{color:#64777c}
+.pm-controls{gap:3px}
+.pm-controls button{width:44px;border-radius:50%;color:#23494e}
+.pm-controls button:hover{background:#edf3f4}
+.pm-controls svg{width:21px;height:21px}
+.pm-pause svg{width:18px;height:18px}
+.pm-pause[data-stopped] svg:first-child,.pm-pause:not([data-stopped]) svg:last-child{display:none}
+.pm-count{font-size:.91rem;letter-spacing:.045em;margin-right:19px;color:#53646b;font-variant-numeric:tabular-nums;word-spacing:4px}
+.pm-count b{color:var(--ink);font-weight:800}
+.pm-notice{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.pm-hero :focus-visible{outline:3px solid #226774;outline-offset:1px}
+.pm-inspection a:focus-visible{outline-color:white}
+@media(max-width:1100px){
+ .pm-copy{padding-block:28px}
+ .pm-choices button{gap:8px}
+ .pm-choices button svg{width:21px}
+ .pm-count{margin-right:8px}
+ .pm-actions a{min-height:44px;font-size:14px}
+ .pm-actions .pm-action{padding:12px 15px}
+ .pm-actions{gap:15px}
+}
+@media(min-width:701px) and (max-width:920px){
+ .pm-stage{min-height:310px}
+ .pm-slide img{object-position:55% center}
+ .pm-production img{object-position:70% center}
+ .pm-actions .pm-text{display:none}
+ .pm-copy p{font-size:14px;line-height:1.5;max-width:39vw;margin-top:12px}
+ .pm-copy .pm-title{font-size:4.1vw}
+ .pm-choices button{font-size:13px;min-height:64px}
+ .pm-count{display:none}
+ .pm-choices button svg{width:18px}
+}
+@media(max-width:700px){
+ .pm-stage{min-height:max(520px,calc(305px + 68vw))}
+ .pm-slide{align-items:flex-start}
+ .pm-slide img{object-position:center bottom}
+ .pm-copy{padding-top:clamp(29px,8.4vw,49px);text-align:center}
+ .pm-copy .pm-title{font-size:clamp(28px,9.25vw,47px);line-height:1.1}
+ .pm-copy p{font-size:clamp(14px,3.8vw,17px);max-width:42ch;line-height:1.5;margin:14px auto 0}
+ .pm-actions{margin-top:18px;justify-content:center}
+ .pm-actions .pm-action{min-height:45px;padding:12px 18px;gap:10px}
+ .pm-text{display:none!important}
+ .pm-choices button[aria-pressed=false],.pm-count{display:none}
+ .pm-choices button{min-height:63px;font-size:14px;white-space:nowrap;gap:8px}
+ .pm-choices button:before{right:0}
+ .pm-choices{max-width:180px}
+ .pm-controls{gap:0;margin-right:-8px}
+ .pm-bar{gap:5px}
+}
+@media(max-width:363px){.pm-choices button{font-size:13px}.pm-choices button svg{display:none}.pm-controls button{width:42px}.pm-stage{min-height:490px}}
+@media(prefers-reduced-motion:reduce){.pm-slide,.pm-actions a{transition:none}}
+.pm-copy p{text-wrap:balance}
+@media(min-width:1500px){
+ .pm-copy{width:max(1200px,68vw)}
+ .pm-copy .pm-title{font-size:clamp(60px,3.28vw,85px)}
+}
+@media(min-width:701px) and (max-width:920px){
+ .pm-stage{min-height:max(270px,35.5vw)}
+ .pm-production img,.pm-packaging img{object-position:90% center}
+ .pm-copy{padding-block:20px}
+ .pm-copy p{max-width:36vw}
+ .pm-copy .pm-title{font-size:3.97vw}
+}
+@media(min-width:701px) and (max-width:750px){.pm-copy p{font-size:13.5px;max-width:37vw}}
+@media (min-width:701px) {
+ .pm-stage{min-height:39vw}
+ .pm-slide img{object-position:100% center}
+ .pm-slide .pm-copy{width:90vw;padding-block:22px}
+ .pm-slide .pm-title{font-size:3.26vw;line-height:1.105}
+ .pm-slide .pm-copy p{font-size:clamp(14px,1.18vw,22px);line-height:1.55;max-width:29vw;text-wrap:pretty}
+ .pm-production .pm-copy p{max-width:25.5vw;text-wrap:balance}
+ .pm-production .pm-actions{margin-top:clamp(18px,1.65vw,32px)}
+ .pm-actions .pm-action{min-height:46px;padding:13px 18px}
+ .pm-actions .pm-text{display:none}
+}
+@media (min-width:701px) and (max-width:1000px) {
+ .pm-slide .pm-copy{width:93vw;padding-block:12px}
+ .pm-slide .pm-title{font-size:3.46vw}
+ .pm-slide .pm-actions{margin-top:15px}
+ .pm-slide .pm-copy p{font-size:clamp(13px,1.58vw,14.5px);line-height:1.45;margin-top:12px;max-width:28vw}
+ .pm-slide .pm-actions .pm-action{gap:6px;min-height:42px;padding:11px 13px;font-size:13px}
+ .pm-slide .pm-actions .pm-action svg{width:16px}
+}
+@media (min-width:1550px){
+ .pm-slide .pm-actions .pm-text{display:inline-flex}
+}
+@media (min-width:701px) and (max-width:760px) {
+ .pm-actions .pm-action svg {display:none}
+}
+@media (max-width:700px){
+ .pm-stage {min-height:0}
+ .pm-production .pm-copy {padding-top:clamp(21px,6.2vw,37px);padding-bottom:calc(98vw + 20px)}
+ .pm-production .pm-title {font-size:clamp(27px,8.7vw,43px)}
+ .pm-production .pm-copy p {font-size:clamp(14px,3.7vw,17px);line-height:1.45;margin:10px auto 0}
+ .pm-production .pm-actions {margin-top:14px}
+ .pm-slide picture {background:#dad9de;overflow:hidden}
+ .pm-production picture{background:#dad8e4}
+ .pm-inspection picture{background:#061e23}
+ .pm-slide img{top:auto;max-height:150vw;mask-image:linear-gradient(to bottom, transparent, black 13%)}
+}
+@media(min-width:701px){
+ .pm-choices{max-width:928px;gap:12px}
+ .pm-choices button{white-space:nowrap}
+ .pm-choices button::before{right:6%}
+ .pm-choices button svg{flex:none}
+ .pm-assembly .pm-copy p{max-width:28vw;text-wrap:pretty}
+}
+@media(min-width:701px) and (max-width:940px){
+ .pm-choices{gap:8px}
+ .pm-choices button{font-size:clamp(12px,1.7vw,14px)}
+ .pm-choices button svg{display:none}
+ .pm-count{display:none}
+}
+@media(max-width:700px){
+ .pm-assembly picture{background:#dce5ef}
+ .pm-assembly .pm-copy{padding-top:clamp(22px,6vw,36px)}
+ .pm-assembly .pm-title{font-size:clamp(28px,8.7vw,43px)}
+ .pm-assembly .pm-copy p{font-size:clamp(14px,3.7vw,17px);line-height:1.45;margin:10px auto 0}
+ .pm-assembly .pm-actions{margin-top:14px}
+}
