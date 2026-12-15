@@ -412,3 +412,12 @@
 .sourcing-cards .product-files strong{margin-right:auto}
 @media(max-width:860px){.sourcing-cards .product-files{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}}
 [data-oem-ui] .pf-large[href^="/assets/details/ps00"] img{object-fit:contain;padding:14px 20px 42px}
+
+/* Keep the full range first, followed by individual category files. */
+.sourcing-cards .product-files a:first-of-type{font-weight:750}
+@media(max-width:980px){
+ .sourcing-cards .product-files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+ .sourcing-cards .product-files a:first-of-type{grid-column:1/-1;border-bottom:1px solid var(--line);margin-bottom:4px}
+}
+.pf-catalog + .pf-catalog{display:block;width:fit-content}
+.quote-catalog a{display:inline-block;color:#20555d;font-weight:650;text-decoration:underline;text-underline-offset:.2em;font-size:.94rem;padding:10px 0}
