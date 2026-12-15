@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "include": [
+    "/guides/buy-phone-cases-in-bulk",
+    "/guides/buy-phone-cases-in-bulk/",
+    "/phone-chargers/bulk-iphone-chargers",
+    "/phone-chargers/bulk-iphone-chargers/"
+  ],
+  "exclude": []
+}
