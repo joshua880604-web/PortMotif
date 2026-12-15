@@ -103,3 +103,52 @@
 .print-control .link-label{display:inline-block;margin-top:16px}
 .brief [data-case-count]{padding:12px 14px;border-left:3px solid var(--blue);color:var(--blue-dark);background:#edf4f4}
 @media(max-width:800px){.print-control{grid-template-columns:1fr}}
+
+/* Editable private label examples */
+#branding-examples{scroll-margin-top:84px}
+.custom-intro{grid-template-areas:"title pictures" "options pictures";grid-template-rows:auto auto;row-gap:22px;align-items:stretch}
+.oem-title{grid-area:title;align-self:end}
+.oem-showcase{grid-area:pictures;align-self:center;justify-self:center;max-width:548px;width:100%}
+.oem-showcase [data-full-image]{display:block}
+.oem-choice-info{grid-area:options;align-self:start;border-top:1px solid var(--line);padding-top:18px}
+.oem-choice-info h2{font-size:clamp(1.2rem,1.6vw,1.45rem);margin:6px 0 8px}
+.oem-ref{color:var(--blue);font-size:.83rem;font-weight:700;letter-spacing:.02em}
+.oem-choice-info .actions{margin-top:20px;flex-flow:row wrap;gap:12px 21px;align-items:center}
+.oem-choice-info .button{cursor:pointer}
+.oem-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+.oem-choices button,.scope-picker button{color:var(--ink);background:white;font:inherit;font-size:.9rem;font-weight:650;cursor:pointer;border:1px solid var(--line);border-radius:6px;min-height:44px;line-height:1.35}
+.oem-choices button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:6px 3px 8px}
+.oem-choices button img{max-width:72px;border-radius:3px}
+.oem-choices [aria-pressed="true"],.scope-picker [aria-pressed="true"]{color:var(--blue-dark);border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue);background:#eff5f5}
+.oem-choices button:hover,.scope-picker button:hover{border-color:var(--blue)}
+.scope-picker{display:flex;gap:10px;margin-top:24px}
+.scope-picker button{padding:10px 16px}
+.scope-picker+.scope-table{margin-top:16px}
+.applied-concept{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:.93rem;line-height:1.5;background:#edf4f4;border-left:3px solid var(--blue);padding:8px 14px;color:var(--blue-dark)}
+.applied-concept button{min-height:44px}
+.custom-center .pf-files{margin-top:0}
+.custom-center .pf-files p a{display:inline}
+@media(max-width:1000px){
+ .oem-choices{gap:6px}
+ .oem-choices button{font-size:.8rem}
+}
+@media(max-width:800px){
+ .custom-intro{grid-template-areas:"title" "pictures" "options";gap:20px}
+ .custom-intro .oem-showcase{max-width:480px}
+ .oem-choice-info{border:0;padding:0}
+ .oem-choice-info .actions{margin-top:16px;gap:10px 16px}
+ .oem-choice-info .actions a{display:flex;align-items:center;min-height:44px}
+ .scope-picker button{flex:1;padding:8px 10px}
+}
+@media(max-width:480px){
+ .custom-intro{padding-top:25px;gap:16px}
+ .custom-intro h1{font-size:clamp(1.75rem,8.4vw,2.12rem)}
+ .custom-intro .lead,.oem-choice-info p{font-size:1rem;line-height:1.5}
+ .oem-choices button{font-size:clamp(.73rem,3.3vw,.87rem)}
+ .oem-choices button img{width:86%}
+ .oem-choice-info .actions .button{padding-inline:14px;font-size:.92rem}
+ .oem-choice-info .actions a{font-size:.9rem}
+}
+.brief textarea{font-size:1rem;line-height:1.45;resize:vertical;min-height:69px;margin-top:6px}
+.reference [data-cable-links]{border-top:1px solid var(--line);padding-top:16px}
+@media(min-width:801px) and (min-height:830px){.brief-layout .reference{position:sticky;top:95px}}

@@ -92,6 +92,8 @@ Inspection arrangements depend on the order. Specify the provider, location, sam
 
 Send us a model, the quantity per version and a description of the finished pack. PortMotif checks the options for each product.
 
+The OEM request form covers 40 models across eight categories. Example configurations include a logo on CH-003, a printed paper band on CB-003, a marked PS-004 stand with a retail carton and a boxed CH-003 plus CB-003 kit. Illustrations show design concepts. Verify the print area, method, fit and finish on a sample before ordering.
+
 Include the artwork revision, packs per carton and any print proof or packed sample photo requirements. For a kit, count the finished pack once.
 
 | Product | Details to specify | Sample check |
