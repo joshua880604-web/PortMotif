@@ -1,0 +1,44 @@
+/* Keep each chosen model and its ordering fields together. */
+.rfq-hint{font-size:.93rem;line-height:1.55;color:#485a62;margin:6px 0 14px}
+#quote-form .quote-line{padding-block:19px 14px;grid-template-columns:minmax(0,1fr) 118px 44px;column-gap:14px}
+#quote-form .rfq-model{grid-column:1/-1;display:flex;align-items:center;gap:16px;min-width:0}
+#quote-form .rfq-model div{min-width:0;flex:1}
+#quote-form .rfq-model img{width:82px;height:auto;aspect-ratio:4/3;object-fit:contain;background:white;border-radius:5px}
+.rfq-model strong,.rfq-model a{font-size:.96rem;line-height:1.45;overflow-wrap:anywhere}
+.rfq-model strong{display:block;font-weight:680;color:var(--ink)}
+.rfq-model a,.rfq-model button,#print-request{display:inline-flex;align-items:center;min-height:44px;color:var(--blue-dark);text-decoration:underline;text-underline-offset:4px;font-weight:620;font-size:.93rem;cursor:pointer}
+.rfq-model a{font-size:.88rem;min-height:36px}
+#review-hint{border-left:3px solid var(--blue);background:#edf3f3;padding:12px 15px;color:var(--blue-dark)}
+#quote-form .rfq-model[hidden],#review-hint[hidden],.rfq-paper{display:none}
+#quote-form input,#quote-form select,#quote-form button,#quote-text{scroll-margin-block:96px 32px}
+#quote-form .remove-line,#add-line{min-height:44px}
+#quote-result .actions{flex-wrap:wrap;gap:10px}
+#quote-result #open-quote-email.secondary{order:1}
+#quote-result [data-draft-file]{margin-right:20px}
+#quote-result .button{white-space:normal;line-height:1.4}
+@media(max-width:620px){
+ #quote-form .quote-line{grid-template-columns:minmax(0,1fr) 44px;gap:10px}
+ #quote-form .quote-line>label:first-of-type{grid-column:1/-1}
+ #quote-form .rfq-model{display:grid;grid-template-columns:68px minmax(0,1fr);gap:0 12px;align-items:start}
+ #quote-form .rfq-model img{width:68px}
+ .rfq-model .add-variant{grid-column:2;justify-self:start;text-align:left;padding:0}
+ .rfq-model a{min-height:44px}
+ #quote-form .button,#quote-result .actions .button{width:100%;min-height:48px;text-align:center;justify-content:center}
+ #quote-result textarea{font-size:1rem}
+}
+@media print{
+ body.print-rfq{background:white!important;margin:0;color:#202b30;font:11pt/1.5 Arial,sans-serif}
+ body.print-rfq>*:not(.rfq-paper){display:none!important}
+ body.print-rfq>.rfq-paper{display:block!important;max-width:100%;overflow-wrap:anywhere}
+ .rfq-paper header{display:flex;justify-content:space-between;border-bottom:2px solid #315b62;padding-bottom:10pt;align-items:baseline}
+ .rfq-paper strong{color:#21494f;font-size:15pt}
+ .rfq-paper h2{font-size:21pt;margin:19pt 0 7pt}
+ .rfq-paper table{width:100%;border-collapse:collapse;table-layout:fixed;margin:20pt 0}
+ .rfq-paper thead{display:table-header-group}
+ .rfq-paper tr{break-inside:avoid}
+ .rfq-paper td,.rfq-paper th{padding:8pt 4pt;text-align:left;vertical-align:top;white-space:pre-wrap;border-bottom:1px solid #c9d1d2;font:inherit}
+ .rfq-paper th{font-weight:bold;border-top:1px solid #c9d1d2}
+ .rfq-paper :is(th,td):last-child{width:16%;text-align:right}
+ .paper-notes{white-space:pre-wrap}
+ .rfq-paper p{border-top:1px solid #c9d1d2;margin-top:20pt;padding-top:10pt;font-size:9.5pt}
+}

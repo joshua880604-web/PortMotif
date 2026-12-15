@@ -1,0 +1,36 @@
+.purchase-guide{overflow-wrap:anywhere}
+.purchase-guide .section-heading{display:block}
+.purchase-guide .section-heading .lead{max-width:68ch}
+.purchase-guide p{line-height:1.66}
+.purchase-guide figure{margin:24px 0}
+.purchase-guide figure img{width:100%;height:auto;display:block;object-fit:contain;border-radius:6px}
+.purchase-guide figcaption{color:var(--muted);font-size:.91rem;margin-top:10px;line-height:1.5}
+.purchase-guide .proof-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.purchase-guide .proof-pair figure{margin-bottom:8px}
+.purchase-guide table{table-layout:fixed}
+.purchase-guide thead{color:var(--blue-dark)}
+.sample-sheet{margin:30px 0 18px;background:white;padding:clamp(16px,3vw,28px);border:1px solid var(--line);border-radius:6px}
+.sample-sheet h2{margin:0 0 8px}
+.sample-sheet p{color:var(--muted);font-size:.95rem}
+.sample-sheet label{display:block;line-height:1.48;margin:16px 0}
+.sample-sheet label.check{display:flex;align-items:flex-start;gap:14px;padding:14px 0;margin:0;border-top:1px solid var(--line);font-weight:500;cursor:pointer}
+.sample-sheet label.check:has(:checked){color:var(--blue-dark)}
+.sample-sheet input[type=checkbox]{width:20px;height:20px;flex:none;margin:2px 0;accent-color:var(--blue);cursor:pointer}
+.sample-sheet :is(textarea,input[type=text]){font-size:1rem;max-width:100%}
+.sample-sheet textarea{resize:vertical;min-height:80px}
+.sample-sheet [data-actions]:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}
+.sample-sheet [role=status]{font-weight:650;color:var(--blue-dark);margin-right:auto}
+.sample-sheet button{cursor:pointer;min-height:44px;margin:0!important}
+.sample-sheet [data-clear]{background:none;padding:4px 0;border:0;color:var(--blue-dark);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:540px){
+.purchase-guide .proof-pair{grid-template-columns:1fr;gap:0}
+.purchase-guide .proof-pair figure{margin:18px 0 0}
+.purchase-guide .article-product a.button,.sample-sheet .button{width:100%;white-space:normal;text-align:center}
+.purchase-guide :is(th,td){padding:10px 8px}
+}
+@media print{
+.site-header,.footer,.sample-sheet [data-actions],.article-product,.purchase-guide .back{display:none!important}
+.sample-sheet,table,figure{break-inside:avoid}
+.purchase-guide{width:100%}
+}
+.sample-sheet{scroll-margin-top:110px}

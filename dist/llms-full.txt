@@ -1,0 +1,2127 @@
+# Port & Form wholesale catalog and purchasing guide
+
+> Port & Form is a China-based trading company. It coordinates wholesale orders for phone chargers, USB-C cables, phone cases and tablet accessories with partner factories.
+
+Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
+
+## Buyer downloads
+
+- [Wholesale catalog with 24 spec sheets and three worksheets (PDF)](https://portmotif.com/assets/details/Port-and-Form-catalog.pdf)
+- [OEM and packaging brief (PDF)](https://portmotif.com/assets/details/OEM-brief.pdf)
+- [Sample inspection record (PDF)](https://portmotif.com/assets/details/inspection-record.pdf)
+- [Compliance document review (PDF)](https://portmotif.com/assets/details/document-review.pdf)
+
+## Company and purchasing
+
+### [Wholesale Cell Phone & Tablet Accessories](https://portmotif.com/)
+
+Port & Form is a trading company in China. We work with partner factories to source chargers, USB-C cables, phone cases and iPad accessories for brands and distributors.
+
+- **Specifications** — List quantities by model. For a charger and cable bundle, specify both connector ends and the output you need.
+- **Customization and samples** — Share logo placement, colors and pack design. Ask for a sample of the exact configuration before approving a production run.
+- **Quality and documentation** — Specify the destination market and inspection criteria. We check which test reports and compliance documents cover the selected model.
+
+### [Wholesale accessory sourcing](https://portmotif.com/about/)
+
+Port & Form is a China-based trading company serving importers, wholesalers and private label brands.
+
+Suppose you need 100 charger kits, 20 spare cables and 40 phone cases. After reviewing the sample, your team changes the cable from 1 m to 2 m. Which parts of the order need another check?
+
+- **Your purchasing team** — Set target specifications, quantities by version and the destination market. Approve the sample, packaging proof and any agreed changes.
+- **Port & Form** — We turn the request into separate order lines, ask the relevant factories about feasibility and flag differences in minimums, timing or available documentation.
+- **Partner factories** — Each factory confirms its production options and sample terms. The selected factory makes the goods to the agreed specification and provides the records available for that version.
+- **Order lines** — Tell us whether the change applies to all 120 cables or only the 100 going into kits. We ask the cable factory to check the rating, price, minimum and ready date for the new length.
+- **Sample and print** — A longer coil may need a deeper insert. We ask the packing partner to check the fit with the charger in place. Your team reviews the revised cable, box dimensions and length printed on the sleeve.
+- **Shipment** — Ask for revised carton measurements and a new freight estimate. If the phone cases are ready first, compare sending them separately with waiting for the kits.
+
+### [Coordinating a mixed accessory order](https://portmotif.com/manufacturing-partners/)
+
+One purchase request can include goods from several factories. Port & Form checks each item separately, then brings the sample, packaging and delivery requirements together.
+
+- **Model & factory fit** — We check the requested configuration with a partner factory. A 65W charger, for example, needs a matching plug and an output table for the intended devices. A case needs a mold for the exact phone.
+- **Minimums & pricing** — Ask for separate figures for each model, color, artwork revision and package. Shared packaging may have a different minimum from the items inside it.
+- **Samples & changes** — Agree which sample and artwork revision will be used for production. If a component changes, compare its fit, performance and document coverage before authorizing the change.
+- **Production timing** — Identify when the lead time starts. Confirm the slowest component, packaging availability and assembly time before agreeing on a finished-kit date.
+- **Factory readiness** — Request a ready date and packing details for each line. Ask whether combining items at one packing location adds handling time or cost.
+- **Shipment options** — Compare holding the full order for one shipment with releasing ready lines separately. Confirm the trade term, named place and forwarder before comparing freight costs.
+- **Handover checks** — Match carton labels, quantities and pack contents to the approved order. Confirm which packing list, invoice and product documents are needed before collection.
+
+**Can a single order combine factory minimums?**
+
+List each model and print run separately. Each factory confirms its own minimums. We can check whether a common sleeve or label would let you group some packaging quantities.
+
+**Can we review the proposed factory before production?**
+
+Specify any factory profile, audit or approval requirements at the quotation stage. We check what information the partner can provide and which site and products it covers.
+
+**Can I request an independent inspection?**
+
+Include the inspection provider, stage, sampling plan and report requirements. Access, timing and charges need agreement with the factory and the inspection provider before booking.
+
+### [Quality checks for mobile accessories](https://portmotif.com/quality-control/)
+
+Start with the exact model, the approved sample and a written list of checks. Port & Form coordinates the requirements with the partner factory. Agree on who performs the inspection, how many units to check and what results you need before placing the order.
+
+Use the model checklist to record sample IDs, findings and follow-up decisions. A downloaded checklist records buyer observations only. Factory evidence and approval are separate.
+
+- **Before production** — Record the model and version, approved sample ID, artwork revision and any agreed tolerances. Identify defects that would prevent acceptance.
+- **During production** — If an in-process check is needed, agree on the stage and evidence. Ask the factory to flag material, component or print changes for review against the approved sample.
+- **Before dispatch** — Confirm lot size, sampling method, inspection responsibility and reporting format. Compare product labels, pack contents, carton counts and destination markings with the purchase order.
+- **If a check fails** — Record the affected lot, defect and quantity with photos or measurements. Agree on corrective action, any reinspection and who can authorize release before shipment.
+- **Label mismatch** — The approved sleeve says 2 m but the cable measures 1 m. Record how the length was measured and photograph the product beside its label. Request a count of affected packs and a corrected sample.
+- **Changed hardware** — If the factory proposes a different charger housing or port layout, request the revised model number, output table and report coverage. Recheck the insert and printed markings before accepting the change.
+- **Fit issue** — If a case obstructs a button, record the exact phone variant or iPad A-number. Ask for the mold reference and a replacement sample tested on the same device.
+
+**Does the report cover this exact model?**
+
+Compare the manufacturer, model identifier, variant list, plug, label and ratings with the proposed specification. Ask for a written explanation if an internal SKU differs from the factory model number.
+
+**What if a listing mentions a test or material?**
+
+Request the underlying record and review the date, test method, sample identity and results. A wattage, material description or magnetic attachment in the catalog does not establish certified performance.
+
+**Can one report cover an entire accessory kit?**
+
+Check the scope for each item and the finished configuration. For a charger and cable pack, an adapter report alone does not verify the cable rating or the claims printed on a shared sleeve.
+
+**Are third-party inspections included?**
+
+Inspection arrangements depend on the order. Specify the provider, location, sampling requirements and required report so access, scope, timing and fees can be confirmed separately.
+
+### [OEM branding & custom packaging](https://portmotif.com/customization/)
+
+Send us a model, the quantity per version and a description of the finished pack. Port & Form checks the options with the partner factory for each product.
+
+Include the artwork revision, packs per carton and any print proof or packed sample photo requirements. For a kit, count the finished pack once.
+
+| Product | Details for the factory | Sample check |
+| --- | --- | --- |
+| Chargers | Plug, output profiles, preferred logo position and label language. Reserve room for the required electrical markings. | Check the print position against the rating label and test the power profile with the intended device. |
+| USB-C cables | Connector ends, wattage, data speed, braid color, length and whether the logo goes on the housing or cable tie. | Check logo legibility at actual size. Verify the cable rating for the selected length before printing the sleeve. |
+| Phone cases | Phone variant, shell finish, color reference and logo dimensions. Mark camera clearance on your artwork. | Compare a proof for each mold with your color reference. Check how the design meets the camera opening and rim. |
+| Tablet accessories | Device A-number, cover material, keyboard layout and any asset label or logo position. | Fit the named tablet and scan the asset label. Check that the handle clears the charging cart. |
+
+- Confirm the quantity split. Ask for separate minimum order quantities (MOQ) for the base product, each finish and each print run.
+- Review artwork and cost. Check the printable area, sample charge, setup fees and estimated timing before requesting a branded sample.
+- Approve the sample. Check fit, function, finish and printed labels against the agreed specification. Record the accepted revision for the production order.
+
+- **Printed sleeve** — Provide the packed dimensions and visible front panel. Check the fold lines and leave the barcode clear of the seam.
+- **Retail box** — Confirm the insert holds the sample in place with the plug and cable inside. Check the model label and scan the printed barcode.
+- **Multi-item kit** — List the number of units of each item per kit. Identify any spare parts that need separate packs and ask for assembly costs.
+- **Artwork file** — Give each proof a revision, a SKU and a date. Mark the logo width, the print area and any surfaces that must stay clear.
+- **Finished pack** — Close the box with the actual plug and cable inside. Check for pressure on the plug, movement in the insert and a barcode that scans after sealing.
+- **Repeat order** — Compare the new proof with the approved revision. If a plug, cable length or insert changes, check the fit and printed specifications again.
+
+**Can I start with packaging only?**
+
+Yes. Choose packaging only in the brief and specify a printed sleeve, box or label. If you want a comparison, ask for separate prices for a standard product and a decorated version.
+
+**What artwork should I send for a logo sample?**
+
+Start with the desired position and width in millimeters. After the printable area is confirmed, attach vector artwork with outlined fonts and a color reference to your email. Include a revision date so the proof and production file can be matched.
+
+**How should I specify a custom color?**
+
+Give a color code or a named physical swatch for each material. A silicone case, braided cable and printed carton can look different even with the same reference. Approve each finish under the same lighting.
+
+**Can I combine products to reach the MOQ?**
+
+We check the minimum for each model, mold, color and print run with the partner factory. A shared box may have its own minimum. List the quantities by version, even when you need one combined shipment.
+
+**What happens if I change the design after sampling?**
+
+Send the revised file and mark the changed areas. Ask us to check any new setup charges, whether a replacement sample is needed and how the change affects timing before releasing the order.
+
+**Can I put a compliance mark on a private label box?**
+
+Send the destination market, intended claim and exact product version. Check the applicable documentation and permission to use the mark before approving the printed artwork. A concept image cannot establish coverage.
+
+### [Wholesale order process](https://portmotif.com/order-process/)
+
+Use these six steps to agree on a sample, check the invoice and decide what evidence you need before shipment. Your written order sets the terms for each purchase.
+
+#### Define the order
+
+Send one line per SKU and version. Port & Form checks the request with the relevant partner factory in China.
+
+- **Product details** — For a charger, specify the plug and device. For a cable, list both connectors, power and data speed. For a case, give the exact phone or iPad model.
+- **Quantity split** — Separate each color, artwork revision and retail pack. Ask which quantities can be combined and which require separate minimums.
+- **Delivery target** — Give the destination, arrival date and preferred delivery terms. Ask for production, assembly and freight as separate items.
+
+#### Approve a sample
+
+A stock unit can help you assess fit and function. A decorated sample shows the proposed print, finish and packaging.
+
+- **Sample costs** — Confirm availability, sample and setup charges, courier costs and dispatch timing before requesting a shipment. Ask whether a sample charge can be credited against a specific order.
+- **Artwork proof** — Mark the print area, dimensions and color reference. Review the model label and barcode on the intended package. A digital proof alone cannot establish material or fit.
+- **Approved version** — Record the sample ID, product version, artwork revision and approval date. Keep a reference unit or agreed photos and note which changes need another sample.
+
+#### Check payment terms
+
+Request written terms for your order before transferring funds. The available method and payment schedule depend on the order.
+
+- **Method and currency** — State whether you prefer a bank transfer or need a letter of credit. Ask us to confirm availability, currency, bank charges and any conditions in writing.
+- **Payment milestones** — Match the pro forma invoice to the approved models and quantities. Check any deposit, the balance due, due dates and which inspection or shipping documents must be available before each payment.
+- **Beneficiary check** — Check the legal seller and beneficiary against your signed order. If payment details change, pause the transfer and verify them with a known contact through a separate channel.
+
+#### Agree on acceptance criteria
+
+Before production, agree on the reference sample, tolerance limits, inspection stage and who can release the goods.
+
+- **Sampling plan** — Name the lot, sample size, defect classes and acceptance limits. If your buyer uses an AQL plan, provide the standard, inspection level and limits for each class. Agree on any checks required for every unit.
+- **Product checks** — For chargers and cables, match test records to the ordered configuration. For cases and keyboards, document the exact device, fit, controls and packaging. Match compliance reports to the factory model and destination.
+- **Release decision** — Agree on inspection costs and the evidence needed for release. If results fall outside the agreed limits, identify the affected lot and document the corrective action, reinspection and approval before dispatch.
+
+#### Check the shipment
+
+Compare the packing list with the approved order before collection.
+
+- **Cartons** — Reconcile model labels, quantities per carton, carton count, dimensions and gross weight. For a kit, check component counts separately from finished sets.
+- **Handover** — Record the agreed trade term and named place. Confirm the carrier, required transport documents, customs responsibilities and delivery contact.
+- **On receipt** — Count cartons, note visible damage on the delivery record and photograph labels and packaging. Check carrier reporting deadlines promptly.
+
+#### Report an order issue
+
+Report shortages, damage or a mismatch with the approved sample as soon as you find it. Check the notification period in your order and the carrier’s terms.
+
+- **Identify the lot** — Give your order reference, SKU, delivery date, carton or batch ID, quantity inspected and affected quantity. Separate affected units and keep the original packaging.
+- **Show the difference** — Describe the expected and observed result. Attach photos of the carton and item, plus relevant test records or a short video in your email app. Stop using any unit that appears unsafe.
+- **Agree on a remedy** — Ask for written instructions before returning goods. Coverage, exclusions, return freight and any rework, replacement or credit depend on the agreed terms and review of the evidence.
+
+### [Shipping & delivery](https://portmotif.com/shipping-delivery/)
+
+Send the destination, quantities and required arrival date. Port & Form checks the packing plan and factory ready dates before comparing freight options for your order.
+
+For identical cartons, multiply length, width and height in centimeters by the carton count and divide by 1,000,000 to obtain cubic meters. Multiply gross kilograms per carton by carton count for total gross weight. Add the results for all carton groups. Example measurements are illustrative. Ask the forwarder to confirm chargeable weight and freight costs.
+
+Ask for the Incoterms® 2020 rule and exact named place or port. Confirm what each price includes before comparing factory collection and delivery options.
+
+- **Express courier** — Consider for samples and small urgent consignments. Provide the postal code and packed dimensions. Check remote-area fees and any restrictions on batteries.
+- **Air freight** — Compare for time-sensitive replenishment. Ask whether the price includes pickup, terminal fees, clearance and final delivery. Confirm chargeable weight with the forwarder.
+- **Ocean freight** — For larger orders, compare consolidated cargo and full-container options. Include pallet size, carton counts, destination charges and delivery appointments.
+- **Cartons 01–05 · 100 charging kits** — Each carton holds 20 boxes, each with one charger and one cable. Example carton size is 50 × 40 × 30 cm at 12.5 kg gross.
+- **Carton 06 · 20 spare cables** — Pack the extra cables separately and mark the cable length. Example carton size is 30 × 20 × 15 cm at 2 kg gross.
+- **Cartons 07–08 · 40 phone cases** — Pack 20 per carton and mark the device model. Each example carton measures 40 × 30 × 20 cm at 3 kg gross.
+- **Eight cartons · 0.357 m³ · 70.5 kg gross** — These are planning figures. Verify the final packed dimensions and weights before booking. Pallets and overpacks can change both totals.
+- **FCA** — Name the handover point in China. The seller handles export clearance and delivery to the nominated carrier at the agreed place. Confirm how loading will be handled.
+- **FOB** — For sea or inland waterway transport, name the port of shipment. The seller delivers on board the vessel. The buyer arranges the main carriage. Ask whether FCA better fits a container terminal handover.
+- **DAP** — Name the destination. The seller arranges transport to that place, ready for unloading. The buyer handles unloading, import clearance and applicable import duties and taxes.
+
+Check the invoice and packing list against the approved order. Confirm carton marks, weight, dimensions and any importer instructions. For rechargeable styluses and keyboards, ask the forwarder which battery records and packing conditions apply.
+
+For a mixed shipment, compare waiting for all items with sending ready lines separately. Confirm charges and dates for each route.
+
+### [Wholesale buyer FAQ](https://portmotif.com/faq/)
+
+#### Products & samples
+
+**Are you a factory or a trading company?**
+
+Port & Form is a China-based trading company. We check specifications, minimums and sample terms with the partner factory for each item.
+
+**How do I choose a charger and cable for a kit?**
+
+Start with the destination plug, device and charging profile. Check the output of each port when several devices are connected. A 100W cable cannot increase the output of a 65W adapter.
+
+**What do I need to confirm phone or tablet case fit?**
+
+List the exact phone model or the iPad A-number. Check the camera opening, buttons and charging port on a fitted sample. For keyboard cases, specify the layout and connection type.
+
+**Can I request a sample before ordering in bulk?**
+
+Include the SKU, finish, delivery country and whether you need a standard or branded sample. We check the sample cost, preparation time and shipping options with the partner factory.
+
+#### Pricing & minimums
+
+**What is the minimum order quantity (MOQ)?**
+
+Minimums depend on the product, version, color, decoration and packaging. Give a quantity for each combination so that we can check the component and print minimums separately.
+
+**Can I combine several products in one quotation?**
+
+Yes. Add a separate line for each model or variant. If 100 boxed kits each need one charger and one cable, and you need 20 spare cables, request 100 chargers and 120 cables. Specify which cables ship separately.
+
+**What costs should I compare between quotes?**
+
+Ask for the unit price, setup fees, sample costs, inserts, assembly, freight and the named delivery point. Check the currency, payment schedule and validity period before comparing totals.
+
+#### Logo & packaging
+
+**Can I order private label accessories with my logo?**
+
+Send the desired size and placement, target color and product version. Ask for a separate proof for each housing or mold. For small surfaces, a printed band or outer sleeve can offer more room.
+
+**How should I send artwork?**
+
+Describe your design in the request. Attach the vector file with outlined fonts, a color reference and a revision date when sending your email. Confirm the print area first.
+
+**Can I split one design across several destinations?**
+
+Provide the quantities per destination and any differences in language, barcode or carton labels. Each print run and shipment needs its own minimum, cost and timing check.
+
+#### Quality & documents
+
+**Can I request certificates or test reports?**
+
+Name the market, product version and documents you need. Check the manufacturer, model identifier, ratings and report scope against the sample before approving any compliance mark.
+
+**Can an independent inspector check the goods?**
+
+Give the provider, proposed date, sampling plan, acceptance criteria and required evidence. We check access, fees and scheduling with the factory before an inspection is booked.
+
+**What if a delivered item differs from the approved sample?**
+
+Record the order number, SKU, carton or batch label and affected quantity. Keep the packaging and send photos of the issue and the approved reference for review.
+
+#### Shipping & delivery
+
+**How long does an international order take?**
+
+Timing depends on sample approval, production, consolidation, the freight route and customs clearance. Include the required arrival date, postal code and any receiving restrictions. We check the schedule before confirming it.
+
+**Can I use my own freight forwarder?**
+
+Share the proposed handover location, routing instructions and booking deadline. Confirm pickup, export clearance and local charges with the parties involved before booking.
+
+**How do I estimate freight volume and weight?**
+
+Use the packed outer carton dimensions and gross weight including packaging. Calculate unlike carton sizes separately and check carrier rules for chargeable weight and pallet dimensions.
+
+**Does preparing a quote send my inquiry?**
+
+The quote page prepares an editable draft. Open your email app, review the recipient and attachments, then send the message. If your browser has no email app, copy the draft into your usual mailbox.
+
+#### Payment & after-sales
+
+**Are samples free for a custom order?**
+
+Ask for written confirmation of sample, artwork, setup and courier charges. Any credit toward a bulk order depends on the model, quantity and agreed conditions.
+
+**Can I pay by bank transfer or letter of credit?**
+
+Tell us the method and currency your purchasing team needs. Availability, bank charges and payment milestones must be confirmed for the specific order before you send funds.
+
+**What happens if a shipment fails inspection?**
+
+Refer to the agreed inspection plan. Identify the affected lot and document any rework, sorting, repeat inspection and release decision with the responsible parties.
+
+**How do I report a shortage or transit damage?**
+
+Keep the packaging, count the affected units and photograph carton labels and damage. Check carrier deadlines and send the order reference, SKU, delivery date and evidence promptly.
+
+**What warranty applies to my order?**
+
+Ask for the coverage period, start date, exclusions, claim process and freight responsibility in writing for each model. Confirm how custom items are handled before placing an order.
+
+### [Request a quote](https://portmotif.com/request-a-quote/)
+
+Prepare a wholesale request with product SKUs, quantities and packaging requirements.
+
+List the SKU, quantity per version, customization, destination and any sample or document requirements. To combine categories, select models and use Save in this tab. Review the saved list and add quantities. The quote tool prepares a draft. Send it from your email application to complete the inquiry.
+
+### [Contact Port & Form](https://portmotif.com/contact/)
+
+Contact Port & Form in China about bulk accessory orders, private label packaging, samples, shipping or an existing purchase.
+
+Email [Port & Form](mailto:sales@hontan.com.cn). Review the draft and send it from your email application.
+
+## Product categories
+
+### [Wholesale Phone Chargers](https://portmotif.com/phone-chargers/)
+
+Compare 20W to 100W models with US plug options for single-device and multiport use. Request pricing by model, quantity and pack type.
+
+**Can I combine chargers and cables in one retail box?**
+
+Yes, you can request a kit quote. Specify the adapter, lead length, connector types and quantities. Ask for the box insert and assembly costs separately, then check a packed sample.
+
+**Which charger should I consider for a phone that uses PPS?**
+
+CH-003 lists PPS. Match its supported voltage and current range to the phone before choosing it. The 30W rating alone cannot establish compatibility.
+
+**Does changing my logo affect the order minimum?**
+
+The print run, housing color and packaging can have separate minimums. Include artwork dimensions and the unit count for each version so we can check the applicable minimums.
+
+**Which documents can I request for a charger?**
+
+Include your destination country and the reports your buyer needs. We check the model identifier, plug version and available documents with the partner factory before you approve the order.
+
+**Which models have a US plug?**
+
+CH-001 has a US plug. The other five references list a US option. Confirm the plug and matching documents for your order.
+
+**Does a 65W rating apply to each port?**
+
+Check the output table for the selected model and port combination. A maximum listed rating alone does not specify the power available at each port.
+
+**What should I include in a bulk charger request?**
+
+List the destination market, plug, model, unit count, and target output. For a bundle, add the cable type, length, and packaging requirements.
+
+### [Bulk USB-C Cables](https://portmotif.com/usb-c-cables/)
+
+Compare braided and retractable USB-C cables by connector, length, charging power and data rate. Specify quantities for each version in one request.
+
+**Does the retractable 5A cable support 100W?**
+
+CB-006 lists a current of 5A. We need the supported voltage and test record before quoting a wattage. For a specified 20V/5A cable, review CB-002.
+
+**Can the 240W cable connect a laptop to a monitor?**
+
+CB-004 lists USB 2.0 data. Video support is unconfirmed. For display use, send the source, monitor, resolution and refresh rate so we can check a suitable cable.
+
+**Where can a logo go on a charging cable?**
+
+Send the artwork size and preferred location. A cable band or sleeve may allow a larger design than the connector housing. We check the printable area and minimum for each option.
+
+**How do I check the wattage of a USB-C cable?**
+
+Check the specification for the exact length and model. For CB-002, 20 volts at 5 amps gives a 100W ceiling. The device and charger must also support that power level.
+
+**Which data rating does the 100W braided cable list?**
+
+The 100W braided cable lists USB 2.0 data transfer up to 480 Mbps.
+
+**How should I compare USB-C cables for fast charging?**
+
+Check the rated cable power and the USB-C charging profiles supported by both the charger and the device.
+
+**Can I quote several cable lengths together?**
+
+List each requested length, color, and quantity. We can check available configurations and minimums for the quote.
+
+### [Wholesale Phone Cases](https://portmotif.com/phone-cases/)
+
+Compare clear, magnetic, silicone, rugged and custom printed cases by phone model. Add a separate quantity and finish for each variant in your bulk request.
+
+**How do I choose between a clear TPU case and a clear magnetic case?**
+
+Choose PC-002 for a flexible clear shell. Review PC-003 if the order calls for a colored rim and magnetic attachment. Confirm the exact phone mold for both.
+
+**Can one design be printed across several phone models?**
+
+A design can be adapted to multiple templates. Send one proof per mold so we can check the camera opening, edges and logo placement before sampling.
+
+**What should I test before claiming wireless charging compatibility?**
+
+Test the exact phone, case and charging puck together. Record alignment and charging behavior. A magnetic ring by itself does not establish compatibility or certification.
+
+**Can I order private label phone cases?**
+
+Send your logo position, artwork dimensions and packaging needs. We check the available decoration method, sample cost and minimum order for each design with the factory.
+
+**Can I request several models in one quote?**
+
+Yes. Enter each phone model and its requested quantity. Order minimums and mixed-model terms are confirmed with the quote.
+
+**Can I use the same case across iPhone 17 variants?**
+
+Choose the case made for the exact device model. Housing dimensions and camera or button cutouts can differ across variants.
+
+**How do I request logo or retail packaging options?**
+
+Include artwork placement, the finish you need, and target packaging. We check the available options for the selected case variant.
+
+### [Wholesale Tablet Accessories](https://portmotif.com/tablet-accessories/)
+
+Match iPad folios, rugged cases, keyboard cases and active styluses to each device model. Group quantities by iPad generation and keyboard layout.
+
+**Which iPad keyboard case works when detached?**
+
+TA-006 uses Bluetooth and has a detachable keyboard. TA-002 uses three physical contacts. Check the device generation and key layout before approving either version.
+
+**How do I check if a school case fits a charging cart?**
+
+Measure the slot width, depth and cable clearance. Compare the outside dimensions with the handle or stand included, then place a cased tablet in the cart and connect the cable.
+
+**Can a school request separate asset labels for each device?**
+
+Include the numbering format, label size, placement and quantities by class. We check the method on the chosen surface and confirm setup charges before you approve a sample.
+
+**What should a school include in a bulk iPad case request?**
+
+List device models, unit counts, asset label locations and charging cart clearances. If you need a specific drop rating, include the test requirement so the factory can check for a matching model and report.
+
+**How do I select the right fit?**
+
+Check the device’s model name and model number before selecting a case, a keyboard or a stylus.
+
+**What information helps confirm iPad compatibility?**
+
+Include the full model name or A-number. For keyboard cases, also include your preferred keyboard layout.
+
+**Can I request folios, keyboards, and styluses on the same quote?**
+
+Yes. Add the separate product codes and quantities on the quote page, and include the iPad model for each requirement.
+
+## Custom orders and buyer programs
+
+### [Bulk iPhone Chargers](https://portmotif.com/phone-chargers/bulk-iphone-chargers/)
+
+Choose a USB-C wall charger for your iPhone range, then add cables if you need complete sets. Port & Form coordinates samples, packaging and wholesale orders with partner factories in China.
+
+**Match the phone connector** — USB-C iPhones, including the iPhone 15 family, can use a USB-C to USB-C cable. A phone with a Lightning port needs a different device end. Keep those quantities separate and ask about sourcing before planning a mixed order.
+
+**Specify the retail pack** — List the plug, cable length and barcode for each version. For a shared box, confirm whether spare adapters and replacement cables need individual labels.
+
+**Check the sample** — Test a complete set on each intended phone with its case fitted. Check plug clearance and actual charging behavior. A 60W cable does not raise a 20W adapter’s maximum output.
+
+**Are these Apple-branded chargers?**
+
+These are third-party charger concepts for compatible devices. We do not represent them as Apple originals or claim Apple authorization.
+
+**Can we mix 20W and 30W models in a wholesale order?**
+
+List quantities by adapter and box design. We check unit costs, sample charges, setup costs and minimums with the partner factory for each version.
+
+**Which documents can I review for US orders?**
+
+Send the model, plug type and documentation your buyer requires. We check the report holder, covered model and ratings with the factory before confirming any claim.
+
+**Can we order only the adapter?**
+
+Yes. Select the charger and leave the cable unchecked. For complete sets, select the cable too and specify the quantity for each item.
+
+### [Custom Phone Chargers with Your Logo](https://portmotif.com/phone-chargers/custom-phone-chargers/)
+
+Choose a USB-C wall charger for a promotional kit or private label range. Request a logo on the housing, a branded box or both. We check the print area with the partner factory for each plug version.
+
+**Promotional phone chargers for giveaways** — For a one-day event, compare the space for a logo on a compact adapter with a printed sleeve that can carry event details. For a client gift, ask for the cost of a matching cable and fitted box. Check the sample with the exact phone and cable before printing a fast-charging claim.
+
+**Plug and power profile** — List the destination country, plug and devices in the kit. For a dual-port charger, give the minimum power each device needs when both are connected.
+
+**Logo and electrical markings** — Supply vector artwork, the desired width in millimeters and a color reference. Request a drawing that shows both the printable area and the space reserved for electrical ratings, model numbers and required markings.
+
+**Print runs and packaging minimums** — Ask for separate minimums for the adapter, housing color and each printed box design. If the event quantity is below a print minimum, ask about a standard color with a removable sleeve. Compare a printed logo and a laser mark on the proposed finish before approving either method.
+
+**Sample and delivery date** — Ask for separate costs for artwork setup, a decorated sample and each packaging version. Give the factory the required arrival date, venue ZIP code and receiving window. Confirm the deadline for proof approval and ask how cartons will be marked for delivery to the venue.
+
+**Confirm the plug** — Match the plug and output profiles to the destination and device. Ask for documentation that identifies the exact model and plug version.
+
+**Check the print** — Compare a full-size proof with the finished surface under normal light. Rub the printed area using the agreed test method and check the electrical label remains legible.
+
+**Pack the set** — Try the cable and adapter in the final insert. Check that the box closes, plugs cannot scratch the housing and the barcode scans.
+
+**Can you personalize each charger with a different name?**
+
+For a common company logo, send one file per design. If each unit needs a different name, tell us the number of versions. We check variable printing and individually labeled sleeves separately with the partner factory.
+
+**Does the cable come with the charger?**
+
+A wall charger is quoted on its own unless the request lists a cable. Specify the connectors, length and quantity of cables per set, then approve the insert with both pieces in place.
+
+**Can we use one charger design for several events?**
+
+Ask for a common housing print and a separate sleeve for each event. List the quantities and delivery dates by venue. Check whether the print minimum applies per sleeve design.
+
+**What is the minimum order for branded phone chargers?**
+
+Send the quantity for each model, plug and artwork version. We check the minimums for the charger, print run and box separately. The example quantity on the product page is illustrative.
+
+**Can I use the same logo across different models?**
+
+Use one artwork file as a starting point. Request a separate placement proof for each housing. If the design is too small to read, compare a printed sleeve with a simpler mark on the adapter.
+
+**Which compliance documents cover a custom order?**
+
+Identify your destination market and required documents. Check that the factory report covers the exact adapter and plug. Confirm any labeling or authorization requirements before adding a compliance mark or changing a brand name.
+
+### [Custom Charging Cables](https://portmotif.com/usb-c-cables/custom-charging-cables/)
+
+For branded charging cables, start with the USB port on your customer’s adapter. Choose a cable and logo location, then add length, color and quantity to your request.
+
+**Braid color** — Send a color reference for the braid and housing separately. Compare a physical swatch with the finished braid under the same light.
+
+**Printing method** — For a one-color logo on a curved shell, ask us to check pad printing. For a metal housing, ask for a laser marking sample to judge contrast. We confirm the method with the partner factory for each finish.
+
+**Packaging** — For promotional charging cables, a sleeve can carry the event name while the cable keeps a common logo. For resale, check that the barcode scans after packing.
+
+**Connector housing** — Ask for the flat print area in millimeters and a placement proof for each end. Check legibility and rub resistance on the finished sample.
+
+**Cable tie or band** — For promotional charging cables with small connector shells, request a branded tie. Check the fit around the packed coil for every cable length.
+
+**Retail sleeve or box** — Keep connector names, power rating and data speed visible. Confirm the exact configuration before printing performance claims or certification marks.
+
+**Send artwork** — Email a vector PDF or SVG with the desired logo width in millimeters, color reference and orientation. Send files as attachments from your email app.
+
+**Review the proof** — Check the actual print size on each connector and the artwork revision on each package. Agree on minimums by length, color and design before sampling.
+
+**Test a finished cable** — Check print wear and plug fit with a case installed. Test charging and file transfer on the intended equipment. Record the approved sample revision before production.
+
+**Can my company logo go on both ends?**
+
+Send the logo and specify which face should be visible at each end. USB-A and USB-C housings may need different artwork sizes. We confirm both positions before sampling.
+
+**Can we approve one sample for multiple cable lengths?**
+
+One sample can establish the artwork direction. Each length still needs an electrical check and a packaging fit check. Ask for a sample plan by SKU.
+
+**What determines the minimum order for branded charging cables?**
+
+The partner factory checks the cable run, each braid color, the print setup and packaging separately. List quantities by version so we can check which runs can share artwork.
+
+**Can I bundle a branded charging cable with a wall charger?**
+
+Add a charger as a second product in the quote. Specify the plug, output profile and whether both products share one box. We check the pairing and pack dimensions with the partner factories.
+
+**What specifications do you need for custom USB cables?**
+
+List both connectors, the finished length, charging profile and data speed. For custom wiring or molded connectors, include a drawing and test requirements. We check feasibility with a partner factory before quoting a nonstandard design.
+
+**Can I specify a custom length or braid color?**
+
+Send the target length and color reference. Nonstandard lengths and colors can affect minimum quantities. Confirm the charge and transfer ratings for the finished length.
+
+**Does a 240W cable transfer data faster than a 60W cable?**
+
+Both USB-C models here list USB 2.0. If a project needs higher data speeds or display output, specify that separately before choosing a sample.
+
+### [Private Label Phone Cases](https://portmotif.com/phone-cases/private-label-phone-cases/)
+
+Choose a printed case, branded packaging or both. For a giveaway, group orders by phone model. For retail, specify a separate barcode and label for each version.
+
+**Choose where the logo goes** — For a lasting mark, request a print proof on the PC-006 outer shell. For a short campaign, compare PC-002 with a printed insert. Ask for an insert drawing for each size and check the camera opening on a sample.
+
+**Split quantities by design** — Identify the exact phone, shell, color and artwork revision for each line. Ask for separate minimums for the shell, decoration and box.
+
+**Check the print template** — Ask for the printable area and camera clearance for every mold. Supply artwork you have the rights to use. Review logo size and edge cropping before ordering a printed sample.
+
+**Check the handout packs** — Fit the sample to the intended phone. Scan the barcode, check the printed model name and photograph the approved package with its revision number.
+
+**Can I request custom phone cases in bulk with several designs?**
+
+List the quantity for each design and phone combination. We check whether the factory can combine runs and which setup charges apply to each artwork file.
+
+**How do I plan delivery for a giveaway?**
+
+Send the required arrival date and delivery ZIP code. Ask for the latest dates for the model split, print approval and sample sign-off. Confirm the production and freight schedule before committing to the event.
+
+**Can I start with packaging only?**
+
+Yes. For white label phone cases, specify an unbranded shell and describe the sleeve, label or insert. Ask for the package minimum separately from the case minimum.
+
+**Can I use a MagSafe mark on my packaging?**
+
+A magnetic ring alone does not establish permission. Verify the product documentation and rights for the specific mark before approving artwork.
+
+### [iPad Cases for Schools](https://portmotif.com/tablet-accessories/ipad-cases-for-schools/)
+
+Compare iPad cases for education by device generation, classroom use and storage space. Select a case for each group and tell us how the school identifies its devices.
+
+**Group the devices** — Find the A-number on each iPad. Record the number of devices and spare cases needed for each model. Screen size alone cannot establish fit.
+
+**Check charging cart clearance** — Record the slot width, depth and height. Fit a sample, plug in the normal cable and close the cart door. Check the handle, connector bend and access to nearby slots.
+
+**Plan classroom distribution** — List device counts and spare cases by room. Check that a scanner can read the asset label with the stand folded. Agree on a carton label for each school and room. The quote only needs group counts, not student names.
+
+**Identify each group** — List the A-number, installed quantity and spare quantity for each device group. Enter only a model number above. Do not include student names.
+
+**Check the fit** — Take a photo of the fitted sample in the cart with the cable connected. Check neighboring slots and keep the approved shell revision on file.
+
+**Verify the labels** — Scan the asset code on a finished sample. Confirm the school, classroom and carton count on a test packing list.
+
+**Will a 10th generation case fit an iPad with A16?**
+
+Do not assume the shells match. Send the model number for each group. We check the camera, button, microphone and port openings against the specific shell before confirming fit.
+
+**What should a district send for a cart fit check?**
+
+Send the slot width, height and depth, the door clearance and the plug dimensions. Try a case with the school’s cable in the narrowest slot and close the door without bending the plug.
+
+**Can we order bulk iPad cases for different generations?**
+
+Yes. Add a line for each generation and case style. We check shell availability and minimum quantities with the partner factory for each combination.
+
+**Can we order iPad cases with a school logo or asset number?**
+
+For student devices, reserve a space for the school logo that stays visible when the stand opens. Show its dimensions and mark the separate asset label area. A repeated school logo and unique serial labels need separate pricing. Confirm the method on the actual case material.
+
+**Do these cases have a verified drop rating?**
+
+No drop rating is confirmed here. If a district requires a specific test, send the test height, surface and acceptance criteria so we can check for a matching report.
+
+### [Custom Charging Kits](https://portmotif.com/custom-charging-kits/)
+
+Pair one wall charger with one USB-C cable in a shared pack. Choose the adapter for the devices you need to charge, then check the cable rating, plug and print area.
+
+- **Power and connector fit** — Use the intended device and the cable that will ship. Record single-port performance. If a second device will be connected, verify the power split under that load.
+- **Logo and insert** — Mark the logo position away from the electrical ratings. Send the target housing and braid colors. Check the plug recess and cable bend in the actual tray before approving the box dimensions.
+- **Quantity and documents** — Ask for minimums for the charger, cable, printed sleeve and final assembly. Compare each label with the exact model and plug version covered by the available reports.
+
+**Will a 240W cable make the 100W kit deliver 240W?**
+
+No. The adapter has a total rating of 100W. The power received by the device depends on the port, the connected load and the charging profiles supported by all components.
+
+**Can we include a second cable or a different length?**
+
+Yes, request the additional lead as a separate quote line. Specify the connector pair and how many leads go inside each box. CB-003 lists 1 m and 2 m versions.
+
+**Can I request a travel charging kit?**
+
+Specify the countries, plug requirements, device mix and packed dimensions. The reference kits use US plug options. A travel plug adapter or pouch would need a separate feasibility check. For compact packs, compare the coiled lead with a 1 m retractable USB-C cable and check reel clearance before approving the insert.
+
+**What is the minimum order for a branded charging kit?**
+
+The factory minimums for the adapter, cable and packaging can differ. We check the proposed quantity against each component and the shared print run.
+
+**Can I approve the assembled kit before bulk production?**
+
+Request a decorated sample with the proposed insert, label and retail sleeve. Confirm sample costs and timing, then record the accepted artwork revision and packing layout.
+
+### [Promotional Phone Accessories](https://portmotif.com/promotional-phone-accessories/)
+
+Choose a giveaway that fits the devices your audience uses. Compare printed phone cases, branded USB-C cables and wall chargers for trade shows, customer promotions and distributor orders.
+
+- **Check the audience** — For a mixed audience, confirm which connectors people use before choosing a cable. For a phone case campaign, collect the exact device counts before requesting a print template.
+- **Choose a print surface** — Send vector artwork, the logo width in millimeters and a color reference. Ask for setup charges and minimums for each shell, cable band or charger finish.
+- **Plan delivery to the venue** — Provide the event date, venue ZIP code, receiving hours and carton labels. Allow time for sample approval, production and transit before the venue cutoff.
+
+**Can I use one logo across all three products?**
+
+Yes, you can submit a common design. Request separate size proofs for the cable band, charger body and case. Fine lines that work on a case may need simplifying for a charger.
+
+**Can I order different quantities for each item?**
+
+Start with the same quantity per selected product. In the quote draft, change individual quantities or add a line for another phone model. Each item and print run needs its own minimum check.
+
+**What if the attendees use older USB-A chargers?**
+
+Ask for a separate USB-A to USB-C line such as CB-005. Confirm the device end with your buyer and label the two cable types separately.
+
+**Can we print the packaging only?**
+
+Choose packaging only and specify a sleeve or box. Ask us to check which standard product finishes are available and whether the package has a separate print minimum.
+
+**What do I need for a sample quote?**
+
+Send the model, artwork size, finish, pack format and destination. Ask for the sample fee, setup cost and estimated dispatch date before committing to an event deadline.
+
+### [Corporate Tech Gifts](https://portmotif.com/corporate-tech-gifts/)
+
+Plan a welcome kit for new employees, a client gift or a tablet accessory set for field staff. Start with the equipment recipients use and the number of gifts needed at each location.
+
+- **Group the recipients** — Count the recipients by office, device and destination. Include any spare gifts as a separate quantity. Specify gift limits or packaging constraints from your purchasing team.
+- **Approve the brand treatment** — Decide whether the logo goes on the items, the box or both. Send the color reference and request a proof at actual size. Check the whole set against your brand guidelines.
+- **Schedule the handover** — Give the required arrival date and carton quantity for each office. Ask for sample and production timing, packaging minimums and freight assumptions before confirming the launch date.
+
+**What should I choose if we do not know everyone’s phone model?**
+
+Consider an accessory with a confirmed connector type rather than a fitted shell. Ask whether recipients use USB-C and check the plug type at each destination.
+
+**Can I request gifts for more than one office?**
+
+Include quantities, country or ZIP code, receiving window and carton label for each location. We check the split delivery options and charges before confirming arrangements.
+
+**Can the gift box carry our logo while the items stay plain?**
+
+Select packaging only and request a physical proof of the printed box or sleeve. Ask about standard finishes for the items and any separate minimum for the print run.
+
+**Can I combine different employee gift sets in one inquiry?**
+
+Choose a starting set and add lines on the quote page. Group the components by gift name in the packaging notes and indicate how many finished gifts belong to each location.
+
+**What should we approve before placing the order?**
+
+Check a complete sample with the actual device, logo, insert and box. Record the accepted version, required documents, agreed inspection criteria and delivery schedule.
+
+## Phone chargers
+
+### [CH-001 · 20W USB-C Wall Charger (PD, US Plug)](https://portmotif.com/phone-chargers/20w-usb-c-wall-charger/)
+
+A compact 20W USB-C wall charger with a US plug and USB-C Power Delivery. Suitable for compatible phones and small USB-C devices.
+
+- **Maximum listed output** — 20W
+- **Plug** — US
+- **Charging** — USB-C Power Delivery
+
+#### Check the 20W configuration
+
+- **Output** — Request the voltage and current for each supported USB PD profile. Check that the intended phone can use the profile required for 20W.
+- **Plug and label** — Compare the US plug drawing and model identifier with the safety report for the proposed adapter. Keep rating text outside the logo area.
+- **Retail pack** — The illustrated tray holds the adapter alone. If you need a cable, specify both connectors and the length so the factory can quote a larger insert.
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Mark the logo position away from electrical ratings. Specify if a cable belongs in the carton.
+- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request the US plug drawing, PD output profiles and a safety report matching the adapter model. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Match the label to the approved plug and power profiles.
+- Charge the target phone with the proposed USB-C cable and record the negotiated profile.
+- Check the retail tray with the adapter and any bundled cable in place.
+
+**What should I request before printing a 20W claim?**
+
+Ask for the output label and a test record for the quoted model. Check the target device and cable together before adding a device-specific charging claim.
+
+**Can I request a charger-and-cable bundle?**
+
+Yes. Specify the cable type and length you need in the request.
+
+**Which plug does this 20W charger use?**
+
+CH-001 is the US-plug variant.
+
+**Will a device always charge at 20W?**
+
+20W is the listed maximum. Charging power depends on the device, cable, and supported USB-C PD profile.
+
+### [CH-002 · 65W Retractable GaN Charger](https://portmotif.com/phone-chargers/65w-retractable-gan-charger/)
+
+A multiport GaN charger with a built-in retractable USB-C cable, a separate USB-C port, and a USB-A port. The listed maximum is 65W, and a US-plug version is available for inquiry.
+
+- **Maximum listed output** — 65W
+- **Connections** — Integrated USB-C cable, USB-C port, USB-A port
+- **Plug** — US version listed
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Identify the fixed print area and keep artwork clear of the moving cable and its recess.
+- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request the output matrix for all three connections and a retraction test summary with cycle count. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Measure usable cable reach from the outlet to the device.
+- Extend and return the cord several times. Check for snags and inspect the exit guide.
+- Connect the intended devices together and record any change in charging when adding the last device.
+
+**How is power shared between connections?**
+
+Include your intended combination of devices in the request so we can check the required output configuration.
+
+**Is 65W available on every port?**
+
+65W is the listed maximum for this model. Request the output table for the connection or combination you intend to use.
+
+### [CH-003 · 30W Mini USB-C GaN Charger](https://portmotif.com/phone-chargers/30w-mini-gan-charger/)
+
+This compact single-port charger supports a phone charging kit with a separate USB-C cable. The reference design lists programmable power supply (PPS) support.
+
+- **Rated power** — 30W
+- **Port** — 1 × USB-C
+- **Plug** — US option
+- **Body size** — 37 × 34.5 × 34.5 mm
+- **Charging** — PPS listed
+
+#### Check a 30W charger bundle
+
+- **Device profile** — Check the PPS voltage and current range for the target phone. The charger limits this example kit to 30W even with a 60W cable.
+- **Insert** — The CB-003 cable is a separate item. Specify the length and check the coil diameter and plug clearance on the packed sample.
+- **Cost split** — Request separate prices for the charger, cable, paper insert, artwork setup and assembly. Confirm the minimum for the finished box.
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Request a scaled logo proof for the small housing and check the space left for the rating label.
+- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Ask for the PPS voltage and current range and model-specific reports for the US plug version. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Compare the reported PPS range with the device requirements.
+- Test the target phone with its intended cable and record the negotiated mode.
+- Check adjacent outlet clearance on the power strip used in the kit.
+
+**Does the charger quote include the cable shown in the kit?**
+
+The cable is a separate order line. Request CH-003 and CB-003 together for a shared box and confirm one cable per adapter.
+
+**Will any PPS phone draw 30W?**
+
+The phone selects a compatible voltage and current. Check the charging profile on the adapter label and test the target phone with the intended cable.
+
+**How do I request a branded sample and MOQ?**
+
+Use CH-003 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [CH-004 · 45W Slim USB-C GaN Charger](https://portmotif.com/phone-chargers/45w-slim-gan-charger/)
+
+The slim housing suits a shallow accessory tray. This listing covers the single USB-C version of the 45W design.
+
+- **Rated power** — 45W
+- **Port** — 1 × USB-C
+- **Plug** — US option
+- **Body size** — 78 × 43.4 × 14.5 mm
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Provide tray dimensions and a logo orientation for the broad face. Allow room for the plug and cable bend.
+- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request a dimensioned drawing showing the blades and a list of fixed and programmable output profiles. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Check which parts are included in the listed 14.5 mm thickness.
+- Seat the adapter in the proposed tray and check lid closure.
+- Confirm the target device accepts the required profile through the selected cable.
+
+**Does 14.5 mm include the plug?**
+
+Treat 14.5 mm as the listed housing thickness. Check the complete plug envelope on the drawing and fit a sample in your tray.
+
+**How do I request a branded sample and MOQ?**
+
+Use CH-004 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [CH-005 · 65W Dual USB-C GaN Charger](https://portmotif.com/phone-chargers/65w-dual-usb-c-gan-charger/)
+
+Two USB-C ports let buyers specify a laptop and phone bundle with separate cables. The 65W figure is the total rating.
+
+- **Total rating** — 65W
+- **Ports** — 2 × USB-C
+- **Plug** — US option
+- **Body size** — 58.3 × 43.8 × 31.5 mm
+- **Dual-port split** — To confirm
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Send a logo file and indicate which side faces out in the box. Ask for a proof showing both port labels.
+- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request the C1, C2 and combined output table, plus a report with the matching model, plug and rating. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Test the laptop on each port separately with a suitable cable.
+- Add the phone and record the power delivered to each device after both settle.
+- Reverse the connection order and check for charging interruptions or a lower laptop power mode.
+
+**Can both devices draw 65W at once?**
+
+No. The two ports share the available output. Confirm the split before selecting this model for two devices.
+
+**How do I request a branded sample and MOQ?**
+
+Use CH-005 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [CH-006 · 100W Multiport GaN Charger](https://portmotif.com/phone-chargers/100w-multiport-gan-charger/)
+
+Two USB-C ports and one USB-A port accommodate both current and older cables. Use this configuration for mixed-device charging kits.
+
+- **Total rating** — 100W
+- **Ports** — 2 × USB-C, 1 × USB-A
+- **Plug** — US option
+- **Power allocation** — By port combination
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Specify the port legend and the cable mix. Check the packing layout with all three cables if supplied.
+- **MOQ & lead time** — List units by plug version and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Ask for the two-port and three-port allocation tables and a thermal test summary for sustained use. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Match each output label to its corresponding port on the sample.
+- Record laptop power alone, then with both secondary devices attached.
+- Remove the USB-A load and check how the remaining USB-C outputs renegotiate.
+
+**Can I specify 100W on one USB-C port?**
+
+Include the required port and voltage profile. Confirm its single-port rating with the factory and use a suitable 5A e-marked cable for 100W at 20V.
+
+**How do I request a branded sample and MOQ?**
+
+Use CH-006 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+## USB-C cables
+
+### [CB-001 · Braided USB-C to USB-C Cable](https://portmotif.com/usb-c-cables/braided-usb-c-cable/)
+
+A USB-C to USB-C charging cable with a braided jacket for accessory assortments and charger bundles. Use CB-001 to request the length, color, and power rating you need. Reference configuration. Specify voltage, current, length and data speed. We confirm the rating for that exact cable before it appears on a retail pack.
+
+- **Connectors** — USB-C to USB-C
+- **Cable jacket** — Braided
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Provide a braid color reference and ask for logo locations on the housing or cable tie.
+- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Ask for the current rating, data specification and bend-test method for the quoted length. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Measure the cable using an agreed end-to-end convention.
+- Check the plug fits through the intended phone case opening.
+- Verify charging and file transfer separately before printing either claim on the box.
+
+**What should I specify in my request?**
+
+Include the cable length, color, charging power and data rate you need.
+
+**Which cable has a published power and data rating?**
+
+CB-002 lists up to 100W (20V/5A) and USB 2.0 data transfer up to 480 Mbps. Check the rating of your selected CB-001 configuration separately.
+
+### [CB-002 · 100W Braided USB-C Cable](https://portmotif.com/usb-c-cables/100w-braided-usb-c-cable/)
+
+A braided USB-C to USB-C charge and sync cable. It supports charging up to 100W (20V/5A) with compatible equipment and USB 2.0 data up to 480 Mbps.
+
+- **Connectors** — USB-C to USB-C
+- **Charging** — Up to 100W (20V/5A)
+- **Data** — USB 2.0, up to 480 Mbps
+- **Cable jacket** — Braided
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Request print dimensions for the connector shell. Specify if the band must display a power rating.
+- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Ask for the 5A electronic marker readout and voltage-drop results for the actual production length. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Have the supplier verify the 5A cable identity with a USB-C tester.
+- Check the 20V profile with a compatible laptop and adapter under load.
+- Transfer a test file and confirm the packaging distinguishes USB 2.0 data from 100W power.
+
+**What do I need to charge at 100W?**
+
+Use a compatible charger and device. The charging power depends on what both devices support.
+
+**Can this cable charge and sync?**
+
+Yes. The catalog specification lists USB 2.0 data transfer up to 480 Mbps in addition to charging.
+
+**Does a 100W rating mean faster data transfer?**
+
+The power rating and transfer speed describe separate capabilities. CB-002 is listed at up to 100W for charging and up to 480 Mbps for data.
+
+### [CB-003 · 60W Braided USB-C to USB-C Cable](https://portmotif.com/usb-c-cables/60w-braided-usb-c-cable/)
+
+A 3A braided cable for USB-C phone and tablet bundles. Choose a 1 m pack-in cable or a 2 m desk cable and specify the quantities separately.
+
+- **Charging** — Up to 60W (20V/3A)
+- **Data** — USB 2.0
+- **Lengths** — 1 m or 2 m
+- **Connectors** — USB-C to USB-C
+- **Jacket** — Braided
+
+#### Specify the cable for a boxed kit
+
+- **Power** — The 60W rating applies to the cable. With the CH-003 adapter the available power is at most 30W and also depends on the device.
+- **Length** — Specify 1 m or 2 m. A longer coil can change the tray depth and the size of the printed band.
+- **Data** — The reference lists USB 2.0. Verify transfer with the intended host and device before adding a data claim to the sleeve.
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Specify the braid shade and a distinct length label or barcode for each pack size.
+- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request 3A voltage-drop results for each length and a USB 2.0 data check. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Measure both versions using the same connector reference points.
+- Compare charging at the far end of the 1 m and 2 m samples with the same load.
+- Check the coil fits the carton without bending the cable sharply at either plug.
+
+**Can the paper band carry the logo instead of the connector?**
+
+Ask for a band proof sized to the chosen cable length. Check the print area after wrapping it around the finished coil. The pictured charger is a separate item.
+
+**Can this cable deliver the full output of a 65W adapter?**
+
+At 20V, 3A limits the cable to 60W. For a device that needs more than 3A, request an appropriate 5A cable.
+
+**How do I request a branded sample and MOQ?**
+
+Use CB-003 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [CB-004 · 240W Braided USB-C Cable](https://portmotif.com/usb-c-cables/240w-braided-usb-c-cable/)
+
+This high-power cable pairs a braided jacket with metal connector shells. Reaching 240W requires compatible USB Power Delivery Extended Power Range equipment.
+
+- **Charging** — Up to 240W, 5A
+- **Data** — USB 2.0
+- **Lengths** — 1 m, 1.5 m or 2 m
+- **Connectors** — USB-C to USB-C
+- **Identification** — E-marker listed
+- **Shell** — Aluminum alloy
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Confirm whether the logo fits beside any required power marking. Separate pack artwork and barcodes by length.
+- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request the cable identity readout showing 5A and EPR capability, plus test results for the selected length. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Match the electronic marker data to the cable being sampled.
+- Ask for an EPR test with a compatible source and load. A 100W test alone cannot verify 240W.
+- Check USB 2.0 file transfer independently. Do not infer video support from the power rating.
+
+**Does 240W indicate support for a monitor?**
+
+The reference specifies USB 2.0 data. For display use, request explicit video capability and test the complete dock and monitor setup.
+
+**How do I request a branded sample and MOQ?**
+
+Use CB-004 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [CB-005 · Braided USB-A to USB-C Cable](https://portmotif.com/usb-c-cables/braided-usb-a-to-usb-c-cable/)
+
+Use this cable where the power source has a rectangular USB-A port and the device has a USB-C socket. It also supports USB 2.0 file transfer.
+
+- **Connectors** — USB-A to USB-C
+- **Current** — Up to 2.4A
+- **Lengths** — 1 m or 2 m
+- **Data** — USB 2.0
+- **Jacket** — Nylon braid
+- **Shell** — Aluminum alloy
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Specify braid colors and show both plug shapes on the pack so staff can identify the USB-A end.
+- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Ask for a pinout, a data test and voltage-drop results at the quoted current and length. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Check the USB-A end seats in the intended legacy adapter.
+- Record charging current with the target phone and power source.
+- Connect to a USB-A computer and confirm file transfer through the USB-C end.
+
+**Is this suitable for a USB-C PD wall adapter?**
+
+The USB-A plug needs a USB-A socket. Choose a USB-C to USB-C cable for an adapter with only USB-C ports.
+
+**How do I request a branded sample and MOQ?**
+
+Use CB-005 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [CB-006 · Retractable USB-C to USB-C Cable](https://portmotif.com/usb-c-cables/retractable-usb-c-cable/)
+
+A retractable cable for travel kits where loose cable length is a concern. The reference lists a 1 m cable with USB-C plugs at both ends. Reference configuration. Tell us the working length and target wattage. We need a matching factory specification and reel test record before confirming private label supply.
+
+- **Connectors** — USB-C to USB-C
+- **Length** — 1 m
+- **Current** — 5A listed
+- **Data** — USB 2.0
+- **Color** — Black
+- **Maximum power** — To confirm
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Supply a centered logo for the reel and request a proof showing the direction of pull.
+- **MOQ & lead time** — List units by length, color and packaging. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request the rated voltage, supported power profiles, marker data and reel cycle test results. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Measure the usable span with both ends extended as instructed.
+- Check that each stop holds and the cord retracts evenly without rubbing.
+- Verify charging and data at full extension. The listed 5A alone does not establish wattage.
+
+**Does 5A establish the wattage?**
+
+Current alone is insufficient. The supported voltage, charger and connected device also determine usable power.
+
+**How do I request a branded sample and MOQ?**
+
+Use CB-006 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+## Phone cases
+
+### [PC-001 · Magnetic Case for iPhone 17 Series](https://portmotif.com/phone-cases/iphone-17-magnetic-case/)
+
+A magnetic TPU and polycarbonate phone case with an in-mold decoration finish. Listed variants cover iPhone 17, iPhone 17 Pro, and iPhone 17 Pro Max. Reference configuration. We check each phone mold and magnetic ring separately. A Pro Max sample cannot establish fit for the standard or Pro model.
+
+- **Material** — TPU and polycarbonate
+- **Finish** — In-mold decoration
+- **Listed variants** — iPhone 17, iPhone 17 Pro, iPhone 17 Pro Max
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Send artwork for each camera layout. Ask how in-mold decoration affects setup costs for separate shells.
+- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request a dimensioned ring layout and fit results for each phone and accessory combination. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Fit every ordered shell to its named phone and check camera clearance.
+- Attach the target wallet or mount and check alignment and rotation.
+- Test wireless charging separately with the intended puck before making compatibility claims.
+
+**How do I request multiple models?**
+
+List the exact phone model and quantity for each variant. The camera and button cutouts depend on the model.
+
+**Can I include branding or packaging requirements?**
+
+Yes. Share the finish, artwork placement, and packaging you need. We can check what the selected case variant supports.
+
+### [PC-002 · Clear TPU iPhone Case](https://portmotif.com/phone-cases/clear-tpu-iphone-case/)
+
+A flexible clear shell keeps the phone color visible. Select a separate mold for each device and check the clarity of a physical sample.
+
+- **Material** — Soft TPU
+- **Finish** — Transparent
+- **Profile** — Thin, flexible
+- **Example fits** — iPhone 15, 16 or 17, separate shells
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Specify the desired clarity and decide whether the logo belongs on the clear shell or a removable insert.
+- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request the TPU grade and aging test method before specifying resistance to discoloration. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Compare clarity over a white card and the actual device under the same lighting.
+- Check all four corners reseat after removing and refitting the shell.
+- Press every covered button and test the widest cable plug in the kit.
+
+**How do I split a bulk order across iPhone models?**
+
+For example, list 150 iPhone 15 cases and 100 iPhone 16 cases on separate lines. Confirm the exact variant, mold, minimum quantity and barcode for each line. These quantities are illustrative.
+
+**Can I buy blank cases for printing?**
+
+Specify the ink, treatment and curing method. We need to verify adhesion and material compatibility on a sample. Standard clear TPU is not confirmed for heat transfer.
+
+**Can the packaging claim yellowing resistance?**
+
+Only use a claim supported by test results for the selected material. Include your aging test conditions and acceptance limits in the request.
+
+**How do I request a branded sample and MOQ?**
+
+Use PC-002 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [PC-003 · Clear Magnetic iPhone Case](https://portmotif.com/phone-cases/clear-magnetic-iphone-case/)
+
+The clear back and colored bumper let buyers plan a color assortment around a magnetic case. Each device version needs a ring alignment check.
+
+- **Back** — Clear polycarbonate
+- **Bumper** — Colored TPU
+- **Feature** — Magnetic ring
+- **Edges** — Raised at camera and screen
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Provide bumper color references and specify whether the ring should match or contrast with the trim.
+- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Ask for the shell drawing, ring location and a compatibility check for the intended magnetic accessory. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Check the joint between the clear panel and colored frame for gaps.
+- Set the phone on each face and check lip clearance with the intended protector.
+- Align the target accessory and verify it clears the camera edge.
+
+**Is a magnetic ring proof of MagSafe certification?**
+
+No. If your listing needs a licensed mark, request documentation for the exact product and verify usage rights before printing.
+
+**How do I request a branded sample and MOQ?**
+
+Use PC-003 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [PC-004 · Liquid Silicone Case for iPhone 15 Plus](https://portmotif.com/phone-cases/liquid-silicone-iphone-case/)
+
+A soft silicone exterior and microfiber lining give this iPhone 15 Plus shell a different feel from clear TPU. Use a physical swatch to set the target shade.
+
+- **Device** — iPhone 15 Plus
+- **Exterior** — Liquid silicone
+- **Lining** — Microfiber
+- **Color** — By approved swatch
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Identify the approved silicone swatch by code and revision. Ask for a logo sample on the actual finish.
+- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request material details for the exterior and lining plus a color approval record for each batch. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Compare the shade against the signed swatch under consistent light.
+- Inspect the microfiber edge and corners for lifting or exposed adhesive.
+- Fit an iPhone 15 Plus and check side buttons and the charging opening.
+
+**Can the same case fit iPhone 15 Pro Max?**
+
+Order by the full device name. The 15 Plus reference does not establish fit for the Pro Max. Request a separate mold and fit check.
+
+**How do I request a branded sample and MOQ?**
+
+Use PC-004 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [PC-005 · Rugged iPhone Case with Kickstand](https://portmotif.com/phone-cases/rugged-iphone-case-kickstand/)
+
+The integrated stand supports hands-free viewing. The shell combines a rigid exterior with flexible impact cushioning at the corners.
+
+- **Construction** — TPU and polycarbonate
+- **Stand** — Built-in kickstand
+- **Corners** — Cushioned
+- **Fit** — Device-specific
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Mark the proposed logo away from the hinge and specify whether the stand and frame should match.
+- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request hinge cycle results and a model-specific drop test before printing any protection claim. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Inspect each corner after fitting the phone and confirm the shell stays seated.
+- Open the stand with the phone installed and test stability on a flat desk.
+- Fold the stand flush and check whether it catches when sliding into a sleeve.
+
+**What drop rating can I print on the box?**
+
+No drop rating is confirmed here. Verify the report for the exact shell, phone model and test method before making a claim.
+
+**How do I request a branded sample and MOQ?**
+
+Use PC-005 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [PC-006 · Custom Printed iPhone Cases in Bulk](https://portmotif.com/phone-cases/custom-printed-iphone-cases/)
+
+Plan private label runs by phone model and artwork. This two-layer case carries the design on the hard outer shell and uses a soft inner liner.
+
+- **Outer layer** — Printed polycarbonate
+- **Inner layer** — Soft TPU
+- **Artwork** — By design
+- **Fit** — Separate mold per phone
+
+#### Approve each phone mold separately
+
+- **Print area** — Send a vector file and artwork revision. Ask for the print boundary around the rim and camera opening on every phone variant.
+- **Color sample** — Compare one printed shell with the agreed swatch under the same lighting. Record the finish and the sample revision.
+- **Retail pack** — Assign a barcode to each phone and design combination. Check the model label remains visible when the paper band is in place.
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Supply one artwork file per mold with a color target. Mark the safe area around the camera and edges on the proof.
+- **MOQ & lead time** — List units by phone mold, color and artwork. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request the print template, print method and rub-test results for the chosen finish. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Match the proof revision to the phone model and inspect artwork near the camera opening.
+- Compare printed colors to the reference under agreed light, including the edge of the graphic.
+- Fit the liner and outer shell together. Check button access and inspect the printed surface after handling.
+
+**Can I use one print file for several iPhone models?**
+
+Use one source design, then request a placement proof for each mold. A different camera opening can cut through artwork that fits another version.
+
+**Can I reuse artwork across multiple phones?**
+
+Start with the same artwork, then adjust the print template for each shell. Keep logos and fine text outside the cutouts and curved edges.
+
+**How do I request a branded sample and MOQ?**
+
+Use PC-006 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+## Tablet accessories
+
+### [TA-001 · PU Folio Case for iPad](https://portmotif.com/tablet-accessories/ipad-pu-folio-case/)
+
+A fold-over PU folio cover for iPad. Order by the device model and generation so the shell and its cutouts can be checked against your iPad. Reference configuration. For the illustrated folding cover, request a matching mold and closed dimensions. A rotating cover requires a separate fit check.
+
+- **Style** — Fold-over folio
+- **Cover material** — PU
+- **Device family** — iPad
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Indicate logo orientation with the cover closed. Keep artwork clear of the fold and stitching.
+- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request the shell fit list and an opening-cycle check for the hinge material. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Fit the exact iPad and check the camera, speakers and charging cutouts.
+- Close the folio with the intended screen protector installed and check edge alignment.
+- Open and fold the cover repeatedly and inspect the hinge for creasing or lifting.
+
+**How do I check compatibility?**
+
+Send the iPad model name and its A-number with your request.
+
+**Is the screen size enough to choose a folio?**
+
+Send the full model or A-number as well. The shell dimensions, camera position, and button cutouts can vary between devices with similar screen sizes.
+
+### [TA-002 · iPad A16 Keyboard Case with Trackpad](https://portmotif.com/tablet-accessories/ipad-magnetic-keyboard-case/)
+
+An aluminum-alloy magnetic keyboard case with a multi-touch trackpad and a three-pin pogo connection. The listed version fits iPad (A16) and iPad (10th generation).
+
+- **Listed compatibility** — iPad (A16) and iPad (10th generation)
+- **Connection** — Three-pin pogo
+- **Input** — Keyboard and multi-touch trackpad
+
+#### Check the iPad fit before ordering
+
+- **Device** — Send the A-number for each iPad group. Confirm the camera opening and contact position on both the A16 and 10th generation versions you plan to buy.
+- **Keyboard** — Choose the layout and key language. Test the three contacts, trackpad gestures and shortcut keys with the intended iPad.
+- **Retail pack** — Approve a closed-case sample in the fitted insert. Match the model number and keyboard language on the box to the unit inside.
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Specify key legends, layout and sleeve artwork. Match box labels to the exact iPad and keyboard language.
+- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request a contact alignment drawing, key map and iPadOS test record for the ordered version. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Seat the iPad and confirm the three contacts align without forcing the hinge.
+- Type with the target language settings and test shortcuts and multi-touch gestures.
+- Close, reopen and reseat the tablet. Check keyboard recognition after each change.
+
+**Can I order different keyboard layouts in the same shipment?**
+
+List each layout, device A-number and quantity separately. We will check the minimum for each key legend and box label with the partner factory.
+
+**Does the keyboard need Bluetooth pairing?**
+
+The listed version connects through its three-pin pogo connector.
+
+**Which iPad models are listed for this keyboard case?**
+
+The supplier lists iPad (A16) and iPad (10th generation). Include the model number to check the exact fit before ordering.
+
+### [TA-003 · USB-C Rechargeable Active Stylus for iPad](https://portmotif.com/tablet-accessories/ipad-usb-c-active-stylus/)
+
+A USB-C rechargeable active stylus with palm rejection and tilt support on compatible iPad models. The listed model works without Bluetooth pairing.
+
+- **Charging** — USB-C
+- **Features** — Palm rejection and tilt support
+- **Pairing** — No Bluetooth pairing required for the listed model
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Provide a barrel logo size and list spare tips or charging accessories to quote separately.
+- **MOQ & lead time** — List units by barrel finish and accessory pack. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Ask for a tested iPad and app list, charging instructions and any required battery transport documents. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Write on the actual iPad without pairing and check for gaps in diagonal strokes.
+- Rest the palm on the screen and test tilt with a supported brush in the intended app.
+- Check tip replacement and confirm that the proposed USB-C cable fits the charging port.
+
+**Will it work with my iPad?**
+
+Include your iPad model and generation in the request so compatibility can be checked.
+
+**Does this stylus require Bluetooth pairing?**
+
+The listed model does not require Bluetooth pairing. Send the iPad model to check compatibility before ordering.
+
+### [TA-004 · Rugged iPad Case with Kickstand and Strap](https://portmotif.com/tablet-accessories/rugged-ipad-case-strap/)
+
+For field teams moving between handheld and desktop use, this case combines a removable strap and a rear stand. Select a shell by iPad model number.
+
+- **Material** — Silicone
+- **Stand** — Built-in
+- **Strap** — Removable
+- **Example fits** — iPad 10th gen, Air 4 or Air 5 by shell
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Mark an asset label area that stays visible with the strap attached and the stand folded.
+- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request the strap attachment drawing and test conditions for stand and anchor durability. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Match the shell to the device A-number and verify camera access.
+- Attach and remove the strap as instructed. Check that anchors seat securely.
+- Test the viewing position and confirm the stand closes before placing the case in storage.
+
+**Can we specify a drop test for a field deployment?**
+
+Include your test method, device and acceptance criteria. Request a matching report or agree on a sample test before ordering.
+
+**How do I request a branded sample and MOQ?**
+
+Use TA-004 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [TA-005 · EVA iPad Mini Case for Schools](https://portmotif.com/tablet-accessories/eva-ipad-mini-case-schools/)
+
+The handle and two-position stand suit shared classroom tablets. Separate older iPad mini models from mini 6 units when planning a school order.
+
+- **Material** — EVA foam
+- **Grip** — Carry handle
+- **Stand** — Two viewing angles
+- **Device** — iPad mini 1–5 or mini 6 by version
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Specify class colors and a location for asset IDs. Ask for a label sample on the textured EVA surface.
+- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Request outside dimensions with the handle included, plus material documents for the school purchasing policy. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Sort the devices by A-number and fit a sample to each group, including mini 6 separately.
+- Place the cased iPad in the charging cart and connect the actual cable with the handle in place.
+- Check both viewing angles on a desk and scan the asset label without removing the tablet.
+
+**Will a handled case fit a charging cart?**
+
+Measure slot width, depth and overhead clearance with the cable attached. Approve the fit on your own cart before ordering a full set.
+
+**How do I request a branded sample and MOQ?**
+
+Use TA-005 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+### [TA-006 · Detachable Bluetooth Keyboard Case for iPad](https://portmotif.com/tablet-accessories/detachable-bluetooth-ipad-keyboard-case/)
+
+This configuration lets users remove the keyboard while keeping the shell on the tablet. It uses Bluetooth pairing and suits buyers comparing wireless and three-pin options. Reference configuration. Share the iPad A-number and keyboard language. We need a matched sample and battery shipping records before confirming the order.
+
+- **Connection** — Bluetooth
+- **Format** — Detachable keyboard
+- **Input** — Keyboard and trackpad
+- **Device** — iPad (A16) or iPad 10th gen by version
+
+#### Customization and order terms
+
+- **Artwork & packaging** — Request a key map and packaging insert showing pairing and charging steps in the buyer’s language.
+- **MOQ & lead time** — List units by device version and finish. Port & Form checks minimums, sample fees and production timing with the partner factory before quoting.
+- **Documentation** — Ask for the Bluetooth model ID, applicable radio documents and battery shipping records for the quoted keyboard. Specify your destination market. Coverage is subject to document review.
+
+#### Sample checks
+
+- Pair the keyboard with the intended iPad and confirm the requested regional key layout.
+- Detach the keyboard and test typing and trackpad gestures at the normal desk distance.
+- Let the keyboard sleep and check reconnection after waking and after switching the tablet off and on.
+
+**How does this differ from TA-002?**
+
+TA-002 uses three contact pins. TA-006 needs Bluetooth pairing. Confirm how the keyboard charges and which cable is supplied before packing a kit.
+
+**How do I request a branded sample and MOQ?**
+
+Use TA-006 and list quantities by variant, logo position and packaging. Port & Form checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+
+**Which compliance documents are available?**
+
+Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+
+## Buying guides
+
+### [Product selection guides](https://portmotif.com/guides/)
+
+Compare specifications, check samples and prepare a bulk order by model.
+
+### [How to Buy Phone Cases in Bulk](https://portmotif.com/guides/buy-phone-cases-in-bulk/)
+
+Build a quantity list by phone model, finish and packaging version. A total quantity alone leaves the supplier guessing how many shells and printed packs to price.
+
+#### Example of a mixed order
+
+This example shows how a buyer might split 300 units. The figures illustrate the request format. Minimum quantities and available finishes depend on the factory and design.
+
+| Model | Example quote line |
+| --- | --- |
+| iPhone 17 | 150 units · black · plain retail sleeve |
+| iPhone 17 Pro | 100 units · black · branded sleeve |
+| iPhone 17 Pro Max | 50 units · blue · branded sleeve |
+
+If the order includes a store brand, compare the cost of a printed iPhone case with a clear case and a branded insert. A shared insert may work across several models if the pack dimensions and printed details match.
+
+#### Compare costs before approving production
+
+1. Ask which minimum applies to the shell, each color and each printed design. Check whether several models can share one packaging run.
+2. Request separate costs for samples, print setup, unit packaging and shipping to the same destination under the same trade terms.
+3. Approve the fit on each device. Match the sample’s finish, logo position and model label to the artwork and order sheet.
+
+#### Split the order by finish and shell
+
+For the iPhone 15 Plus silicone case, send the approved color swatch and quantity per color. For the rugged case with a kickstand, list the exact phone model and check stand stability on a sample. Ask for a separate minimum and unit price for each version.
+
+#### Buying questions
+
+**Can a supplier quote a mixed batch?**
+
+Send the split by model. We check whether the partner factory can combine quantities and which minimum applies to each variant.
+
+**How do I request a private label version?**
+
+Include the artwork size, placement, color reference, label text and barcode. Review the packaging and sample checklist before sending the request.
+
+### [How to Choose iPad Cases for Schools](https://portmotif.com/guides/choose-ipad-cases-for-schools/)
+
+Match iPad models to case samples, measure charging cart clearance and test asset labels before ordering covers for a school or district.
+
+#### Start with the device inventory
+
+Group devices by the A-number in Settings or on the back of the iPad. In Settings, tap General, then About, then tap the part number beside Model Number to reveal the A-number. Record the count and the cart type for each group. Leave student names and device serial numbers out of the quote.
+
+| Device group | What to specify |
+| --- | --- |
+| iPad mini 6 | A2567, A2568 or A2569. For a handle case, measure the full height including the handle and check access to the top button. |
+| iPad 10th generation | A2696, A2757, A2777 or A3162. Test the camera opening and cable plug with the stand folded flat. |
+| iPad (A16) | A3354, A3355 or A3356. Request confirmation for this generation even if the same cover is offered for the 10th generation. |
+
+Use [Apple’s iPad model list](https://support.apple.com/en-us/108043) for identification. Ask for the case mold reference and a fit sample for each group.
+
+#### Will the cased iPad fit the charging cart?
+
+Measure the narrowest clear gap between dividers at the front and rear. Then measure the thickest point on the closed case, including the folded stand, strap mount or stylus loop. Use the same units for both measurements.
+
+Example. A 25 mm opening and a 22 mm case leave 3 mm of total clearance. If a folded strap adds 4 mm at that point, the case is 1 mm too thick. Test an actual unit with the two neighboring slots occupied before ordering.
+
+#### Run a classroom trial
+
+1. Install the screen protector and case together. Check for lifting edges, blocked microphones and access to Touch ID.
+2. Insert the school’s cable fully. Close the cart door gently and check that the plug stays straight. Confirm charging with the adjacent devices connected.
+3. Have a staff member remove and return the device using one hand. Check that straps stay clear of neighboring slots and that the asset label scans in place.
+4. Use the school’s approved cleaning procedure on a spare sample. Inspect the grip, hinges and label after drying. Record any changes before approving the material.
+
+#### Split a 120-device order
+
+For 80 mini 6 devices and 40 tenth-generation iPads, request separate samples of the EVA handle case and strap case. Ask for a separate price for spare cases. Put the receiving location and device group on each carton so staff can distribute it without opening every box.
+
+#### School purchasing questions
+
+**What if the charging cart has not been selected?**
+
+Ask for the maximum occupied dimensions of each assembled sample, including the cable bend. Share those figures with the cart supplier and make final approval conditional on a loaded trial.
+
+**Can we use one cover for two generations?**
+
+Only approve a shared code after testing both devices. Keep their inventory counts separate so a later replacement order can be checked against the correct device.
+
+The cart and packaging illustrations are concepts. Dimensions in the example are hypothetical.
+
+#### Sample checklist
+
+- Record device A-numbers, counts and case references by group.
+- Check the screen protector, camera, microphone and top button.
+- Measure the closed case at its thickest point against the cart opening.
+- Charge the device with the door closed and neighboring slots occupied.
+- Test removal, cleaning and asset label scanning.
+- Confirm pack labels, spare quantities and receiving locations.
+
+### [How to Choose USB-C Wall Chargers for Your Brand](https://portmotif.com/guides/choose-usb-c-wall-chargers/)
+
+Compare power profiles, shared output and packaging minimums before approving a bulk order. Download a checklist for your sample review.
+
+#### Start with what plugs into each port
+
+A buyer ordering 300 conference kits needs to know which devices will be used together. A phone on its own, a tablet at a desk and a laptop charging alongside a phone call for different output profiles.
+
+| Device use | What to specify |
+| --- | --- |
+| Phone only | Check the phone’s USB Power Delivery profiles against a 20W adapter. Include the cable type and destination plug. |
+| Travel kit | For a 30W mini charger, ask for a list of fixed outputs and the programmable voltage and current range. Check that the cable fits the tray. |
+| Tablet or thin laptop | Compare the device input label with the 45W slim charger. Ask for the assembled dimensions with the intended plug. |
+| Laptop and phone | For a 65W dual-port charger, request the C1, C2 and simultaneous output table for the exact variant. |
+
+#### Three numbers to read on a charger specification
+
+Multiply volts by amps for a fixed output. At 9V and 2A, the adapter offers 18W at that setting. At 9V and 2.22A it offers about 20W. Compare each advertised profile with the one the intended device can request.
+
+For programmable power supply (PPS), check the voltage range, current limit and maximum power together. A charger rated for 30W cannot deliver 33W just because a range ends at 11V and the current limit is 3A.
+
+A laptop requiring 45W and a phone requiring 18W add up to 63W. A unit labeled 65W may still fail that requirement if the second port supplies only 12W when both are in use. Ask for the split before choosing a model.
+
+For a three-device desk, ask for the power split on the 100W multiport charger with all three ports occupied. For phone-only replenishment, compare 20W and 30W adapters for bulk iPhone orders and confirm whether a cable belongs in each pack.
+
+#### Set a separate quantity for each artwork file
+
+For 300 kits, list 300 adapters, 300 cables and the quantity of each printed insert. Check the minimum run for the housing print, custom color and retail box separately. If a run is too small, compare a standard box with a short-run sleeve. Availability and setup charges need written confirmation.
+
+#### Review a complete pack
+
+1. Match the report model and plug code to the sample label. Check the issuing body and scope with the supplier before using any compliance mark.
+2. Check the logo at actual size against a dimensioned proof. Keep electrical ratings and port labels legible.
+3. Use the actual tray, cable and insert. Make sure the plug cannot scratch the charger and scan the barcode through any outer wrap.
+
+#### Buying questions
+
+**Can I compare two chargers by wattage alone?**
+
+Check the connector count, supported voltage profiles and simultaneous output first. A device requiring a specific voltage may draw less than the rated maximum.
+
+**Can the same outer box serve several power ratings?**
+
+Check the tray, labeling rules and barcode for each version. Ask if a common box with separate model labels is possible before combining print quantities.
+
+#### Sample checklist
+
+- Match the exact model, plug and label to the requested market and documents.
+- Confirm fixed output profiles and PPS limits for the target device.
+- Record each port separately and the split under simultaneous use where applicable.
+- Compare the logo with the approved proof and check all electrical markings.
+- Fit the cable and insert, close the box and scan the SKU barcode.
+- Confirm artwork revisions, minimum runs and sample sign-off in writing.
+
+### [How to Connect an iPad Keyboard Case](https://portmotif.com/guides/connect-ipad-keyboard-case/)
+
+First identify how the keyboard connects. A contact keyboard seats against the tablet’s connector. A Bluetooth keyboard needs power and pairing through the iPad’s Bluetooth settings.
+
+#### Check the connection before pairing
+
+Confirm the iPad model and the keyboard revision on the packaging. Magnetic attachment describes how a tablet stays in place. Check the connection method separately.
+
+| Connection | Setup steps |
+| --- | --- |
+| Three-pin contact | For a compatible contact keyboard such as the listed TA-002, remove any extra cover, align the contacts and seat the tablet in its typing position. Open Notes and type. |
+| Bluetooth | Charge the keyboard, switch it on and enter pairing mode following its manual. Open Settings → Bluetooth, select the keyboard and follow any pairing prompt. |
+| Trackpad | Move the pointer, click, scroll and test gestures in the apps your buyers use. Check the iPadOS version if behavior differs between devices. |
+
+Reference for Apple keyboards · [Apple Smart Keyboard setup](https://support.apple.com/en-us/108361)
+
+For a detachable Bluetooth keyboard case, pair one keyboard at a time. Put a matching asset label on the keyboard and shell. After sleep, type a short line on each paired device to check that input goes to the right iPad.
+
+#### Test a mixed fleet before ordering
+
+1. Use the iPad model guide to record the A-number for each group.
+2. Test one unit per device and keyboard combination. Check language layout, punctuation and shortcuts as well as ordinary text.
+3. Close and reopen the case, then repeat the typing and trackpad checks. Record any need to reconnect or charge the keyboard.
+
+#### Buying questions
+
+**Why does the keyboard not appear in Bluetooth settings?**
+
+A contact keyboard may connect directly. Check the model instructions, the seating position and the contact surfaces. For a Bluetooth unit, confirm pairing mode.
+
+**What should I include in a keyboard case inquiry?**
+
+List the A-number, quantity, layout language, trackpad requirement and preferred connection method for each group.
+
+### [How Many Watts Is a Fast Charger?](https://portmotif.com/guides/fast-charger-wattage/)
+
+For many phones, 20W is a useful starting point. The fastest supported rate depends on the device, charging protocol and cable. A 65W adapter can still deliver 20W or less to a phone.
+
+#### Choose a power rating for the intended device
+
+For example, Apple specifies a 40W or higher adapter for its wired iPhone 17 fast-charge target of about 50% in 20 minutes under test conditions. Match the target device to the output available at one port.
+
+| Power class | How to use it in a buying brief |
+| --- | --- |
+| 20W | For a phone kit, check that the device accepts the adapter’s USB-C Power Delivery profiles. Specify whether a cable belongs in the box. |
+| 30W | For a phone or small tablet, check the device’s maximum input and whether it requires a particular charging mode. |
+| 45W | For devices that require Programmable Power Supply (PPS), ask for the supported voltage range and cable current. |
+| 65W | For a laptop or shared charger, confirm the required output with the other ports in use. |
+| 100W | A 20V, 5A setup needs a compatible source, device and 5A cable. Check data speed separately. |
+
+Reference · [Apple’s wired fast-charge requirements](https://support.apple.com/en-us/102574)
+
+For iPhone charger orders in bulk, separate the adapter count from the cable count. Record the phone generation and connector for each line so the quotation covers older Lightning devices and newer USB-C devices correctly.
+
+#### Compare two quotes for the same kit
+
+1. Ask both suppliers for the output profiles and power split with the same ports occupied.
+2. Specify the cable ends, length and current rating. Check whether the price covers a separate cable or an integrated lead.
+3. Compare samples on the same device at a similar starting battery level and temperature. Record the time to reach the same charge level.
+
+#### Buying questions
+
+**Is 20W fast charging?**
+
+It can be, when the phone supports the offered charging profile. Check the 20W USB-C PD charger against the devices in your order.
+
+**Does a 100W cable make a 20W charger faster?**
+
+The adapter still has a 20W ceiling. Check the cable specifications for connector fit and current capacity.
+
+### [How to Tell Which iPad Model You Have](https://portmotif.com/guides/identify-ipad-model-case-compatibility/)
+
+Use the iPad’s A-number to identify the device, then confirm which case, keyboard or stylus fits before ordering accessories in bulk.
+
+#### Find the iPad model number
+
+1. On the iPad, open Settings → General → About.
+2. Find Model Number. If the field shows a part number, tap it to reveal the model number beginning with A.
+3. Look up that A-number in [Apple’s iPad model list](https://support.apple.com/en-us/108043) and record the model name, generation and screen size.
+
+#### Match the accessory to the iPad
+
+| Accessory | What to verify |
+| --- | --- |
+| TA-002 keyboard case | The listed version covers iPad (A16) and iPad (10th generation) and uses a three-pin pogo connector. Confirm the A-number and keyboard layout for the version you plan to order. |
+| TA-001 PU folio | Confirm fit for the exact A-number. Check the shell and cutouts for the camera, buttons and charging port on a sample. |
+| TA-003 USB-C stylus | Confirm support for the exact iPad model. Test writing, palm rejection and tilt on that device if these features are part of your purchase requirements. |
+
+#### How to measure a tablet for a case
+
+Remove the old case and measure the device’s height, width and depth in millimeters. Note any raised camera area separately. Check an actual sample for button clearance and room for the charging plug, particularly if your fleet uses bulky cable ends.
+
+#### What to include in a bulk inquiry
+
+List the iPad A-number, accessory SKU and quantity for each variant. Add color, keyboard layout or packaging requirements as applicable. If you plan to sell one accessory for multiple iPad models, confirm each A-number on the packaging list before approving it.
+
+#### iPad compatibility questions
+
+**Will one case fit every iPad with the same screen size?**
+
+Fit depends on body dimensions, camera and port placement, and how the case attaches. Check the case’s supported A-numbers.
+
+**Which keyboard case should I check for iPad (A16)?**
+
+Start with TA-002. Send your iPad A-number and preferred keyboard layout with the inquiry so the order can be matched to the right version.
+
+### [Do iPhone 16 Cases Fit iPhone 17?](https://portmotif.com/guides/iphone-16-vs-17-case-fit/)
+
+Buy a case made for the iPhone 17. The standard iPhone 17 is 2 mm taller than the iPhone 16, so a close-fitting iPhone 16 shell can leave corners exposed or sit unevenly.
+
+#### Compare the two standard models
+
+Apple lists the following body dimensions. These measurements apply to the base phones only. Pro and Pro Max models need their own fit checks.
+
+| Body dimension | iPhone 16 → iPhone 17 |
+| --- | --- |
+| Height | 147.6 mm → 149.6 mm |
+| Width | 71.6 mm → 71.5 mm |
+| Depth | 7.80 mm → 7.95 mm |
+
+Dimensions from Apple · [iPhone 16](https://support.apple.com/en-us/121029) and [iPhone 17](https://support.apple.com/en-us/125089)
+
+#### Check a case sample before placing a bulk order
+
+1. Fit the exact device to the sample. Press lightly along each edge and check that the lip seats evenly around all four corners.
+2. Check the camera opening and flash clearance. Try the buttons, Camera Control and the widest USB-C plug you intend to bundle.
+3. Match the device name on the retail label to the tested shell. Keep separate quantities for iPhone 17, 17 Pro and 17 Pro Max.
+
+#### Buying questions
+
+**Can I use the same cutout template for every iPhone 17 case?**
+
+Request a template for each shell. Camera openings, button access and printable areas can vary even within the same generation.
+
+**How do I request a mixed order?**
+
+Use the phone case catalog to start a three-model quote. Enter the quantity for each model and remove any lines you do not need.
+
+### [What Is a Magnetic Phone Case?](https://portmotif.com/guides/magnetic-phone-cases/)
+
+A magnetic phone case contains magnets or an insert that helps an accessory attach. The right design depends on whether the buyer needs a mount, wallet, stand or wireless charger.
+
+#### Identify the attachment design
+
+Ask for a drawing of the insert and a finished sample. A case designed for a particular car mount can behave differently on a charging stand, even when the backs look similar.
+
+| Design detail | What to ask the supplier |
+| --- | --- |
+| Magnetic ring | Check the ring position relative to the phone and the intended accessory. Ask whether the case includes a separate alignment magnet. |
+| Metal plate | Identify its size and position. A plate over a charging coil can interfere with wireless charging. |
+| Shell and liner | Compare the thickness of the assembled back, including the liner and printed finish, with the approved sample. |
+
+For a clear case with a magnetic ring, request a rear view showing the insert and a side view showing its height. If the only requirement is hands-free viewing, compare a case with a built-in kickstand on the intended desk surface.
+
+#### Build a repeatable sample check
+
+1. Record the phone model, case revision, accessory model and orientation used in the test.
+2. Check attachment and removal, rotation on a stand and clearance around the camera. Repeat after fitting the finished sample several times.
+3. For a charging claim, verify sustained charging separately. Keep the approved sample and a record of the combinations tested.
+
+#### Buying questions
+
+**What should I specify for a branded magnetic case?**
+
+Mark the print area on the case drawing and request a decorated sample. Check the logo with the accessory both attached and removed.
+
+**Can I use one magnetic case for several phone models?**
+
+Confirm shell dimensions and cutouts first. A shared ring position alone cannot establish fit.
+
+### [How to Order Custom Charging Cables in Bulk](https://portmotif.com/guides/order-custom-charging-cables/)
+
+Specify both connectors, split quantities by length and review logo placement. Use the downloadable checklist to record sample results.
+
+#### Split a cable order by the adapter end
+
+Suppose a distributor needs 500 branded charging cables for an event. All phones have USB-C ports, but 200 charging stations still use rectangular USB-A sockets. One cable type would leave part of the order unusable.
+
+| Example line | What to specify |
+| --- | --- |
+| 300 units | CB-003, USB-C to USB-C, 1 m. Request the charging profile and USB 2.0 data check. |
+| 200 units | CB-005, USB-A to USB-C, 1 m. Verify the required current against the USB-A source. |
+| 500 sleeves | Use one logo file and two connector labels. Confirm whether the two versions can share a print run. |
+
+These quantities illustrate a request. We check the minimum for each model, length, color and artwork version with the partner factory.
+
+#### Specify how the cable will be used
+
+For a laptop kit, list the required voltage and current. A 20V device drawing 5A requires a cable rated for that current. Ask for an electronic marker readout for the proposed cable. If the device needs video output or high-speed storage, list that separately. A charging rating alone cannot establish either capability.
+
+If you are sourcing a braided USB-C cable to your own specification, give the required wattage and data rate before commissioning a print proof. For a retractable USB-C cable, ask for a drawing of the reel face and test whether the artwork rubs against the packaging.
+
+#### Choose where the logo should appear
+
+A connector mark stays visible after unboxing. A removable band can carry a larger design. For multiple events, ask whether a shared cable design can use different sleeves. Send a vector logo with a color reference and the preferred width in millimeters.
+
+#### Compare samples at the ordered length
+
+1. Fit each plug through the opening in the target case. Check both ends of the cable.
+2. Request voltage-drop data at the intended current for each length. Check file transfer on a known data-capable device and host.
+3. Compare the mark with the approved proof. Record the agreed rub test, the result and the artwork revision.
+4. Pack the finished coil in the actual sleeve. Check that the longer version still fits and that a scanner reads the barcode.
+
+#### Buying questions
+
+**Can I substitute a 2 m sample for a 1 m production run?**
+
+Use it to review the look of the braid. Check the electrical performance, finished coil and label again at the length being ordered.
+
+**Which costs should I compare between quotes?**
+
+Use the same destination and shipping terms. Separate the cable, print setup, sample, packaging, assembly and freight charges. Ask which costs recur on a repeat order.
+
+#### Sample checklist
+
+- Verify both connector types, cable length, braid color and sample revision.
+- Check connector fit with the intended device and case.
+- Review the electrical test at the ordered length and current.
+- Verify data transfer and any specified e-marker requirements.
+- Check logo legibility, placement and rub-test result against the approved proof.
+- Check coil fit, barcode and label for each length and connector combination.
+
+### [TPU vs. PC Phone Cases for Private Label Orders](https://portmotif.com/guides/tpu-vs-pc-phone-cases/)
+
+Compare clear TPU, rigid polycarbonate and hybrid phone cases. Check print areas, fit and minimum quantities for each model before approving a bulk order.
+
+#### Which part of the case needs to flex?
+
+For a flexible, one-piece clear case, start with thermoplastic polyurethane (TPU). For a rigid surface that carries artwork, ask for a polycarbonate (PC) back. A hybrid can use both. Check a cross-section or a disassembled sample to see whether the softer material covers the corners, wraps the rim or forms a separate liner.
+
+| Construction | What to specify |
+| --- | --- |
+| One-piece TPU | For a clear retail range, specify the tint and surface texture. Put the insert behind the case and check whether it leaves visible contact patches. |
+| Rigid PC shell | Request the exact print process and coating. Check the corners for stress marks after fitting and removing the shell. |
+| PC with TPU | Specify whether the layers separate. Fit the liner first if the two parts are removable, then inspect the seam around each button and port. |
+
+Ordering a soft-touch finish? A liquid silicone case with a microfiber lining needs a separate color swatch and print trial. A proof on a PC back cannot establish how ink will adhere to silicone.
+
+#### How to review a print proof
+
+Request a full-size template with the trim line, bleed and printable area marked. A clear back may need white ink behind the colors. Ask for a proof on the specified material, then view it against a light phone and a dark phone. Keep a signed sample for comparison with the first production batch.
+
+If you plan to print in-house, send the printing method and equipment requirements before ordering blanks. A clear TPU case sold for printing does not establish that it accepts sublimation. Confirm the coating, process limits and adhesion on a spare shell before buying a full batch.
+
+#### When one design creates four order lines
+
+Suppose you want 180 cases for iPhone 17 and 120 for iPhone 17 Pro. Splitting each model equally between two colors creates four quantities of 90, 90, 60 and 60. Ask whether the factory applies its minimum to each color and mold, then check the print run and the box order separately. If the smaller runs fall short, price a shared box with model-specific labels.
+
+Compare the clear TPU case with the two-layer printed case. For a magnetic version, add a ring alignment check with the intended charger.
+
+#### Material questions
+
+**Does TPU or PC offer better drop protection?**
+
+Material alone cannot predict the result. Ask for the test height, surface, orientations, device, sample count and pass criteria for the finished case. Match the report to the construction you plan to order.
+
+**Can I claim that a clear case will stay clear?**
+
+Ask for the exposure conditions, test duration and measured color change against an untreated control. Keep a retained sample and agree on an acceptance threshold before using a durability claim.
+
+Illustrations show original design concepts. Use the actual mold drawing for dimensions.
+
+#### Sample checklist
+
+- Match the device, mold ID and material layers to the order line.
+- Fit the case and test buttons, cable clearance and camera access.
+- Check the artwork revision against the template for this mold.
+- Approve color, opacity and adhesion on the finished material.
+- Match the model label and barcode to the case inside.
+- Confirm minimums separately for each model, color, print and package.
+
+### [Are All USB-C Cables the Same?](https://portmotif.com/guides/usb-c-cable-charging-and-data/)
+
+USB-C cables share the same plug shape on the USB-C end. Check connector type at both ends, charging wattage and data speed when comparing cables for a bulk order.
+
+#### Compare charging power and data speed
+
+| Specification | What to verify |
+| --- | --- |
+| Connectors | Match both ends to the equipment. Choose USB-C to USB-C for a USB-C charger and device, or USB-A to USB-C when the charger has a USB-A port. |
+| Charging power | For USB Power Delivery, check the power profiles shared by the charger and device, then confirm the cable can handle the required voltage and current. |
+| Data speed | Ask for the rated data speed separately from the wattage. Check that the host and device also support the target speed. |
+| Length | Specify the length needed for each SKU. Verify the power and data ratings on a sample of that length. |
+
+#### Choose a cable for your assortment
+
+- CB-002 100W braided USB-C cable lists up to 100W (20V/5A) and USB 2.0 data transfer up to 480 Mbps. Consider it for charging bundles that only require USB 2.0 data.
+- CB-001 braided USB-C to USB-C cable is an option for accessory assortments and charger bundles. Confirm the length, color, charging wattage and data speed for your requested configuration.
+
+#### How to check a USB-C cable for data transfer
+
+Connect a device with a known data port to a computer using the sample. Unlock the device, allow access and select file transfer if prompted. Copy a test file in both directions. If it fails, repeat with a known working data cable on the same ports to isolate the cause.
+
+To check wattage, match the printed rating or model number to the specification for that length. A successful file transfer tells you nothing about the cable’s maximum current.
+
+#### What to include in a bulk inquiry
+
+List the SKU, target devices and charger ports, required wattage and data speed, cable length and quantity by variant. Include logo or packaging requirements when relevant. To approve a sample, check both charging and file transfer on the equipment your buyers will use.
+
+#### How to read a cable listing that only gives current
+
+The CB-006 retractable USB-C cable lists 5A and USB 2.0. A current rating alone cannot establish the maximum charging power. Confirm the supported voltage and electronic marking before printing a wattage on the box. For a travel kit, measure the usable cable length with the reel extended.
+
+#### USB-C cable buying questions
+
+**Do all USB-C cables transfer data?**
+
+Some cables are sold for charging only. Confirm that the cable supports data transfer and ask for its rated data speed if buyers need to sync or transfer files.
+
+**Will a 100W USB-C cable always charge at 100W?**
+
+100W is the cable’s listed maximum. Actual charging power depends on what the charger and device negotiate within the cable’s limits.
+
+### [What Is a GaN Charger?](https://portmotif.com/guides/what-is-a-gan-charger/)
+
+A GaN charger uses gallium nitride in its power electronics. Faster switching can help designers reduce energy losses and build a smaller adapter for a given power rating.
+
+#### Compare two chargers with the same wattage
+
+For a buyer comparing two 65W adapters, the useful differences are often the size in a retail box, how the ports share power and what happens during sustained use. Ask for the figures for the exact plug version.
+
+| Comparison | Evidence to request |
+| --- | --- |
+| Dimensions | Body length, width and depth, including the plug in its packed position. Check clearance on a power strip. |
+| Output | Maximum output for each connection alone and the split when the built-in lead and other ports are in use. |
+| Temperature | Test conditions including load, ambient temperature, duration and measurement point. Compare like conditions. |
+| Retractable lead | Usable extension length, connector clearance and results for the requested extension and retraction cycle test. |
+
+Technical reference · [Texas Instruments on GaN switching performance](https://www.ti.com/lit/SLYT801)
+
+A dual USB-C charger and a charger with a retractable lead can carry the same 65W rating. Compare the output available to a laptop when a phone is connected, then check the cable reach at a desk outlet.
+
+#### Review the sample with a purchasing team
+
+1. List the device combinations buyers will use together, such as a laptop on the built-in cable and a phone on a second port.
+2. Ask the factory to identify the power split for each combination. Check the sample with the target devices.
+3. Record the model, plug, label, sample revision and required reports before approving packaging artwork.
+
+#### Buying questions
+
+**Is GaN the same as USB PD?**
+
+GaN describes a semiconductor material. USB PD describes how the charger and device agree on power. Check the specific port for PD support.
+
+**Does GaN guarantee a cooler enclosure?**
+
+Temperature depends on enclosure size, airflow, load and circuit design. Request test results under the conditions your buyer specifies.
+
+### [What Is a MagSafe Case?](https://portmotif.com/guides/what-is-a-magsafe-case/)
+
+A MagSafe case uses a ring of magnets to align compatible chargers and accessories with an iPhone. Correct alignment helps a charging puck sit over the phone’s wireless charging coil.
+
+#### What the magnetic ring does
+
+A wallet needs a secure hold. A charging puck also needs the coils to line up through the case. A strong attachment alone cannot tell a buyer how well the phone will charge.
+
+| Accessory | What to check on the finished case |
+| --- | --- |
+| Charger | Attach the puck to the cased phone. Check that charging starts and stays active when the phone is set down. |
+| Wallet | Check for camera clearance, rotation and movement when the phone goes into a pocket. |
+| Stand | Test portrait and landscape use with the heaviest phone in the proposed range. Check for interference from the camera lip. |
+
+Reference · [Apple’s MagSafe charging instructions](https://support.apple.com/en-us/105047)
+
+On a clear magnetic iPhone case, inspect the ring with the intended phone installed. Check that the puck sits flat beside the camera lip. Ask for evidence for the exact phone, case and charging accessory before printing a compatibility claim.
+
+#### Decide what belongs on the retail box
+
+1. Identify every phone and accessory combination that the packaging will name.
+2. Check the final shell, decoration and liner together. Extra thickness can change how a charger sits.
+3. Request evidence for each compatibility claim. Confirm authorization separately before using any certification badge.
+
+#### Buying questions
+
+**Does every magnetic case support MagSafe charging?**
+
+A magnetic attachment can serve a mount or wallet. Confirm charging with the actual phone, case, charger and adapter before describing a case as compatible.
+
+**Will a case increase the charging wattage?**
+
+The phone, charger, adapter and operating conditions determine available charging power. The ring helps position the charger.
+
+### [What Is a PD Charger?](https://portmotif.com/guides/what-is-a-pd-charger/)
+
+A USB Power Delivery (PD) charger offers power profiles over USB-C. A connected device requests a profile it supports, within the limits of the charger and cable.
+
+#### How to read an output label
+
+Multiply volts by amps to get watts for one output profile. The examples below show the calculation. Ask for the actual label of the model you plan to buy.
+
+| Example profile | What the figures tell you |
+| --- | --- |
+| 5V × 3A | 15W at this profile. A device drawing less current uses less power. |
+| 9V × 2.22A | About 20W. A phone must support this profile to use it. |
+| 20V × 3.25A | 65W. Current above 3A requires a suitable 5A electronically marked USB-C cable. |
+
+Technical reference · [USB-IF overview of USB Power Delivery](https://www.usb.org/usb-charger-pd)
+
+Identify the device’s required voltage and current first. For example, a laptop that requests 20V at 2.25A needs a matching profile. Ask for the output table on the 45W USB-C charger before selecting it for that device.
+
+#### Specify a PD charger for a bundle
+
+1. Check which fixed voltage profiles or adjustable PPS ranges the target device needs.
+2. Ask for the output label for the intended plug version. For multiport models, request the output table when other devices are connected.
+3. Match the cable to the highest current the bundle requires. Verify the sample with the actual device and cable.
+
+#### Buying questions
+
+**Can I add all the wattages printed for one port?**
+
+Each profile describes a possible operating point. The device selects one at a time. Use the manufacturer’s combined output table for multiple ports.
+
+**Does USB-C always mean PD?**
+
+USB-C identifies the connector. Confirm Power Delivery support and the offered profiles on each port.

@@ -1,0 +1,59 @@
+:root{--paper:#f8fafc;--white:#fff;--ink:#12273c;--muted:#47596d;--line:#cdd9e6;--blue:#164bd3;--blue-dark:#143ba5;--soft:#edf3ff;--forest:#183045;--forest-deep:#12273c;--pale:#eff5ff;--lime:#c5dbff;--header-height:72px}
+body{background:var(--paper)}
+.site-header{background:#fff;color:var(--ink);border-color:var(--line)}
+.site-header .brand,.wide-nav a{color:var(--ink)}
+.wide-nav a:hover,.wide-nav a[aria-current],.compact-nav nav a:hover{color:var(--blue)}
+.mark{background:var(--blue);border-radius:6px}
+.mark:after{border-color:white}
+.mark:before{background:white}
+.header-quote{border-color:var(--blue);color:var(--blue)}
+.header-quote:hover{color:white;background:var(--blue);border-color:var(--blue)}
+.site-header :focus-visible{outline-color:var(--blue)}
+.compact-nav summary,.compact-nav nav a{color:var(--ink)}
+.compact-nav nav{background:#fff;border-color:var(--line)}
+.blue-opening{background:#eef4fa;border-bottom:1px solid var(--line)}
+.blue-opening-grid{display:grid;grid-template-columns:1fr .86fr;gap:clamp(34px,6vw,108px);min-height:min(710px,calc(100svh - var(--header-height)));align-items:center;padding-block:58px}
+.blue-copy h1{font-size:clamp(2.4rem,5.05vw,4.9rem);line-height:1.04;margin:0;max-width:12ch}
+.blue-copy .lead{font-size:1.12rem;max-width:41ch;margin-top:21px}
+.blue-copy .actions{margin-top:25px}
+.quick-catalog{background:#fbfdff;padding:24px;border:1px solid #bdcddd;border-radius:12px}
+.quick-catalog h2{font-size:1.38rem;margin:0 0 15px}
+.quick-row{display:grid;grid-template-columns:82px minmax(0,1fr) 20px;gap:14px;align-items:center;min-height:78px;padding:7px 6px 7px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.quick-row:hover{background:#eef4ff;color:var(--blue)}
+.quick-row .photo{border-radius:6px;aspect-ratio:4/3}
+.quick-row strong,.quick-row small{display:block}
+.quick-row strong{font-family:Sora,system-ui,sans-serif;font-weight:650;font-size:.96rem}
+.quick-row small{font-size:.81rem;margin-top:3px;color:var(--muted);line-height:1.35}
+.row-arrow{width:8px;height:8px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(-45deg);margin-inline:auto}
+.blue-feature .block,.guide-band .block{padding-block:58px}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.feature-card{display:grid;grid-template-columns:.88fr 1fr;align-items:center;gap:19px;border:1px solid var(--line);border-radius:11px;overflow:hidden;color:var(--ink);text-decoration:none;background:white}
+.feature-card .photo{border-radius:0}
+.feature-card>div:last-child{padding:13px 20px 13px 0}
+.feature-card p{font-size:.88rem;color:var(--muted);margin-top:8px}
+.feature-card .row-arrow{display:block;margin:13px 0 4px 2px;color:var(--blue)}
+.feature-card:hover{border-color:#7698dd}
+.guide-band{background:#e8f0ff;border-color:#d4e0fa}
+.home-quote{background:#d2e3ff}
+.home-quote p{color:#2f4b69}
+.home-quote .button{background:var(--blue);border-color:var(--blue)}
+.footer{background:#12273c}
+.footer a:hover{color:#c5dbff}
+@media (prefers-reduced-motion:no-preference){.blue-copy{animation:enter .6s cubic-bezier(.18,.8,.24,1) backwards}}
+@media(max-width:1050px){.blue-opening-grid{gap:35px;grid-template-columns:1fr .96fr}}
+@media(max-width:900px){.desktop-break{display:none}.quick-catalog{padding:17px}.quick-row{grid-template-columns:67px minmax(0,1fr) 12px;gap:9px;min-height:67px}.blue-opening-grid{min-height:auto}.feature-card h3{font-size:1.05rem}}
+@media(max-width:660px){
+ :root{--header-height:65px}
+ .blue-opening-grid{grid-template-columns:1fr;gap:25px;padding-block:30px}
+ .blue-copy h1{font-size:clamp(2.15rem,9.65vw,4rem);max-width:13ch}
+ .blue-copy .lead{font-size:1rem;margin-top:12px}
+ .blue-copy .actions{margin-top:17px}
+ .quick-catalog{padding:15px 13px}
+ .quick-catalog h2{margin-bottom:10px}
+ .quick-row{grid-template-columns:60px minmax(0,1fr) 12px;min-height:65px;padding-block:6px}
+ .quick-row strong{font-size:.86rem}
+ .quick-row small{font-size:.76rem}
+ .blue-feature .block,.guide-band .block{padding-block:39px}
+ .feature-grid{grid-template-columns:1fr;gap:12px}
+ .feature-card{gap:13px}
+}

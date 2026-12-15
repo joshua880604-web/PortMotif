@@ -1,0 +1,722 @@
+const form = document.querySelector("#quote-form");
+if (form) {
+  const template = document.querySelector("#line-template");
+  const lines = document.querySelector("#quote-lines");
+  const result = document.querySelector("#quote-result");
+  const draft = document.querySelector("#quote-text");
+  const status = document.querySelector("#quote-status");
+  const emailDraft = document.querySelector("#open-quote-email");
+
+  const reviewHint = document.querySelector("#review-hint");
+  function invalidateDraft() {
+    result.hidden = true;
+    draft.value = "";
+    emailDraft.removeAttribute("href");
+  }
+
+  const summary = document.querySelector("#line-summary");
+  const pasteHelp = document.querySelector("#quote-paste");
+  function summarize() {
+    const rows = Array.from(lines.children);
+    let pending = 0, units = 0;
+    rows.forEach((row, i) => {
+      const sku = row.querySelector("select").value;
+      const n = Number(row.querySelector('input[name="quantity"]').value);
+      const remove = row.querySelector(".remove-line");
+      remove.setAttribute("aria-label", "Remove line " + (i + 1) + (sku ? " (" + sku + ")" : ""));
+      if (!sku || !Number.isInteger(n) || n < 1 || n > 999999999) pending++;
+      else units += n;
+    });
+    const count = rows.length;
+    summary.textContent = count + (count === 1 ? " product line" : " product lines") +
+      (pending ? " · Choose a product and quantity for " + pending + (pending === 1 ? " line." : " lines.")
+               : " · " + units.toLocaleString("en-US") + (units === 1 ? " unit total" : " units total"));
+  }
+
+  function syncRows() {
+    invalidateDraft();
+    summarize();
+    lines.querySelectorAll(".remove-line").forEach(button => {
+      button.disabled = lines.children.length === 1;
+    });
+  }
+
+  function addLine(sku, variant = "", quantity, packaging = "", after = null) {
+    const fragment = template.content.cloneNode(true);
+    const row = fragment.firstElementChild;
+    const select = row.querySelector("select");
+    if (Array.from(select.options).some(option => option.value === sku)) select.value = sku;
+    if (quantity) row.querySelector('input[name="quantity"]').value = String(quantity);
+    const notes = row.querySelector('input[name="variant"]');
+    const pack = row.querySelector('input[name="casepack"]');
+    const packsBySku = new Map([[select.value, packaging]]);
+    pack.addEventListener("input", () => packsBySku.set(select.value, pack.value));
+    const variantsBySku = new Map([[select.value, variant]]);
+    const preview = row.querySelector(".rfq-model");
+    const duplicate = row.querySelector(".add-variant");
+    duplicate.addEventListener("click", () => {
+      if (!select.value) return;
+      // Keep the specification and packing editable. Never double the unit count.
+      const copy = addLine(select.value, notes.value, null, pack.value, row).closest(".quote-line");
+      copy.querySelector('[name="variant"]').select();
+      copy.querySelector('[name="variant"]').dispatchEvent(new Event("input", {bubbles:true}));
+    });
+    function updateVariant() {
+      const chosen = select.selectedOptions[0];
+      preview.hidden = !chosen.dataset.path;
+      if (!preview.hidden) {
+        preview.querySelector("img").src = chosen.dataset.photo;
+        preview.querySelector("strong").textContent = chosen.textContent;
+        const details = preview.querySelector("a");
+        details.href = chosen.dataset.path;
+        details.setAttribute("aria-label","View specifications for " + select.value + " in a new tab");
+        duplicate.setAttribute("aria-label","Add another variant of " + select.value);
+      }
+      notes.placeholder = select.selectedOptions[0].dataset.hint || "Model, color or other requirements";
+      pack.value = packsBySku.get(select.value) || "";
+      notes.value = variantsBySku.get(select.value) || "";
+    }
+    updateVariant();
+    notes.addEventListener("input", () => variantsBySku.set(select.value, notes.value));
+    select.addEventListener("change", updateVariant);
+    row.querySelector(".remove-line").addEventListener("click", () => {
+      const next = row.nextElementSibling || row.previousElementSibling;
+      row.remove();
+      syncRows();
+      flagChange();
+      next?.querySelector("select").focus();
+    });
+    if (after) after.after(fragment);
+    else lines.append(fragment);
+    syncRows();
+    return select;
+  }
+
+  const params = new URLSearchParams(location.search);
+  const projectNotes = new Map(Object.entries({
+    "iphone-bulk": "Bulk chargers for iPhone. Confirm target devices, plug, output profiles, sample terms and minimums. Quote adapters, cables and packing separately.",
+    "clear-cases": "Clear TPU cases. Confirm each mold and minimum quantity separately. Quote individual model labels.",
+    "assortment": "Mixed accessory order. Please quote each item, kit assembly and packaging separately, with minimums by model.",
+    "education": "School iPad cases. Please confirm model fit, sample terms, minimums by device and options for classroom labels.",
+    "private-label": "Private label phone cases. Please quote case, decoration and packaging separately, including minimums per design, setup charges and sample terms.",
+    "branded-cables": "Custom charging cables. Please confirm available logo areas, minimums by length and color, sample charges and packaging options.",
+    "branded-chargers": "Custom phone chargers. Please confirm the print area, plug version, artwork proof, setup charges, sample terms and minimums by model.",
+    "kit": "Charger and cable kit. Please quote the adapter, cable and shared packaging separately. Confirm plug options, output profiles and available compliance documents for the selected models."
+}));
+  const notesField = form.elements.namedItem("requirements");
+  const termsCheck = document.querySelector("#written-terms");
+  if (params.get("terms") === "review") termsCheck.checked = true;
+  const project = params.get("project");
+  const brandingOptions = new Map(Object.entries({
+    "iphone-bulk": {"shared":"One box per set","separate":"Separate packs","sleeve":"Branded sleeve"},
+    "education": {
+        "school": "School logo",
+        "asset": "Individual asset labels",
+        "both": "Logo and asset labels",
+        "plain": "No branding"
+    },
+    "private-label": {
+        "print": "Logo or artwork on case",
+        "pack": "Branded packaging only",
+        "both": "Case and packaging"
+    },
+    "branded-chargers": {
+        "housing": "Logo on charger housing",
+        "pack": "Branded packaging only",
+        "both": "Logo on charger and packaging"
+    },
+    "branded-cables": {
+        "shell": "Logo on connector housing",
+        "band": "Logo on cable tie or band",
+        "pack": "Branded packaging only"
+    }
+}));
+  const choices = brandingOptions.get(project);
+  const choice = params.get("branding");
+  const selected = choices && Object.hasOwn(choices, choice) ? choices[choice] : "";
+  const examples = new Map(Object.entries({
+  "clear": {"project":"clear-cases","rows":[["PC-002","iPhone 15",150],["PC-002","iPhone 16",100]],"note":"Please separate the two batches by model and check the barcode for each."},
+  "iphone": {"project":"iphone-bulk","rows":[["CH-001","US plug",220],["CB-003","1 m",200]],"note":"Pack 200 adapter and cable sets and 20 extra adapters separately."},
+  "cases": {
+    "project": "private-label",
+    "rows": [
+      [
+        "PC-006",
+        "iPhone 17",
+        180
+      ],
+      [
+        "PC-006",
+        "iPhone 17 Pro",
+        120
+      ]
+    ],
+    "note": "Please check mold availability for both phones and provide a separate artwork proof and model label for each."
+  },
+  "schools": {
+    "project": "education",
+    "rows": [
+      [
+        "TA-005",
+        "iPad mini 6",
+        80
+      ],
+      [
+        "TA-004",
+        "iPad 10th generation",
+        40
+      ]
+    ],
+    "note": "Please quote one sample of each case for a charging cart fit check. I will confirm device A-numbers before ordering."
+  },
+  "chargers": {
+    "project": "branded-chargers",
+    "rows": [
+      [
+        "CH-003",
+        "US plug",
+        300
+      ],
+      [
+        "CB-003",
+        "1 m",
+        300
+      ]
+    ],
+    "note": "Please quote kits with one charger and one cable in each, a logo on the adapter and a shared printed sleeve."
+  },
+  "cables": {
+    "project": "branded-cables",
+    "rows": [
+      [
+        "CB-003",
+        "1 m, USB-C to USB-C",
+        300
+      ],
+      [
+        "CB-005",
+        "1 m, USB-A to USB-C",
+        200
+      ]
+    ],
+    "note": "Please use one logo on both sleeves and a different connector label for each type."
+  },
+  "mixed": {
+    "project": "assortment",
+    "rows": [
+      [
+        "CH-003",
+        "US plug",
+        100
+      ],
+      [
+        "CB-003",
+        "1 m",
+        120
+      ],
+      [
+        "PC-002",
+        "iPhone 17",
+        40
+      ]
+    ],
+    "note": "Pack one cable with each adapter. Pack the remaining cables and phone cases separately."
+  }
+}));
+  function readProgram() {
+    if (project || params.has("sku") || !params.has("program")) return null;
+    const offers = {
+      "promo": {
+        "note": "Promotional phone accessories. Quote each product separately and confirm imprint area, setup fees, minimums and sample timing by design.",
+        "items": {
+          "cable": [
+            "Braided USB-C cable",
+            [
+              [
+                "CB-003",
+                "1 m, USB-C to USB-C, 60W"
+              ]
+            ]
+          ],
+          "case": [
+            "Custom printed phone case",
+            [
+              [
+                "PC-006",
+                "Confirm iPhone model and artwork revision"
+              ]
+            ]
+          ],
+          "adapter": [
+            "Mini GaN wall charger",
+            [
+              [
+                "CH-003",
+                "US plug requested, 30W"
+              ]
+            ]
+          ]
+        }
+      },
+      "kits": {
+        "note": "Custom charging kits. Pack one adapter and one cable per kit. Quote the components, shared packaging and assembly separately. Confirm plug, output profiles and minimums.",
+        "items": {
+          "essential": [
+            "Essential charging kit",
+            [
+              [
+                "CH-001",
+                "US plug, 20W USB-C PD"
+              ],
+              [
+                "CB-003",
+                "1 m, USB-C to USB-C, 60W"
+              ]
+            ]
+          ],
+          "fast": [
+            "Fast charging kit",
+            [
+              [
+                "CH-003",
+                "US plug requested, 30W GaN"
+              ],
+              [
+                "CB-003",
+                "1 m, USB-C to USB-C, 60W"
+              ]
+            ]
+          ],
+          "business": [
+            "Business charging kit",
+            [
+              [
+                "CH-005",
+                "US plug requested, 65W total, confirm shared output"
+              ],
+              [
+                "CB-002",
+                "100W USB-C, 5A, confirm length"
+              ]
+            ]
+          ],
+          "premium": [
+            "Premium charging kit",
+            [
+              [
+                "CH-006",
+                "US plug requested, 100W total, confirm output by port"
+              ],
+              [
+                "CB-004",
+                "1 m, USB-C to USB-C, up to 240W"
+              ]
+            ]
+          ]
+        }
+      },
+      "gifts": {
+        "note": "Corporate tech gifts. Pack one of each item per gift. Please quote the items, decoration, assembly and gift packaging separately, with minimums and sample lead time.",
+        "items": {
+          "tablet": [
+            "Field team tablet set",
+            [
+              [
+                "TA-001",
+                "PU folio, confirm iPad A-number"
+              ],
+              [
+                "TA-003",
+                "USB-C stylus, verify iPad and app compatibility"
+              ]
+            ]
+          ],
+          "welcome": [
+            "Employee welcome set",
+            [
+              [
+                "CH-003",
+                "US plug requested, 30W GaN"
+              ],
+              [
+                "CB-003",
+                "1 m, USB-C to USB-C, 60W"
+              ]
+            ]
+          ],
+          "client": [
+            "Client presentation set",
+            [
+              [
+                "CH-005",
+                "US plug requested, check power split"
+              ],
+              [
+                "CB-002",
+                "USB-C to USB-C, 100W, confirm length"
+              ]
+            ]
+          ]
+        }
+      }
+    };
+    const key = params.get("program");
+    if (!Object.hasOwn(offers, key)) return null;
+    const offer = offers[key];
+    const selected = [...new Set(params.getAll("pick"))];
+    const count = params.get("count");
+    if (!selected.length || (key !== "promo" && selected.length !== 1) ||
+        !selected.every(id => Object.hasOwn(offer.items, id)) || !/^[1-9][0-9]{0,8}$/.test(count)) return null;
+    const choices = selected.map(id => offer.items[id]);
+    const logo = new Map([
+      ["product", "Product logo"], ["pack", "Branded packaging only"],
+      ["both", "Logo on product and packaging"], ["check", "Compare logo positions"]
+    ]).get(params.get("imprint"));
+    const pack = new Map([
+      ["box", "Fitted box"], ["sleeve", "Printed sleeve"], ["compare", "Compare box and sleeve"]
+    ]).get(params.get("pack"));
+    const color = (params.get("color") || "").trim().replace(/\s+/g, " ").slice(0,80);
+    const sampleOrder = new Map([
+      ["promo/cable", "Place the logo on the cable band and confirm the printable area."],
+      ["kits/business", "Check the adapter logo and outer box artwork on a packed sample."],
+      ["gifts/tablet", "Confirm tablet fit and stylus support in the intended app before sampling."]
+    ]);
+    const note = [
+      offer.note,
+      params.get("demo") === "1" && sampleOrder.get(key + "/" + selected.join(",")),
+      color && "Color or finish: " + color,
+      "Selection: " + choices.map(item => item[0]).join(", "),
+      logo && "Branding: " + logo,
+      pack && "Packaging: " + pack,
+      params.get("proof") === "1" && "Include sample costs and timing."
+    ].filter(Boolean).join("\n");
+    return {items: choices.flatMap(item => item[1]), count: Number(count), note};
+  }
+  const order = readProgram();
+
+  const products = params.getAll("sku");
+  const variants = params.getAll("variant");
+  const example = examples.get(params.get("example"));
+  const useExample = example && project === example.project &&
+    products.length === example.rows.length &&
+    example.rows.every(([sku, variant], i) => products[i] === sku && variants[i] === variant);
+  if (useExample || (order && params.get("demo") === "1")) document.querySelector("#example-notice").hidden = false;
+  const options = template.content.querySelector("select").options;
+  const validProducts = new Set(Array.from(options, option => option.value).filter(Boolean));
+  const fromDetail = products.length === 1 && validProducts.has(products[0]) && !project && !useExample;
+  const units = fromDetail && params.get("units");
+  const quantity = units && /^[1-9][0-9]{0,8}$/.test(units) ? Number(units) : null;
+  const extras = fromDetail ? [
+    params.get("sample") === "1" && "Please quote a sample and its lead time.",
+    params.get("docs") === "1" && "Please list available compliance documents for this model.",
+    params.get("oem") === "1" && "Please include logo and packaging options with minimum quantities."
+  ] : [];
+  const isCustom = fromDetail && params.get("brief") === "custom";
+  const customFields = [];
+  let companion = null;
+  if (isCustom) {
+    const decoration = new Map([
+      ["product", "Product only"], ["package", "Packaging only"],
+      ["both", "Product and packaging"]
+    ]).get(params.get("decoration"));
+    const packing = new Map([
+      ["box", "Retail box"], ["sleeve", "Printed sleeve"],
+      ["label", "Label or insert"], ["bulk", "Bulk packing"]
+    ]).get(params.get("packing"));
+    const briefText = (key, length) => (params.get(key) || "").replace(/\s+/g, " ").trim().slice(0, length);
+    const color = briefText("shade", 80);
+    const placement = briefText("placement", 100);
+    customFields.push(
+      "Private label request for " + products[0] + ". Please confirm minimums, setup costs and production lead time.",
+      decoration && "Branding: " + decoration,
+      color && "Color or finish: " + color,
+      placement && "Logo placement and size: " + placement,
+      packing && "Packaging: " + packing
+    );
+    const revision = briefText("revision",48);
+    if (revision) customFields.push("Artwork revision: " + revision);
+    if (params.get("proof") === "1") customFields.push("Please include an artwork proof showing print area and dimensions.");
+    if (params.get("packed") === "1") customFields.push("Please provide packed sample photos and proposed carton markings.");
+    const perCarton = params.get("caseQty");
+    if (/^[1-9]\d{0,4}$/.test(perCarton)) {
+      const count = quantity ? Math.ceil(quantity / Number(perCarton)) : 0;
+      const last = quantity % Number(perCarton);
+      customFields.push("Target retail packs per carton: " + perCarton +
+        (count ? ". Estimated cartons for " + quantity + " finished packs: " + count + (last ? ", with " + last + " in the final carton" : "") : "") +
+        ". Please confirm outer dimensions and gross weight.");
+    }
+    const kit = params.get("kit");
+    if (products[0].startsWith("CH-") && kit === "high") {
+      companion = ["CB-002", "100W USB-C, please confirm length"];
+    } else if (["CH-001", "CH-003", "CH-004"].includes(products[0]) && (kit === "short" || kit === "long")) {
+      companion = ["CB-003", kit === "short" ? "1 m" : "2 m"];
+    }
+    if (companion) customFields.push("Pack one cable with each charger. Quote both items, shared packaging and assembly separately. Please check the charging profiles for this kit.");
+  }
+  const packCode = params.get("casepack");
+  const shownPacks = new Map([
+    ["TA-002", "Mailer with a fitted insert and paper band"],
+    ["PC-006", "Retail carton with a paper band and model label"],
+    ["CH-001", "Paper tray with printed sleeve for the adapter alone"]
+  ]);
+  const singlePack = new Map([
+    ["bulk", "Bulk packing"], ["plain", "Plain retail box"],
+    ["print", "Branded retail box"], ["compare", "Compare plain and branded retail box costs"],
+    ["shown", shownPacks.get(products[0])]
+  ]);
+  const kitPack = project === "kit" && products.join(",") === "CH-003,CB-003" && packCode === "paired";
+  const packRequests = kitPack
+    ? ["Shared two-piece box with a fitted insert", "Paper band around the coil, in the same box as the adapter"]
+    : fromDetail && !isCustom ? [singlePack.get(packCode)] : [];
+  const projectForms = ['branded-cables','branded-chargers','education','iphone-bulk','private-label'];
+  const configured = projectForms.includes(project) && !useExample && params.get('configure') === '1';
+  const field = key => (params.get(key) || '').replace(/[\u0000-\u001f\u007f]+/g,' ').trim().slice(0,60);
+  const projectPack = configured && project === 'branded-cables'
+    ? new Map([['sleeve','Printed paper sleeve'],['carton','Individual retail box'],['bulk','Bulk packing']]).get(params.get('wrap')) : '';
+  const brief = [];
+  if (configured && project === 'branded-cables' && field('braid')) brief.push('Requested braid color: ' + field('braid'));
+  if (configured && project === 'iphone-bulk' && field('device')) brief.push('Target devices: ' + field('device'));
+  if (configured && params.get('sample') === '1') brief.push('Please quote sample costs and timing before the production order.');
+  function requestedLine(sku, index) {
+    let qty = useExample ? example.rows[index][2] : quantity;
+    let spec = variants[index]?.slice(0,180) || '';
+    if (configured) {
+      const count = params.get('units-' + sku);
+      if (/^[1-9][0-9]{0,8}$/.test(count)) qty = Number(count);
+      const length = params.get('length-' + sku);
+      if (sku.startsWith('CB-') && (length === '1' || length === '2' || (sku === 'CB-004' && length === '1.5'))) {
+        spec = length + ' m';
+      }
+      const acceptsModel = (project === 'education' && sku.startsWith('TA-')) ||
+        (project === 'private-label' && sku.startsWith('PC-'));
+      if (acceptsModel && field('model-' + sku)) {
+        spec = field('model-' + sku);
+      }
+    }
+    return [sku, spec, qty, projectPack || packRequests[index]];
+  }
+
+  const shipment = params.has("freight") ? shipmentEstimate(params) : null;
+  if (!notesField.value) {
+    notesField.value = [shipment && shipment.note, order && order.note, projectNotes.get(project), selected && "Branding preference: " + selected, useExample && example.note, ...customFields, ...extras, ...brief]
+      .filter(Boolean).join("\n");
+  }
+  products.slice(0, validProducts.size).forEach((sku, index) => {
+    if (validProducts.has(sku)) addLine(...requestedLine(sku, index));
+  });
+  if (order) {
+    for (const [sku, variant] of order.items) addLine(sku, variant, order.count);
+  }
+  if (companion) addLine(companion[0], companion[1], quantity);
+  if (!lines.children.length) addLine();
+  const initialNotes = notesField.value;
+  const selectionKey = () => Array.from(lines.children, row =>
+    [row.querySelector("select").value, row.querySelector('[name="quantity"]').value,
+     row.querySelector('[name="variant"]').value, row.querySelector('[name="casepack"]').value]);
+  const startingLines = JSON.stringify(selectionKey());
+  function flagChange() {
+    const changed = initialNotes && notesField.value === initialNotes && JSON.stringify(selectionKey()) !== startingLines;
+    reviewHint.hidden = !changed;
+    reviewHint.textContent = changed ? "Your product lines changed. Check that the quantities, models and packing instructions in the notes still match." : "";
+  }
+  form.addEventListener("change",flagChange);
+  form.addEventListener("input", event => {
+    invalidateDraft();
+    if (event.target.name === "sku" || event.target.name === "quantity") summarize();
+    flagChange();
+  });
+  form.addEventListener("change", invalidateDraft);
+  document.querySelector("#add-line").addEventListener("click", () => addLine().focus());
+
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const requests = Array.from(lines.children, row => {
+      const option = row.querySelector("select").selectedOptions[0];
+      const product = option.textContent;
+      const quantity = row.querySelector('input[name="quantity"]').value;
+      const variant = row.querySelector('[name="variant"]').value.trim();
+      const packaging = row.querySelector('input[name="casepack"]').value.trim();
+      return `- ${product} × ${quantity}${variant ? " — " + variant : ""}` + (packaging ? "\n  Packaging requested: " + packaging : "");
+    });
+    draft.value = [
+      "Wholesale quote request",
+      ...(data.get("contact")?.trim() ? [`Name: ${data.get("contact").trim()}`] : []),
+      `Company: ${data.get("company")}`,
+      `Work email: ${data.get("email")}`,
+      ...(data.get("market")?.trim() ? [`Destination: ${data.get("market").trim()}`] : []),
+      "",
+      "Products",
+      ...requests,
+      "",
+      "Specifications or packaging requirements",
+      data.get("requirements").trim() || "None specified",
+      ...(termsCheck.checked ? ["", "Please confirm in writing for each version:",
+        "- Sample fees, freight, credit conditions and production lead time after approval.",
+        "- Payment method, currency, fees and milestones.",
+        "- Inspection plan, document coverage and release criteria.",
+        "- Warranty start, exclusions, claim deadlines and return freight responsibility."] : []),
+    ].join("\n");
+    const recipient = form.dataset.quoteRecipient;
+    const subject = encodeURIComponent("Port & Form wholesale quote request");
+    const prefix = `mailto:${recipient}?subject=${subject}`;
+    const encoded = `${prefix}&body=${encodeURIComponent(draft.value.replace(/\n/g, "\r\n"))}`;
+    const hasBody = encoded.length <= 1900;
+    emailDraft.href = hasBody ? encoded : prefix;
+    emailDraft.textContent = hasBody ? "Open email draft" : "Open email app (subject only)";
+    emailDraft.classList.toggle("secondary", !hasBody);
+    document.querySelector("#copy-quote").classList.toggle("secondary", hasBody);
+    result.hidden = false;
+    pasteHelp.hidden = hasBody;
+    status.textContent = "";
+    draft.setAttribute("aria-describedby", hasBody ? "quote-status" : "quote-paste quote-status");
+    draft.focus();
+  });
+
+  const printBtn = document.querySelector("#print-request");
+  printBtn.addEventListener("click", () => {
+    if (result.hidden || !draft.value) return;
+    const paper = document.querySelector(".rfq-paper");
+    const values = new FormData(form);
+    paper.querySelector(".paper-contact").textContent = [values.get("company").trim(), values.get("contact").trim(),
+      values.get("email").trim(), values.get("market").trim()].filter(Boolean).join("   ·   ");
+    const body = paper.querySelector("tbody");
+    body.replaceChildren();
+    for (const row of lines.children) {
+      const tr = document.createElement("tr");
+      const variant = row.querySelector('[name="variant"]').value.trim();
+      const packing = row.querySelector('[name="casepack"]').value.trim();
+      for (const value of [row.querySelector("select").selectedOptions[0].textContent,
+        [variant, packing && "Pack: " + packing].filter(Boolean).join("\n") || "To confirm",
+        row.querySelector('[name="quantity"]').value]) {
+        const cell = document.createElement("td");
+        cell.textContent = value;
+        tr.append(cell);
+      }
+      body.append(tr);
+    }
+    paper.querySelector(".paper-notes").textContent = draft.value.slice(draft.value.indexOf("\n\nSpecifications or packaging requirements\n") + 2);
+    document.body.classList.add("print-rfq");
+    try { window.print(); } finally {
+      document.body.classList.remove("print-rfq");
+    }
+  });
+
+  document.querySelector("#copy-quote").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(draft.value);
+      status.textContent = "Quote draft copied.";
+    } catch {
+      draft.focus();
+      draft.select();
+      status.textContent = "Select and copy the draft, or download it.";
+    }
+  });
+
+  document.querySelector("#download-quote").addEventListener("click", () => {
+    const file = new Blob([draft.value], {type:"text/plain;charset=utf-8"});
+    const link = document.createElement("a");
+    link.download = "wholesale-quote-request.txt";
+    link.href = URL.createObjectURL(file);
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  });
+  // A saved list is a snapshot. Do not save contact fields or silently replace an incoming project.
+  if (typeof window !== 'undefined' && window.pfList) {
+    const store=window.pfList;
+    const panel=document.getElementById('saved-list');
+    const save=document.getElementById('save-list');
+    const merge=document.getElementById('merge-list');
+    const clear=document.getElementById('clear-list');
+    const listText=document.getElementById('list-info');
+    const feedback=document.getElementById('list-status');
+    const rowValues=row=>({
+      sku:row.querySelector('select').value,
+      qty:row.querySelector('[name="quantity"]').value,
+      variant:row.querySelector('[name="variant"]').value,
+      pack:row.querySelector('[name="casepack"]').value
+    });
+    function refresh(){
+      const data=store.read();
+      const n=data.items.length;
+      clear.hidden=merge.hidden=!n;
+      listText.textContent=n ? 'Saved in this tab · '+data.items.map(x=>x.sku+(x.qty?' × '+x.qty:'')).join(' · ') : 'Planning a mixed order?';
+      save.textContent=n?'Update saved list':'Save list in this tab';
+    }
+    const blank=x=>!x.qty&&!x.variant&&!x.pack;
+    const equal=(a,b)=>a.sku===b.sku && a.qty===b.qty && a.variant===b.variant && a.pack===b.pack;
+    function includeSaved(){
+      const data=store.read();
+      if(!data.items.length)return;
+      const current=Array.from(lines.children);
+      const rowPool=current.map(rowValues);
+      const pending=[];
+      for(const next of data.items){
+        if(!validProducts.has(next.sku))continue;
+        let match=rowPool.findIndex(x=>equal(next,x));
+        if(match<0)match=rowPool.findIndex(x=>x.sku===next.sku && (blank(x)||blank(next)));
+        if(match>=0){
+          const [existing]=rowPool.splice(match,1);
+          if(!blank(existing)||blank(next))continue;
+          current.find(row=>row.isConnected && equal(rowValues(row),existing))?.remove();
+        }
+        pending.push(next);
+      }
+      if(pending.length){
+        for(const row of current){
+          const value=rowValues(row);
+          if(!value.sku&&blank(value))row.remove();
+        }
+        pending.forEach(x=>addLine(x.sku,x.variant,x.qty,x.pack));
+      }
+      const existing=notesField.value;
+      const notes=data.notes && !('\n'+existing+'\n').includes('\n'+data.notes+'\n');
+      if(notes)notesField.value=[existing,data.notes].filter(Boolean).join('\n\n');
+      const terms=data.terms&&!termsCheck.checked;
+      if(terms)termsCheck.checked=true;
+      const changed=pending.length||notes||terms;
+      if(changed){syncRows();flagChange();}
+      feedback.textContent=changed?'Saved details added. Check quantities, versions and notes before sending.':'Your current request already includes the saved details.';
+    }
+    save.addEventListener('click',()=>{
+      const rows=Array.from(lines.children);
+      const items=rows.map(rowValues);
+      for(let i=0;i<items.length;i++){
+        if(!items[i].sku){rows[i].querySelector('select').reportValidity();return;}
+        const qty=rows[i].querySelector('[name="quantity"]');
+        if((qty.value||qty.validity.badInput)&&!qty.reportValidity())return;
+        if(qty.value)items[i].qty=String(qty.valueAsNumber);
+      }
+      if(items.length>120){feedback.textContent='Only 120 lines fit in a saved list. Prepare your full draft below instead.';return;}
+      const old=store.read();
+      if(old.items.length && !window.confirm('Replace the saved list with the products, notes and terms now in this form?'))return;
+      if(!store.write({items,notes:notesField.value,terms:termsCheck.checked})){
+        feedback.textContent='Storage unavailable. You can still prepare and download your email draft.';
+        return;
+      }
+      refresh();
+      feedback.textContent='Saved in this tab. Use Saved in the header to return after browsing.';
+    });
+    merge.addEventListener('click',includeSaved);
+    clear.addEventListener('click',()=>{
+      if(!window.confirm('Delete the saved copy? Your current form will stay on screen.'))return;
+      if(!store.write(null)){feedback.textContent='Could not remove the saved copy. Check your browser settings.';return;}
+      refresh();save.focus();
+      feedback.textContent='Saved copy deleted. Your current form is unchanged.';
+    });
+    const dirty=()=>{feedback.textContent=store.read().items.length?'Changes are not saved until you update the list.':'';};
+    form.addEventListener('input',event=>{
+      if(!['contact','company','email','market'].includes(event.target.name))dirty();
+    });
+    form.addEventListener('click',e=>{if(e.target.closest('.remove-line,#add-line'))dirty();});
+    window.addEventListener('pageshow',event=>{
+      if(event.persisted)feedback.textContent='';
+      refresh();
+    });
+    refresh();
+    panel.hidden=false;
+    if(location.hash==='#saved-list'&&!location.search)includeSaved();
+  }
+
+  form.hidden = false;
+}

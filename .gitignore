@@ -1,0 +1,8 @@
+.*
+!.gitignore
+!*.example
+*.xlsx
+*.zip
+*.csv
+/dist/review/
+/dist/*preview*/

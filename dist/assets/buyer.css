@@ -1,0 +1,89 @@
+.pf-purchase{--space:clamp(32px,4vw,56px)}
+.pf-purchase :is(section,form)[id]{scroll-margin-top:105px}
+.pf-compare,.pf-studio,.pf-stage{margin-block-start:var(--space);border-top:1px solid var(--line);padding-block-start:var(--space)}
+.pf-purchase :is(.pf-compare,.pf-studio,.pf-stage) h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;margin:0 0 14px;text-wrap:balance}
+.pf-purchase :is(.pf-compare,.pf-studio,.pf-stage) p{max-width:74ch;line-height:1.62;color:var(--muted)}
+.pf-purchase .pf-compare table{table-layout:fixed;width:100%;margin:22px 0 14px;border-collapse:collapse;font-size:1rem;border:1px solid var(--line)}
+.pf-purchase .pf-compare :is(th,td){vertical-align:top;text-align:left;line-height:1.5;overflow-wrap:anywhere;border:0;border-bottom:1px solid var(--line);padding:16px;background:white;font-size:1rem;color:var(--ink);font-weight:450}
+.pf-purchase .pf-compare th{width:auto;font-weight:700;color:var(--blue-dark)}
+.pf-purchase .pf-compare thead th{background:var(--soft);font-size:.93rem}
+.pf-purchase .pf-compare th:first-child{width:17%}
+.pf-purchase .pf-compare th:last-child{width:35%}
+.pf-purchase .pf-compare a,.pf-stage a,.pf-studio a{font-weight:650;color:var(--blue-dark);text-decoration:underline;text-underline-offset:.22em}
+.pf-purchase .pf-compare .pf-sub{font-size:.93rem}
+.pf-purchase .line-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 20px 16px}
+.pf-purchase .model .line-fields label,.pf-purchase .order-fields label{display:block;font-weight:600;color:var(--ink);font-size:.94rem;background:transparent;cursor:default;border:0;min-width:0;margin:0;padding:0}
+.pf-purchase .model .line-fields input,.pf-purchase .line-fields select,.pf-purchase .order-fields :is(select,input),.pf-purchase .order-fields .logo-choice select{display:block;min-width:0;max-width:100%;height:46px;width:100%;background-color:white;margin:6px 0 0;font:inherit;font-size:1rem;font-weight:450;border:1px solid #75868c;border-radius:6px;padding:9px}
+.pf-purchase :is(.line-fields,.order-fields) select,.pf-purchase .order-fields .logo-choice select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m4 7 5 5 5-5' stroke='%23315b62' fill='none' stroke-width='1.7'/%3E%3C/svg%3E") no-repeat right 10px center/17px;padding-right:31px}
+.pf-purchase .order-fields{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));align-items:end;gap:16px}
+.pf-purchase .order-fields .logo-choice{margin:0;width:100%}
+.pf-purchase .model .line-fields label:only-child{grid-column:1/-1}
+.pf-purchase .model:has(.line-fields)>label{margin-top:auto}
+.pf-purchase .model:has(.line-fields) .line-fields{padding:15px 20px;background:#edf4f4;border-top:1px solid #d2e3e2}
+.pf-purchase .model:has(.line-fields) .photo{object-fit:contain}
+.pf-purchase .model:has(.line-fields) .model-img{background:#f1f1f1}
+.pf-purchase .model:not(:has(input[type=checkbox]:checked)) .line-fields{display:none}
+.pf-nav{display:flex;gap:4px 22px;flex-wrap:wrap;align-items:center;margin:-12px 0 20px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.pf-nav a{display:flex;align-items:center;min-height:44px;color:var(--blue-dark);font-size:.95rem;font-weight:650;text-underline-offset:4px}
+.pf-studio figure{margin:0;min-width:0}
+.pf-studio .studio-media{background:#eee;display:block;overflow:hidden;border-radius:6px}
+.pf-studio img{display:block;width:100%;height:auto;object-fit:contain}
+.pf-studio .studio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,26px);margin-block:24px}
+.pf-studio figcaption{margin-top:14px;line-height:1.55;color:var(--muted)}
+.pf-studio figcaption strong{display:block;margin-bottom:4px;color:var(--ink);font-size:1.125rem}
+.pf-studio .studio-wide{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,60px);align-items:center}
+.pf-studio .studio-wide h3,.pf-stage h3{font-size:1.1rem;margin:19px 0 5px;letter-spacing:-.012em}
+.pf-studio .studio-wide h3:first-child{margin-top:0}
+.pf-studio .studio-thumbs{display:flex;gap:10px;margin:12px 0;flex-wrap:wrap}
+.pf-studio .studio-thumbs button{min-height:48px;border-radius:5px;background:white;border:1px solid var(--line);padding:4px;cursor:pointer;width:18%}
+.pf-studio .studio-thumbs button[aria-pressed=true]{border-color:var(--blue);outline:1px solid var(--blue)}
+.pf-studio .studio-thumbs img{border-radius:2px}
+.pf-studio .studio-wide figcaption,.pf-studio p.studio-note{font-size:.9rem}
+.pf-purchase .pf-stage ol{margin:22px 0 0;padding:0;list-style:none;counter-reset:proof}
+.pf-stage li{display:grid;grid-template-columns:2.5rem minmax(0,.55fr) minmax(0,1.6fr);gap:12px;border-top:1px solid var(--line);padding:20px 0;align-items:baseline;counter-increment:proof}
+.pf-stage li::before{content:counter(proof,decimal-leading-zero);color:var(--blue);font-variant-numeric:tabular-nums;font-weight:650}
+.pf-stage li h3{margin:0;line-height:1.4}
+@media(max-width:799px){
+.pf-purchase .line-fields{grid-column:1/-1}
+.pf-purchase .pf-compare table,.pf-purchase .pf-compare tbody,.pf-purchase .pf-compare tr{display:block}
+.pf-purchase .pf-compare thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.pf-purchase .pf-compare :is(td,th:first-child){display:block;width:100%;padding:12px 15px}
+.pf-purchase .pf-compare tbody th:first-child{background:var(--soft)}
+.pf-purchase .pf-compare td[data-label]{display:grid;grid-template-columns:minmax(80px,31%) minmax(0,1fr);gap:12px}
+.pf-purchase .pf-compare td::before{content:attr(data-label);font-size:.89rem;font-weight:650;color:var(--muted)}
+.pf-studio .studio-grid,.pf-studio .studio-wide{grid-template-columns:1fr;gap:22px}
+.pf-studio .studio-grid figure{display:grid;grid-template-columns:minmax(0,36%) 1fr;gap:15px;align-items:start}
+.pf-studio .studio-grid figcaption{margin:0}
+.pf-stage li{grid-template-columns:2rem 1fr;gap:6px}
+.pf-stage li p{grid-column:2}
+}
+@media(max-width:520px){
+.pf-studio .studio-grid figure{display:block}
+.pf-studio .studio-grid figcaption{margin-top:10px}
+.pf-purchase .order-fields{grid-template-columns:1fr}
+.pf-purchase .model:has(.line-fields) .line-fields{padding:12px 14px}
+.pf-purchase .pf-nav{gap:0 16px}
+}
+.pf-purchase .order-fields .sample-check{display:flex;align-items:center;gap:10px;min-height:46px;cursor:pointer}
+.pf-purchase .order-fields .sample-check input{width:19px;height:19px;margin:0;flex:none;accent-color:var(--blue)}
+.pf-purchase .line-fields label{grid-column:auto}
+.pf-studio .studio-thumbs[hidden]{display:none}
+.pf-purchase .pf-return{display:inline-flex;align-items:center;min-height:44px;margin-top:20px;color:var(--blue-dark);font-weight:650;text-underline-offset:.22em}
+.pf-purchase .line-fields label:has(:checked){background:none}
+@media(min-width:800px) and (max-width:1099px){.pf-purchase .models-four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.pf-purchase .models-four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:799px){.pf-purchase .pf-compare th:first-child{width:100%}.pf-purchase .line-fields label{grid-column:auto}}
+@media(min-width:800px){.pf-purchase .pf-compare thead th:nth-last-child(5){width:13%}.pf-purchase .pf-compare table:has(thead th:nth-child(5)) thead th:last-child{width:30%}}
+
+.pf-purchase .project-line p{flex:1 1 22rem;max-width:64ch}
+.pf-purchase .order-fields .logo-choice{min-width:0}
+.pf-purchase .pf-nav{white-space:normal;overflow:visible;justify-content:flex-start}
+.pf-purchase .pf-nav a{text-decoration:underline;text-decoration-color:#93a7aa;text-underline-offset:4px}
+.pf-purchase .pf-nav a:hover{text-decoration-color:currentColor}
+.pf-purchase .line-fields label{min-width:0}
+.pf-purchase .pf-compare .pf-sub{max-width:90ch}
+@media(min-width:800px){
+ .pf-purchase .model:not(:has(input[type=checkbox]:checked)) .line-fields:has(:disabled){display:grid;background:white}
+ .pf-purchase .model .line-fields :disabled{background-color:#f7f8fa;color:#626b70;border-color:#bcc8cd;cursor:not-allowed}
+ .pf-purchase .model .line-fields label:has(:disabled){color:var(--muted)}
+}
