@@ -26,7 +26,7 @@
     packInfo.textContent = count + (count === 1 ? ' carton' : ' cartons') +
       ' for ' + total + (kit.value && !kit.disabled ? ' kits' : ' units') +
       (loose ? '. Final carton holds ' + loose + '.' : '. All cartons full.') +
-      ' Confirm the final pack size and weight with the factory.';
+      ' Confirm the final pack size and weight.';
   }
   function kitInfo() {
     packingPlan();

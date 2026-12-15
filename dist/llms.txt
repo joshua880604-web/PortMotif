@@ -1,6 +1,6 @@
 # PortMotif
 
-> PortMotif is a China-based trading company. It coordinates wholesale orders for phone chargers, USB-C cables, phone cases and tablet accessories with partner factories.
+> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, USB-C cables, phone cases and tablet accessories.
 
 Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
@@ -11,8 +11,8 @@ Product images are concept renders. Confirm the exact variant and sample before 
 ## Company and purchasing
 
 - [Wholesale Cell Phone & Tablet Accessories](https://portmotif.com/) — Source wholesale cell phone accessories from China. Compare chargers, USB-C cables, phone cases and iPad accessories and request bulk pricing and custom packaging.
-- [Wholesale accessory sourcing](https://portmotif.com/about/) — PortMotif is a China-based trading company coordinating product selection, samples and wholesale orders for mobile and tablet accessories.
-- [Coordinating a mixed accessory order](https://portmotif.com/manufacturing-partners/) — Plan a multi-factory mobile accessory order with PortMotif. Compare model minimums, sample terms, shared packaging, assembly and shipment timing.
+- [Wholesale accessory sourcing](https://portmotif.com/about/) — PortMotif coordinates product selection, samples and wholesale orders for mobile and tablet accessories.
+- [Coordinating a mixed accessory order](https://portmotif.com/manufacturing-partners/) — Plan a mixed mobile accessory order with PortMotif. Compare model minimums, sample terms, shared packaging, assembly and shipment timing.
 - [Quality checks for mobile accessories](https://portmotif.com/quality-control/) — Review product-specific sample inspection checklists for chargers, cables, phone cases and iPad accessories. Plan quality checks and document review for bulk orders.
 - [OEM branding & custom packaging](https://portmotif.com/customization/) — Prepare a private label quote for phone cases, chargers, USB-C cables and tablet accessories. Review artwork, packaging, sample and minimum order requirements.
 - [Wholesale order process](https://portmotif.com/order-process/) — Plan a wholesale accessory order from China. Confirm samples, payment milestones, inspection criteria, shipping documents and after-sales support.

@@ -1,6 +1,6 @@
 # PortMotif wholesale catalog and purchasing guide
 
-> PortMotif is a China-based trading company. It coordinates wholesale orders for phone chargers, USB-C cables, phone cases and tablet accessories with partner factories.
+> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, USB-C cables, phone cases and tablet accessories.
 
 Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
@@ -15,7 +15,7 @@ Product images are concept renders. Confirm the exact variant and sample before 
 
 ### [Wholesale Cell Phone & Tablet Accessories](https://portmotif.com/)
 
-PortMotif is a trading company in China. We work with partner factories to source chargers, USB-C cables, phone cases and iPad accessories for brands and distributors.
+PortMotif helps brands and distributors order chargers, USB-C cables, phone cases and iPad accessories in bulk. Compare models, request samples and specify your packaging in one quote.
 
 - **Specifications** — List quantities by model. For a charger and cable bundle, specify both connector ends and the output you need.
 - **Customization and samples** — Share logo placement, colors and pack design. Ask for a sample of the exact configuration before approving a production run.
@@ -23,58 +23,58 @@ PortMotif is a trading company in China. We work with partner factories to sourc
 
 ### [Wholesale accessory sourcing](https://portmotif.com/about/)
 
-PortMotif is a China-based trading company serving importers, wholesalers and private label brands.
+PortMotif helps importers, wholesalers and private label brands plan mobile accessory orders from China.
 
 Suppose you need 100 charger kits, 20 spare cables and 40 phone cases. After reviewing the sample, your team changes the cable from 1 m to 2 m. Which parts of the order need another check?
 
 - **Your purchasing team** — Set target specifications, quantities by version and the destination market. Approve the sample, packaging proof and any agreed changes.
-- **PortMotif** — We turn the request into separate order lines, ask the relevant factories about feasibility and flag differences in minimums, timing or available documentation.
-- **Partner factories** — Each factory confirms its production options and sample terms. The selected factory makes the goods to the agreed specification and provides the records available for that version.
-- **Order lines** — Tell us whether the change applies to all 120 cables or only the 100 going into kits. We ask the cable factory to check the rating, price, minimum and ready date for the new length.
-- **Sample and print** — A longer coil may need a deeper insert. We ask the packing partner to check the fit with the charger in place. Your team reviews the revised cable, box dimensions and length printed on the sleeve.
+- **PortMotif** — We turn the request into separate order lines, check feasibility for each version and flag differences in minimums, timing or available documentation.
+- **Production approval** — Before production, confirm the final specification, sample reference and packaging proof. Identify the records required for that version.
+- **Order lines** — Tell us whether the change applies to all 120 cables or only the 100 going into kits. We check the rating, price, minimum and ready date for the new length.
+- **Sample and print** — A longer coil may need a deeper insert. We check the fit with the charger in place. Your team reviews the revised cable, box dimensions and length printed on the sleeve.
 - **Shipment** — Ask for revised carton measurements and a new freight estimate. If the phone cases are ready first, compare sending them separately with waiting for the kits.
 
 ### [Coordinating a mixed accessory order](https://portmotif.com/manufacturing-partners/)
 
-One purchase request can include goods from several factories. PortMotif checks each item separately, then brings the sample, packaging and delivery requirements together.
+A single order can include individually packed items, bundled kits and spare parts. PortMotif checks each item separately, then brings the sample, packaging and delivery requirements together.
 
-- **Model & factory fit** — We check the requested configuration with a partner factory. A 65W charger, for example, needs a matching plug and an output table for the intended devices. A case needs a mold for the exact phone.
+- **Model requirements** — We check the requested configuration against the model specification. A 65W charger, for example, needs a matching plug and an output table for the intended devices. A case needs a mold for the exact phone.
 - **Minimums & pricing** — Ask for separate figures for each model, color, artwork revision and package. Shared packaging may have a different minimum from the items inside it.
 - **Samples & changes** — Agree which sample and artwork revision will be used for production. If a component changes, compare its fit, performance and document coverage before authorizing the change.
 - **Production timing** — Identify when the lead time starts. Confirm the slowest component, packaging availability and assembly time before agreeing on a finished-kit date.
-- **Factory readiness** — Request a ready date and packing details for each line. Ask whether combining items at one packing location adds handling time or cost.
+- **Dispatch dates** — Request a ready date and packing details for each line. Ask whether combining items at one packing location adds handling time or cost.
 - **Shipment options** — Compare holding the full order for one shipment with releasing ready lines separately. Confirm the trade term, named place and forwarder before comparing freight costs.
 - **Handover checks** — Match carton labels, quantities and pack contents to the approved order. Confirm which packing list, invoice and product documents are needed before collection.
 
-**Can a single order combine factory minimums?**
+**Can a single order combine order minimums?**
 
-List each model and print run separately. Each factory confirms its own minimums. We can check whether a common sleeve or label would let you group some packaging quantities.
+List each model and print run separately. Minimums can vary by model, finish and packaging. We can check whether a common sleeve or label would let you group some packaging quantities.
 
-**Can we review the proposed factory before production?**
+**Can we request a site audit before production?**
 
-Specify any factory profile, audit or approval requirements at the quotation stage. We check what information the partner can provide and which site and products it covers.
+Specify any site information, audit or approval requirements at the quotation stage. We check which records are available and which site and products it covers.
 
 **Can I request an independent inspection?**
 
-Include the inspection provider, stage, sampling plan and report requirements. Access, timing and charges need agreement with the factory and the inspection provider before booking.
+Include the inspection provider, stage, sampling plan and report requirements. Confirm site access, timing and charges with the inspection provider before booking.
 
 ### [Quality checks for mobile accessories](https://portmotif.com/quality-control/)
 
-Start with the exact model, the approved sample and a written list of checks. PortMotif coordinates the requirements with the partner factory. Agree on who performs the inspection, how many units to check and what results you need before placing the order.
+Start with the exact model, the approved sample and a written list of checks. PortMotif reviews these requirements for each model. Agree on who performs the inspection, how many units to check and what results you need before placing the order.
 
-Use the model checklist to record sample IDs, findings and follow-up decisions. A downloaded checklist records buyer observations only. Factory evidence and approval are separate.
+Use the model checklist to record sample IDs, findings and follow-up decisions. A downloaded checklist records buyer observations only. Test records and sample approval are separate.
 
 - **Before production** — Record the model and version, approved sample ID, artwork revision and any agreed tolerances. Identify defects that would prevent acceptance.
-- **During production** — If an in-process check is needed, agree on the stage and evidence. Ask the factory to flag material, component or print changes for review against the approved sample.
+- **During production** — If an in-process check is needed, agree on the stage and evidence. Ask for advance notice of material, component or print changes for review against the approved sample.
 - **Before dispatch** — Confirm lot size, sampling method, inspection responsibility and reporting format. Compare product labels, pack contents, carton counts and destination markings with the purchase order.
 - **If a check fails** — Record the affected lot, defect and quantity with photos or measurements. Agree on corrective action, any reinspection and who can authorize release before shipment.
 - **Label mismatch** — The approved sleeve says 2 m but the cable measures 1 m. Record how the length was measured and photograph the product beside its label. Request a count of affected packs and a corrected sample.
-- **Changed hardware** — If the factory proposes a different charger housing or port layout, request the revised model number, output table and report coverage. Recheck the insert and printed markings before accepting the change.
+- **Changed hardware** — If the charger housing or port layout changes, request the revised model number, output table and report coverage. Recheck the insert and printed markings before accepting the change.
 - **Fit issue** — If a case obstructs a button, record the exact phone variant or iPad A-number. Ask for the mold reference and a replacement sample tested on the same device.
 
 **Does the report cover this exact model?**
 
-Compare the manufacturer, model identifier, variant list, plug, label and ratings with the proposed specification. Ask for a written explanation if an internal SKU differs from the factory model number.
+Compare the manufacturer, model identifier, variant list, plug, label and ratings with the proposed specification. Ask for a written explanation if an internal SKU differs from the documented model number.
 
 **What if a listing mentions a test or material?**
 
@@ -90,11 +90,11 @@ Inspection arrangements depend on the order. Specify the provider, location, sam
 
 ### [OEM branding & custom packaging](https://portmotif.com/customization/)
 
-Send us a model, the quantity per version and a description of the finished pack. PortMotif checks the options with the partner factory for each product.
+Send us a model, the quantity per version and a description of the finished pack. PortMotif checks the options for each product.
 
 Include the artwork revision, packs per carton and any print proof or packed sample photo requirements. For a kit, count the finished pack once.
 
-| Product | Details for the factory | Sample check |
+| Product | Details to specify | Sample check |
 | --- | --- | --- |
 | Chargers | Plug, output profiles, preferred logo position and label language. Reserve room for the required electrical markings. | Check the print position against the rating label and test the power profile with the intended device. |
 | USB-C cables | Connector ends, wattage, data speed, braid color, length and whether the logo goes on the housing or cable tie. | Check logo legibility at actual size. Verify the cable rating for the selected length before printing the sleeve. |
@@ -126,7 +126,7 @@ Give a color code or a named physical swatch for each material. A silicone case,
 
 **Can I combine products to reach the MOQ?**
 
-We check the minimum for each model, mold, color and print run with the partner factory. A shared box may have its own minimum. List the quantities by version, even when you need one combined shipment.
+We check the minimum for each model, mold, color and print run. A shared box may have its own minimum. List the quantities by version, even when you need one combined shipment.
 
 **What happens if I change the design after sampling?**
 
@@ -142,7 +142,7 @@ Use these six steps to agree on a sample, check the invoice and decide what evid
 
 #### Define the order
 
-Send one line per SKU and version. PortMotif checks the request with the relevant partner factory in China.
+Send one line per SKU and version. PortMotif reviews the quantities, specifications and destination for each line.
 
 - **Product details** — For a charger, specify the plug and device. For a cable, list both connectors, power and data speed. For a case, give the exact phone or iPad model.
 - **Quantity split** — Separate each color, artwork revision and retail pack. Ask which quantities can be combined and which require separate minimums.
@@ -169,7 +169,7 @@ Request written terms for your order before transferring funds. The available me
 Before production, agree on the reference sample, tolerance limits, inspection stage and who can release the goods.
 
 - **Sampling plan** — Name the lot, sample size, defect classes and acceptance limits. If your buyer uses an AQL plan, provide the standard, inspection level and limits for each class. Agree on any checks required for every unit.
-- **Product checks** — For chargers and cables, match test records to the ordered configuration. For cases and keyboards, document the exact device, fit, controls and packaging. Match compliance reports to the factory model and destination.
+- **Product checks** — For chargers and cables, match test records to the ordered configuration. For cases and keyboards, document the exact device, fit, controls and packaging. Match compliance reports to the documented model and destination.
 - **Release decision** — Agree on inspection costs and the evidence needed for release. If results fall outside the agreed limits, identify the affected lot and document the corrective action, reinspection and approval before dispatch.
 
 #### Check the shipment
@@ -190,11 +190,11 @@ Report shortages, damage or a mismatch with the approved sample as soon as you f
 
 ### [Shipping & delivery](https://portmotif.com/shipping-delivery/)
 
-Send the destination, quantities and required arrival date. PortMotif checks the packing plan and factory ready dates before comparing freight options for your order.
+Send the destination, quantities and required arrival date. PortMotif checks the packing plan and production dates before comparing freight options for your order.
 
 For identical cartons, multiply length, width and height in centimeters by the carton count and divide by 1,000,000 to obtain cubic meters. Multiply gross kilograms per carton by carton count for total gross weight. Add the results for all carton groups. Example measurements are illustrative. Ask the forwarder to confirm chargeable weight and freight costs.
 
-Ask for the Incoterms® 2020 rule and exact named place or port. Confirm what each price includes before comparing factory collection and delivery options.
+Ask for the Incoterms® 2020 rule and exact named place or port. Confirm what each price includes before comparing pickup and delivery options.
 
 - **Express courier** — Consider for samples and small urgent consignments. Provide the postal code and packed dimensions. Check remote-area fees and any restrictions on batteries.
 - **Air freight** — Compare for time-sensitive replenishment. Ask whether the price includes pickup, terminal fees, clearance and final delivery. Confirm chargeable weight with the forwarder.
@@ -215,9 +215,9 @@ For a mixed shipment, compare waiting for all items with sending ready lines sep
 
 #### Products & samples
 
-**Are you a factory or a trading company?**
+**Can I request several product categories in one quote?**
 
-PortMotif is a China-based trading company. We check specifications, minimums and sample terms with the partner factory for each item.
+Yes. Send one list with the model, quantity and packaging for each item. We check specifications, minimums and sample terms separately for each version.
 
 **How do I choose a charger and cable for a kit?**
 
@@ -229,7 +229,7 @@ List the exact phone model or the iPad A-number. Check the camera opening, butto
 
 **Can I request a sample before ordering in bulk?**
 
-Include the SKU, finish, delivery country and whether you need a standard or branded sample. We check the sample cost, preparation time and shipping options with the partner factory.
+Include the SKU, finish, delivery country and whether you need a standard or branded sample. We check the sample cost, preparation time and shipping options.
 
 #### Pricing & minimums
 
@@ -267,7 +267,7 @@ Name the market, product version and documents you need. Check the manufacturer,
 
 **Can an independent inspector check the goods?**
 
-Give the provider, proposed date, sampling plan, acceptance criteria and required evidence. We check access, fees and scheduling with the factory before an inspection is booked.
+Give the provider, proposed date, sampling plan, acceptance criteria and required evidence. We check access, fees and scheduling before an inspection is booked.
 
 **What if a delivered item differs from the approved sample?**
 
@@ -345,7 +345,7 @@ The print run, housing color and packaging can have separate minimums. Include a
 
 **Which documents can I request for a charger?**
 
-Include your destination country and the reports your buyer needs. We check the model identifier, plug version and available documents with the partner factory before you approve the order.
+Include your destination country and the reports your buyer needs. We check the model identifier, plug version and available documents before you approve the order.
 
 **Which models have a US plug?**
 
@@ -409,7 +409,7 @@ Test the exact phone, case and charging puck together. Record alignment and char
 
 **Can I order private label phone cases?**
 
-Send your logo position, artwork dimensions and packaging needs. We check the available decoration method, sample cost and minimum order for each design with the factory.
+Send your logo position, artwork dimensions and packaging needs. We check the available decoration method, sample cost and minimum order for each design.
 
 **Can I request several models in one quote?**
 
@@ -441,7 +441,7 @@ Include the numbering format, label size, placement and quantities by class. We 
 
 **What should a school include in a bulk iPad case request?**
 
-List device models, unit counts, asset label locations and charging cart clearances. If you need a specific drop rating, include the test requirement so the factory can check for a matching model and report.
+List device models, unit counts, asset label locations and charging cart clearances. If you need a specific drop rating, include the test requirement so we can check for a matching model and report.
 
 **How do I select the right fit?**
 
@@ -459,7 +459,7 @@ Yes. Add the separate product codes and quantities on the quote page, and includ
 
 ### [Bulk iPhone Chargers](https://portmotif.com/phone-chargers/bulk-iphone-chargers/)
 
-Choose a USB-C wall charger for your iPhone range, then add cables if you need complete sets. PortMotif coordinates samples, packaging and wholesale orders with partner factories in China.
+Choose a USB-C wall charger for your iPhone range, then add cables if you need complete sets. PortMotif coordinates samples, packaging and wholesale orders for mobile accessories.
 
 **Match the phone connector** — USB-C iPhones, including the iPhone 15 family, can use a USB-C to USB-C cable. A phone with a Lightning port needs a different device end. Keep those quantities separate and ask about sourcing before planning a mixed order.
 
@@ -473,11 +473,11 @@ These are third-party charger concepts for compatible devices. We do not represe
 
 **Can we mix 20W and 30W models in a wholesale order?**
 
-List quantities by adapter and box design. We check unit costs, sample charges, setup costs and minimums with the partner factory for each version.
+List quantities by adapter and box design. We check unit costs, sample charges, setup costs and minimums for each version.
 
 **Which documents can I review for US orders?**
 
-Send the model, plug type and documentation your buyer requires. We check the report holder, covered model and ratings with the factory before confirming any claim.
+Send the model, plug type and documentation your buyer requires. We check the report holder, covered model and ratings before confirming any claim.
 
 **Can we order only the adapter?**
 
@@ -485,7 +485,7 @@ Yes. Select the charger and leave the cable unchecked. For complete sets, select
 
 ### [Custom Phone Chargers with Your Logo](https://portmotif.com/phone-chargers/custom-phone-chargers/)
 
-Choose a USB-C wall charger for a promotional kit or private label range. Request a logo on the housing, a branded box or both. We check the print area with the partner factory for each plug version.
+Choose a USB-C wall charger for a promotional kit or private label range. Request a logo on the housing, a branded box or both. We check the print area for each plug version.
 
 **Promotional phone chargers for giveaways** — For a one-day event, compare the space for a logo on a compact adapter with a printed sleeve that can carry event details. For a client gift, ask for the cost of a matching cable and fitted box. Check the sample with the exact phone and cable before printing a fast-charging claim.
 
@@ -495,7 +495,7 @@ Choose a USB-C wall charger for a promotional kit or private label range. Reques
 
 **Print runs and packaging minimums** — Ask for separate minimums for the adapter, housing color and each printed box design. If the event quantity is below a print minimum, ask about a standard color with a removable sleeve. Compare a printed logo and a laser mark on the proposed finish before approving either method.
 
-**Sample and delivery date** — Ask for separate costs for artwork setup, a decorated sample and each packaging version. Give the factory the required arrival date, venue ZIP code and receiving window. Confirm the deadline for proof approval and ask how cartons will be marked for delivery to the venue.
+**Sample and delivery date** — Ask for separate costs for artwork setup, a decorated sample and each packaging version. Include the required arrival date, venue ZIP code and receiving window. Confirm the deadline for proof approval and ask how cartons will be marked for delivery to the venue.
 
 **Confirm the plug** — Match the plug and output profiles to the destination and device. Ask for documentation that identifies the exact model and plug version.
 
@@ -505,7 +505,7 @@ Choose a USB-C wall charger for a promotional kit or private label range. Reques
 
 **Can you personalize each charger with a different name?**
 
-For a common company logo, send one file per design. If each unit needs a different name, tell us the number of versions. We check variable printing and individually labeled sleeves separately with the partner factory.
+For a common company logo, send one file per design. If each unit needs a different name, tell us the number of versions. We check variable printing and individually labeled sleeves separately.
 
 **Does the cable come with the charger?**
 
@@ -525,7 +525,7 @@ Use one artwork file as a starting point. Request a separate placement proof for
 
 **Which compliance documents cover a custom order?**
 
-Identify your destination market and required documents. Check that the factory report covers the exact adapter and plug. Confirm any labeling or authorization requirements before adding a compliance mark or changing a brand name.
+Identify your destination market and required documents. Check that the test report covers the exact adapter and plug. Confirm any labeling or authorization requirements before adding a compliance mark or changing a brand name.
 
 ### [Custom Charging Cables](https://portmotif.com/usb-c-cables/custom-charging-cables/)
 
@@ -533,7 +533,7 @@ For branded charging cables, start with the USB port on your customer’s adapte
 
 **Braid color** — Send a color reference for the braid and housing separately. Compare a physical swatch with the finished braid under the same light.
 
-**Printing method** — For a one-color logo on a curved shell, ask us to check pad printing. For a metal housing, ask for a laser marking sample to judge contrast. We confirm the method with the partner factory for each finish.
+**Printing method** — For a one-color logo on a curved shell, ask us to check pad printing. For a metal housing, ask for a laser marking sample to judge contrast. We confirm the method for each finish.
 
 **Packaging** — For promotional charging cables, a sleeve can carry the event name while the cable keeps a common logo. For resale, check that the barcode scans after packing.
 
@@ -559,15 +559,15 @@ One sample can establish the artwork direction. Each length still needs an elect
 
 **What determines the minimum order for branded charging cables?**
 
-The partner factory checks the cable run, each braid color, the print setup and packaging separately. List quantities by version so we can check which runs can share artwork.
+We check the cable run, each braid color, the print setup and packaging separately. List quantities by version so we can check which runs can share artwork.
 
 **Can I bundle a branded charging cable with a wall charger?**
 
-Add a charger as a second product in the quote. Specify the plug, output profile and whether both products share one box. We check the pairing and pack dimensions with the partner factories.
+Add a charger as a second product in the quote. Specify the plug, output profile and whether both products share one box. We check the pairing and pack dimensions.
 
 **What specifications do you need for custom USB cables?**
 
-List both connectors, the finished length, charging profile and data speed. For custom wiring or molded connectors, include a drawing and test requirements. We check feasibility with a partner factory before quoting a nonstandard design.
+List both connectors, the finished length, charging profile and data speed. For custom wiring or molded connectors, include a drawing and test requirements. We check feasibility before quoting a nonstandard design.
 
 **Can I specify a custom length or braid color?**
 
@@ -591,7 +591,7 @@ Choose a printed case, branded packaging or both. For a giveaway, group orders b
 
 **Can I request custom phone cases in bulk with several designs?**
 
-List the quantity for each design and phone combination. We check whether the factory can combine runs and which setup charges apply to each artwork file.
+List the quantity for each design and phone combination. We check whether runs can be combined and which setup charges apply to each artwork file.
 
 **How do I plan delivery for a giveaway?**
 
@@ -631,7 +631,7 @@ Send the slot width, height and depth, the door clearance and the plug dimension
 
 **Can we order bulk iPad cases for different generations?**
 
-Yes. Add a line for each generation and case style. We check shell availability and minimum quantities with the partner factory for each combination.
+Yes. Add a line for each generation and case style. We check shell availability and minimum quantities for each combination.
 
 **Can we order iPad cases with a school logo or asset number?**
 
@@ -663,7 +663,7 @@ Specify the countries, plug requirements, device mix and packed dimensions. The 
 
 **What is the minimum order for a branded charging kit?**
 
-The factory minimums for the adapter, cable and packaging can differ. We check the proposed quantity against each component and the shared print run.
+The order minimums for the adapter, cable and packaging can differ. We check the proposed quantity against each component and the shared print run.
 
 **Can I approve the assembled kit before bulk production?**
 
@@ -739,12 +739,12 @@ A compact 20W USB-C wall charger with a US plug and USB-C Power Delivery. Suitab
 
 - **Output** — Request the voltage and current for each supported USB PD profile. Check that the intended phone can use the profile required for 20W.
 - **Plug and label** — Compare the US plug drawing and model identifier with the safety report for the proposed adapter. Keep rating text outside the logo area.
-- **Retail pack** — The illustrated tray holds the adapter alone. If you need a cable, specify both connectors and the length so the factory can quote a larger insert.
+- **Retail pack** — The illustrated tray holds the adapter alone. If you need a cable, specify both connectors and the length so we can quote a larger insert.
 
 #### Customization and order terms
 
 - **Artwork & packaging** — Mark the logo position away from electrical ratings. Specify if a cable belongs in the carton.
-- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the US plug drawing, PD output profiles and a safety report matching the adapter model. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -780,7 +780,7 @@ A multiport GaN charger with a built-in retractable USB-C cable, a separate USB-
 #### Customization and order terms
 
 - **Artwork & packaging** — Identify the fixed print area and keep artwork clear of the moving cable and its recess.
-- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the output matrix for all three connections and a retraction test summary with cycle count. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -816,7 +816,7 @@ This compact single-port charger supports a phone charging kit with a separate U
 #### Customization and order terms
 
 - **Artwork & packaging** — Request a scaled logo proof for the small housing and check the space left for the rating label.
-- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the PPS voltage and current range and model-specific reports for the US plug version. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -835,11 +835,11 @@ The phone selects a compatible voltage and current. Check the charging profile o
 
 **How do I request a branded sample and MOQ?**
 
-Use CH-003 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CH-003 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [CH-004 · 45W Slim USB-C GaN Charger](https://portmotif.com/phone-chargers/45w-slim-gan-charger/)
 
@@ -853,7 +853,7 @@ The slim housing suits a shallow accessory tray. This listing covers the single 
 #### Customization and order terms
 
 - **Artwork & packaging** — Provide tray dimensions and a logo orientation for the broad face. Allow room for the plug and cable bend.
-- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request a dimensioned drawing showing the blades and a list of fixed and programmable output profiles. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -868,11 +868,11 @@ Treat 14.5 mm as the listed housing thickness. Check the complete plug envelope 
 
 **How do I request a branded sample and MOQ?**
 
-Use CH-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CH-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [CH-005 · 65W Dual USB-C GaN Charger](https://portmotif.com/phone-chargers/65w-dual-usb-c-gan-charger/)
 
@@ -887,7 +887,7 @@ Two USB-C ports let buyers specify a laptop and phone bundle with separate cable
 #### Customization and order terms
 
 - **Artwork & packaging** — Send a logo file and indicate which side faces out in the box. Ask for a proof showing both port labels.
-- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the C1, C2 and combined output table, plus a report with the matching model, plug and rating. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -902,11 +902,11 @@ No. The two ports share the available output. Confirm the split before selecting
 
 **How do I request a branded sample and MOQ?**
 
-Use CH-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CH-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [CH-006 · 100W Multiport GaN Charger](https://portmotif.com/phone-chargers/100w-multiport-gan-charger/)
 
@@ -920,7 +920,7 @@ Two USB-C ports and one USB-A port accommodate both current and older cables. Us
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify the port legend and the cable mix. Check the packing layout with all three cables if supplied.
-- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the two-port and three-port allocation tables and a thermal test summary for sustained use. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -931,15 +931,15 @@ Two USB-C ports and one USB-A port accommodate both current and older cables. Us
 
 **Can I specify 100W on one USB-C port?**
 
-Include the required port and voltage profile. Confirm its single-port rating with the factory and use a suitable 5A e-marked cable for 100W at 20V.
+Include the required port and voltage profile. Confirm its single-port rating and use a suitable 5A e-marked cable for 100W at 20V.
 
 **How do I request a branded sample and MOQ?**
 
-Use CH-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CH-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ## USB-C cables
 
@@ -953,7 +953,7 @@ A USB-C to USB-C charging cable with a braided jacket for accessory assortments 
 #### Customization and order terms
 
 - **Artwork & packaging** — Provide a braid color reference and ask for logo locations on the housing or cable tie.
-- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the current rating, data specification and bend-test method for the quoted length. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -982,7 +982,7 @@ A braided USB-C to USB-C charge and sync cable. It supports charging up to 100W 
 #### Customization and order terms
 
 - **Artwork & packaging** — Request print dimensions for the connector shell. Specify if the band must display a power rating.
-- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the 5A electronic marker readout and voltage-drop results for the actual production length. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1022,7 +1022,7 @@ A 3A braided cable for USB-C phone and tablet bundles. Choose a 1 m pack-in cabl
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify the braid shade and a distinct length label or barcode for each pack size.
-- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request 3A voltage-drop results for each length and a USB 2.0 data check. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1041,11 +1041,11 @@ At 20V, 3A limits the cable to 60W. For a device that needs more than 3A, reques
 
 **How do I request a branded sample and MOQ?**
 
-Use CB-003 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CB-003 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [CB-004 · 240W Braided USB-C Cable](https://portmotif.com/usb-c-cables/240w-braided-usb-c-cable/)
 
@@ -1061,7 +1061,7 @@ This high-power cable pairs a braided jacket with metal connector shells. Reachi
 #### Customization and order terms
 
 - **Artwork & packaging** — Confirm whether the logo fits beside any required power marking. Separate pack artwork and barcodes by length.
-- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the cable identity readout showing 5A and EPR capability, plus test results for the selected length. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1076,11 +1076,11 @@ The reference specifies USB 2.0 data. For display use, request explicit video ca
 
 **How do I request a branded sample and MOQ?**
 
-Use CB-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CB-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [CB-005 · Braided USB-A to USB-C Cable](https://portmotif.com/usb-c-cables/braided-usb-a-to-usb-c-cable/)
 
@@ -1096,7 +1096,7 @@ Use this cable where the power source has a rectangular USB-A port and the devic
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify braid colors and show both plug shapes on the pack so staff can identify the USB-A end.
-- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for a pinout, a data test and voltage-drop results at the quoted current and length. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1111,15 +1111,15 @@ The USB-A plug needs a USB-A socket. Choose a USB-C to USB-C cable for an adapte
 
 **How do I request a branded sample and MOQ?**
 
-Use CB-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CB-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [CB-006 · Retractable USB-C to USB-C Cable](https://portmotif.com/usb-c-cables/retractable-usb-c-cable/)
 
-A retractable cable for travel kits where loose cable length is a concern. The reference lists a 1 m cable with USB-C plugs at both ends. Reference configuration. Tell us the working length and target wattage. We need a matching factory specification and reel test record before confirming private label supply.
+A retractable cable for travel kits where loose cable length is a concern. The reference lists a 1 m cable with USB-C plugs at both ends. Reference configuration. Tell us the working length and target wattage. We need a matching model specification and reel test record before confirming private label supply.
 
 - **Connectors** — USB-C to USB-C
 - **Length** — 1 m
@@ -1131,7 +1131,7 @@ A retractable cable for travel kits where loose cable length is a concern. The r
 #### Customization and order terms
 
 - **Artwork & packaging** — Supply a centered logo for the reel and request a proof showing the direction of pull.
-- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the rated voltage, supported power profiles, marker data and reel cycle test results. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1146,11 +1146,11 @@ Current alone is insufficient. The supported voltage, charger and connected devi
 
 **How do I request a branded sample and MOQ?**
 
-Use CB-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use CB-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ## Phone cases
 
@@ -1165,7 +1165,7 @@ A magnetic TPU and polycarbonate phone case with an in-mold decoration finish. L
 #### Customization and order terms
 
 - **Artwork & packaging** — Send artwork for each camera layout. Ask how in-mold decoration affects setup costs for separate shells.
-- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request a dimensioned ring layout and fit results for each phone and accessory combination. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1194,7 +1194,7 @@ A flexible clear shell keeps the phone color visible. Select a separate mold for
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify the desired clarity and decide whether the logo belongs on the clear shell or a removable insert.
-- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the TPU grade and aging test method before specifying resistance to discoloration. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1217,11 +1217,11 @@ Only use a claim supported by test results for the selected material. Include yo
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-002 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-002 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [PC-003 · Clear Magnetic iPhone Case](https://portmotif.com/phone-cases/clear-magnetic-iphone-case/)
 
@@ -1235,7 +1235,7 @@ The clear back and colored bumper let buyers plan a color assortment around a ma
 #### Customization and order terms
 
 - **Artwork & packaging** — Provide bumper color references and specify whether the ring should match or contrast with the trim.
-- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the shell drawing, ring location and a compatibility check for the intended magnetic accessory. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1250,11 +1250,11 @@ No. If your listing needs a licensed mark, request documentation for the exact p
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-003 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-003 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [PC-004 · Liquid Silicone Case for iPhone 15 Plus](https://portmotif.com/phone-cases/liquid-silicone-iphone-case/)
 
@@ -1268,7 +1268,7 @@ A soft silicone exterior and microfiber lining give this iPhone 15 Plus shell a 
 #### Customization and order terms
 
 - **Artwork & packaging** — Identify the approved silicone swatch by code and revision. Ask for a logo sample on the actual finish.
-- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request material details for the exterior and lining plus a color approval record for each batch. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1283,11 +1283,11 @@ Order by the full device name. The 15 Plus reference does not establish fit for 
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [PC-005 · Rugged iPhone Case with Kickstand](https://portmotif.com/phone-cases/rugged-iphone-case-kickstand/)
 
@@ -1301,7 +1301,7 @@ The integrated stand supports hands-free viewing. The shell combines a rigid ext
 #### Customization and order terms
 
 - **Artwork & packaging** — Mark the proposed logo away from the hinge and specify whether the stand and frame should match.
-- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request hinge cycle results and a model-specific drop test before printing any protection claim. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1316,11 +1316,11 @@ No drop rating is confirmed here. Verify the report for the exact shell, phone m
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [PC-006 · Custom Printed iPhone Cases in Bulk](https://portmotif.com/phone-cases/custom-printed-iphone-cases/)
 
@@ -1340,7 +1340,7 @@ Plan private label runs by phone model and artwork. This two-layer case carries 
 #### Customization and order terms
 
 - **Artwork & packaging** — Supply one artwork file per mold with a color target. Mark the safe area around the camera and edges on the proof.
-- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the print template, print method and rub-test results for the chosen finish. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1359,11 +1359,11 @@ Start with the same artwork, then adjust the print template for each shell. Keep
 
 **How do I request a branded sample and MOQ?**
 
-Use PC-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use PC-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ## Tablet accessories
 
@@ -1378,7 +1378,7 @@ A fold-over PU folio cover for iPad. Order by the device model and generation so
 #### Customization and order terms
 
 - **Artwork & packaging** — Indicate logo orientation with the cover closed. Keep artwork clear of the fold and stitching.
-- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the shell fit list and an opening-cycle check for the hinge material. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1412,7 +1412,7 @@ An aluminum-alloy magnetic keyboard case with a multi-touch trackpad and a three
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify key legends, layout and sleeve artwork. Match box labels to the exact iPad and keyboard language.
-- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request a contact alignment drawing, key map and iPadOS test record for the ordered version. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1423,7 +1423,7 @@ An aluminum-alloy magnetic keyboard case with a multi-touch trackpad and a three
 
 **Can I order different keyboard layouts in the same shipment?**
 
-List each layout, device A-number and quantity separately. We will check the minimum for each key legend and box label with the partner factory.
+List each layout, device A-number and quantity separately. We will check the minimum for each key legend and box label.
 
 **Does the keyboard need Bluetooth pairing?**
 
@@ -1431,7 +1431,7 @@ The listed version connects through its three-pin pogo connector.
 
 **Which iPad models are listed for this keyboard case?**
 
-The supplier lists iPad (A16) and iPad (10th generation). Include the model number to check the exact fit before ordering.
+The listed models include iPad (A16) and iPad (10th generation). Include the model number to check the exact fit before ordering.
 
 ### [TA-003 · USB-C Rechargeable Active Stylus for iPad](https://portmotif.com/tablet-accessories/ipad-usb-c-active-stylus/)
 
@@ -1444,7 +1444,7 @@ A USB-C rechargeable active stylus with palm rejection and tilt support on compa
 #### Customization and order terms
 
 - **Artwork & packaging** — Provide a barrel logo size and list spare tips or charging accessories to quote separately.
-- **MOQ & lead time** — List units by barrel finish and accessory pack. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by barrel finish and accessory pack. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for a tested iPad and app list, charging instructions and any required battery transport documents. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1473,7 +1473,7 @@ For field teams moving between handheld and desktop use, this case combines a re
 #### Customization and order terms
 
 - **Artwork & packaging** — Mark an asset label area that stays visible with the strap attached and the stand folded.
-- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the strap attachment drawing and test conditions for stand and anchor durability. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1488,11 +1488,11 @@ Include your test method, device and acceptance criteria. Request a matching rep
 
 **How do I request a branded sample and MOQ?**
 
-Use TA-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use TA-004 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [TA-005 · EVA iPad Mini Case for Schools](https://portmotif.com/tablet-accessories/eva-ipad-mini-case-schools/)
 
@@ -1506,7 +1506,7 @@ The handle and two-position stand suit shared classroom tablets. Separate older 
 #### Customization and order terms
 
 - **Artwork & packaging** — Specify class colors and a location for asset IDs. Ask for a label sample on the textured EVA surface.
-- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request outside dimensions with the handle included, plus material documents for the school purchasing policy. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1521,11 +1521,11 @@ Measure slot width, depth and overhead clearance with the cable attached. Approv
 
 **How do I request a branded sample and MOQ?**
 
-Use TA-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use TA-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [TA-006 · Detachable Bluetooth Keyboard Case for iPad](https://portmotif.com/tablet-accessories/detachable-bluetooth-ipad-keyboard-case/)
 
@@ -1539,7 +1539,7 @@ This configuration lets users remove the keyboard while keeping the shell on the
 #### Customization and order terms
 
 - **Artwork & packaging** — Request a key map and packaging insert showing pairing and charging steps in the buyer’s language.
-- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing with the partner factory before quoting.
+- **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the Bluetooth model ID, applicable radio documents and battery shipping records for the quoted keyboard. Specify your destination market. Coverage is subject to document review.
 
 #### Sample checks
@@ -1554,11 +1554,11 @@ TA-002 uses three contact pins. TA-006 needs Bluetooth pairing. Confirm how the 
 
 **How do I request a branded sample and MOQ?**
 
-Use TA-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time with the partner factory for your configuration.
+Use TA-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.
 
 **Which compliance documents are available?**
 
-Specify the destination market and required reports. We check the model number and document scope with the supplier before confirming coverage.
+Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ## Buying guides
 
@@ -1572,7 +1572,7 @@ Build a quantity list by phone model, finish and packaging version. A total quan
 
 #### Example of a mixed order
 
-This example shows how a buyer might split 300 units. The figures illustrate the request format. Minimum quantities and available finishes depend on the factory and design.
+This example shows how a buyer might split 300 units. The figures illustrate the request format. Minimum quantities and available finishes depend on the model and design.
 
 | Model | Example quote line |
 | --- | --- |
@@ -1596,7 +1596,7 @@ For the iPhone 15 Plus silicone case, send the approved color swatch and quantit
 
 **Can a supplier quote a mixed batch?**
 
-Send the split by model. We check whether the partner factory can combine quantities and which minimum applies to each variant.
+Send the split by model. We check whether quantities can be combined and which minimum applies to each variant.
 
 **How do I request a private label version?**
 
@@ -1894,7 +1894,7 @@ Suppose a distributor needs 500 branded charging cables for an event. All phones
 | 200 units | CB-005, USB-A to USB-C, 1 m. Verify the required current against the USB-A source. |
 | 500 sleeves | Use one logo file and two connector labels. Confirm whether the two versions can share a print run. |
 
-These quantities illustrate a request. We check the minimum for each model, length, color and artwork version with the partner factory.
+These quantities illustrate a request. We check the minimum for each model, length, color and artwork version.
 
 #### Specify how the cable will be used
 
@@ -1956,7 +1956,7 @@ If you plan to print in-house, send the printing method and equipment requiremen
 
 #### When one design creates four order lines
 
-Suppose you want 180 cases for iPhone 17 and 120 for iPhone 17 Pro. Splitting each model equally between two colors creates four quantities of 90, 90, 60 and 60. Ask whether the factory applies its minimum to each color and mold, then check the print run and the box order separately. If the smaller runs fall short, price a shared box with model-specific labels.
+Suppose you want 180 cases for iPhone 17 and 120 for iPhone 17 Pro. Splitting each model equally between two colors creates four quantities of 90, 90, 60 and 60. Ask whether the minimum applies to each color and mold, then check the print run and the box order separately. If the smaller runs fall short, price a shared box with model-specific labels.
 
 Compare the clear TPU case with the two-layer printed case. For a magnetic version, add a ring alignment check with the intended charger.
 
@@ -2045,7 +2045,7 @@ A dual USB-C charger and a charger with a retractable lead can carry the same 65
 #### Review the sample with a purchasing team
 
 1. List the device combinations buyers will use together, such as a laptop on the built-in cable and a phone on a second port.
-2. Ask the factory to identify the power split for each combination. Check the sample with the target devices.
+2. Request the power split for each combination. Check the sample with the target devices.
 3. Record the model, plug, label, sample revision and required reports before approving packaging artwork.
 
 #### Buying questions
