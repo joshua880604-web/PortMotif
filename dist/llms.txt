@@ -1,6 +1,6 @@
 # PortMotif
 
-> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, wireless chargers, USB-C cables, phone cases, tablet accessories and screen protectors.
+> PortMotif coordinates product selection, samples, packaging and wholesale orders for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories and screen protectors.
 
 Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
@@ -112,3 +112,13 @@ Product images are concept renders. Confirm the exact variant and sample before 
 - [Tablet Tempered Glass Screen Protector](https://portmotif.com/screen-protectors/tablet-tempered-glass-screen-protector/)
 - [Paper-Feel iPad Screen Protector](https://portmotif.com/screen-protectors/paper-feel-ipad-screen-protector/)
 - [Screen protector model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-screen-protectors.pdf)
+
+## Car chargers
+
+- [Wholesale Car Chargers](https://portmotif.com/car-chargers/)
+- [Custom Car Chargers with Logo](https://portmotif.com/car-chargers/custom-car-chargers/)
+- [20W Dual Port USB Car Charger](https://portmotif.com/car-chargers/dual-port-usb-car-charger/)
+- [Retractable USB-C Car Charger](https://portmotif.com/car-chargers/retractable-usb-c-car-charger/)
+- [3-Port USB-C Car Charger](https://portmotif.com/car-chargers/3-port-usb-c-car-charger/)
+- [100W USB-C Car Charger with Display](https://portmotif.com/car-chargers/100w-usb-c-car-charger/)
+- [Car charger model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-car-chargers.pdf)

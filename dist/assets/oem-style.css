@@ -382,12 +382,19 @@
 @media(max-width:840px){.pack-example{grid-template-columns:1fr;gap:20px}}
 #inspection-plan,#kit-packing,#process-title{scroll-margin-top:100px}
 
-@media(max-width:1250px){
+@media(max-width:1279px){
  [data-oem-ui] .wide-nav{display:none}
  [data-oem-ui] .compact-nav{display:block}
 }
-@media(min-width:1251px){
- .site-header .wide-nav{gap:clamp(12px,1.25vw,21px);white-space:nowrap}
+@media(min-width:1280px){
+ .site-header .header-inner{gap:14px}
+ .site-header .wide-nav{gap:14px;white-space:nowrap}
+ .site-header .wide-nav a{font-size:.835rem}
 }
-.pf-directory .product-files{display:flex;align-items:center;flex-wrap:wrap;gap:2px 20px}
-@media(max-width:620px){.pf-directory .product-files{display:grid;gap:0}}
+.sourcing-cards .product-files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:center;gap:0 12px;padding:12px 18px;background:#edf2f3;border:1px solid var(--line);border-radius:7px}
+.product-files strong{grid-column:1/-1;font-size:1rem}
+.product-files a{display:flex;align-items:center;min-height:37px;font-size:.89rem;text-decoration:underline;text-underline-offset:4px;color:#20555d;font-weight:600}
+@media(max-width:760px){.product-files a{min-height:44px}}
+
+[data-oem-ui] .pf-large[href^="/assets/details/cc00"] span{top:10px;bottom:auto}
+[data-oem-ui] .pf-large[href^="/assets/details/cc00"][href$="-close.webp"] img{padding:38px 18px 10px;object-fit:contain}
