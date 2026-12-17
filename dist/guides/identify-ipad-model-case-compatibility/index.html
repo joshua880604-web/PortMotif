@@ -1,7 +1,7 @@
 <!doctype html>
 <html class="procurement" lang="en" data-type="product"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><meta name="page-type" content="article"><meta name="site-kind" content="tech"><meta name="theme-color" content="#f7f8fa"><meta name="description" content="Find your iPad model number and use it to check case, keyboard and stylus compatibility before ordering iPad accessories."><title>How to Tell Which iPad Model You Have | PortMotif</title>
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=ps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=mto1"><!-- begin metadata -->
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=ps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=mto1"><link rel="stylesheet" href="/assets/ipad-lookup.css?v=power1"><script src="/assets/ipad-lookup.js" defer></script><!-- begin metadata -->
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://portmotif.com/guides/identify-ipad-model-case-compatibility/">
 <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
@@ -34,7 +34,35 @@
     <li>Find <strong>Model Number</strong>. If the field shows a part number, tap it to reveal the model number beginning with A.</li>
     <li>Look up that A-number in <a href="https://support.apple.com/en-us/108043">Apple’s iPad model list</a> and record the model name, generation and screen size.</li>
   </ol>
-  <h2>Match the accessory to the iPad</h2>
+  <section id="ipad-lookup" aria-labelledby="lookup-heading">
+<h2 id="lookup-heading">iPad model number lookup</h2>
+<p>Find the model behind an A-number and choose a case to check. This list covers 10 iPad models from the catalog. Confirm the shell revision and test a sample before ordering.</p>
+<div class="lookup-panel" hidden>
+<label for="device-number">iPad A-number</label>
+<input type="text" id="device-number" placeholder="For example, A2696" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="device-help">
+<small id="device-help">Use the model number only. Leave out serial numbers and asset tags.</small>
+<div id="device-match" role="status"></div>
+<form action="/request-a-quote/" method="get" hidden>
+<label for="candidate">Accessory to check</label>
+<select id="candidate" name="sku"></select><input type="hidden" name="variant"><input type="hidden" name="sample" value="1">
+<button type="submit" class="button">Request a fit check <span aria-hidden="true">→</span></button>
+</form></div>
+<details open><summary>iPad case compatibility chart</summary>
+<table><thead><tr><th scope="col">iPad</th><th scope="col">A-numbers</th><th scope="col">Cases to check</th></tr></thead>
+<tbody><tr><th scope="row">iPad (A16)</th><td>A3354, A3355, A3356</td><td><a href="/tablet-accessories/ipad-magnetic-keyboard-case/" data-sku="TA-002">TA-002 · Three-pin keyboard</a> <a href="/tablet-accessories/detachable-bluetooth-ipad-keyboard-case/" data-sku="TA-006">TA-006 · Bluetooth keyboard</a></td></tr>
+<tr><th scope="row">iPad (10th generation)</th><td>A2696, A2757, A2777, A3162</td><td><a href="/tablet-accessories/rugged-ipad-case-strap/" data-sku="TA-004">TA-004 · Rugged strap case</a> <a href="/tablet-accessories/ipad-magnetic-keyboard-case/" data-sku="TA-002">TA-002 · Three-pin keyboard</a> <a href="/tablet-accessories/detachable-bluetooth-ipad-keyboard-case/" data-sku="TA-006">TA-006 · Bluetooth keyboard</a></td></tr>
+<tr><th scope="row">iPad Air (5th generation)</th><td>A2588, A2589, A2591</td><td><a href="/tablet-accessories/rugged-ipad-case-strap/" data-sku="TA-004">TA-004 · Rugged strap case</a></td></tr>
+<tr><th scope="row">iPad Air (4th generation)</th><td>A2316, A2324, A2325, A2072</td><td><a href="/tablet-accessories/rugged-ipad-case-strap/" data-sku="TA-004">TA-004 · Rugged strap case</a></td></tr>
+<tr><th scope="row">iPad mini (6th generation)</th><td>A2567, A2568, A2569</td><td><a href="/tablet-accessories/eva-ipad-mini-case-schools/" data-sku="TA-005">TA-005 · EVA handle case</a></td></tr>
+<tr><th scope="row">iPad mini (5th generation)</th><td>A2133, A2124, A2126, A2125</td><td><a href="/tablet-accessories/eva-ipad-mini-case-schools/" data-sku="TA-005">TA-005 · EVA handle case</a></td></tr>
+<tr><th scope="row">iPad mini 4</th><td>A1538, A1550</td><td><a href="/tablet-accessories/eva-ipad-mini-case-schools/" data-sku="TA-005">TA-005 · EVA handle case</a></td></tr>
+<tr><th scope="row">iPad mini 3</th><td>A1599, A1600</td><td><a href="/tablet-accessories/eva-ipad-mini-case-schools/" data-sku="TA-005">TA-005 · EVA handle case</a></td></tr>
+<tr><th scope="row">iPad mini 2</th><td>A1489, A1490, A1491</td><td><a href="/tablet-accessories/eva-ipad-mini-case-schools/" data-sku="TA-005">TA-005 · EVA handle case</a></td></tr>
+<tr><th scope="row">iPad mini</th><td>A1432, A1454, A1455</td><td><a href="/tablet-accessories/eva-ipad-mini-case-schools/" data-sku="TA-005">TA-005 · EVA handle case</a></td></tr>
+</tbody></table></details>
+<p class="source">Model numbers come from <a href="https://support.apple.com/en-us/108043">Apple’s iPad identification guide</a>. Accessory suggestions use PortMotif reference models. For other iPads, send the A-number and intended use for review.</p>
+</section>
+<h2>Match the accessory to the iPad</h2>
   <table>
     <thead><tr><th scope="col">Accessory</th><th scope="col">What to verify</th></tr></thead>
     <tbody>

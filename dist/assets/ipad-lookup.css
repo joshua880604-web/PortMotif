@@ -1,0 +1,23 @@
+#ipad-lookup {scroll-margin-top:100px; margin:38px 0}
+#ipad-lookup [hidden] {display:none}
+#ipad-lookup .lookup-panel {margin:20px 0 14px; background:white; border:1px solid var(--line); border-radius:7px; padding:clamp(16px,3vw,28px)}
+#ipad-lookup label {display:block; font-weight:700; font-size:.92rem; margin-bottom:7px}
+#ipad-lookup :is(input,select) {width:100%; max-width:100%; font:inherit; font-size:1rem; padding:11px; color:var(--ink); border-radius:5px; border:1px solid #a9b9bd; background:#fff}
+#ipad-lookup small {display:block; font-size:.85rem; line-height:1.55; color:var(--muted); margin-top:8px}
+#device-match:not(:empty) {margin-top:18px; padding:14px 16px; border-left:3px solid var(--blue); font-weight:700; background:#edf4f4; color:var(--blue-dark)}
+#ipad-lookup form {margin:16px 0 0; padding:0; border:none; background:none}
+#ipad-lookup .button {margin-top:14px; min-height:44px; cursor:pointer}
+#ipad-lookup details {background:white; padding:0; border:1px solid var(--line); border-radius:7px}
+#ipad-lookup summary {font-size:1rem; padding:16px 20px; cursor:pointer; color:var(--blue-dark)}
+#ipad-lookup table {margin:0; width:100%; font-size:.91rem; line-height:1.55; border:none; table-layout:fixed}
+#ipad-lookup table :is(th,td) {width:auto; padding:12px 16px; text-align:left; vertical-align:top; overflow-wrap:anywhere}
+#ipad-lookup th:last-child {width:39%}
+#ipad-lookup td a {display:block; padding:3px 0}
+#ipad-lookup .source {font-size:.87rem; line-height:1.55; margin-top:14px}
+@media(max-width:670px) {
+ #ipad-lookup table, #ipad-lookup tbody, #ipad-lookup tr, #ipad-lookup tbody :is(th,td) {display:block; width:100%; text-align:left}
+ #ipad-lookup thead {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden}
+ #ipad-lookup tbody th {background:#e6eff0; color:var(--blue-dark)}
+ #ipad-lookup tbody td {padding:8px 16px; border:none}
+ #ipad-lookup .button {width:100%}
+}

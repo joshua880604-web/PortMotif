@@ -427,6 +427,15 @@ List each requested length, color, and quantity. We can check available configur
 
 Compare clear, magnetic, silicone, rugged and custom printed cases by phone model. Add a separate quantity and finish for each variant in your project request.
 
+#### Phone case materials for a production order
+
+Start with the surface your team needs to control. A transparent back, a printed panel and a soft grip call for different sample checks. Specify the material of each part on the drawing.
+
+- Project requirement — Reference construction — Decision before tooling or print
+- Clear shell or soft grip — Compare the flexible clear TPU on PC-002 with the silicone exterior and lining on PC-004. — Specify the phone variant first. Check wall thickness at marked points and compare grip after the agreed cleaning routine.
+- Magnetic accessories — PC-003 uses a clear PC back and TPU rim. Review PC-001 for decorated iPhone 17 series shells. — Request ring coordinates for each mold. Seat the intended accessory against the finished case and check the camera clearance.
+- Printed or reinforced back — Review PC-006 for artwork on a hard shell or PC-005 for a folding stand and cushioned corners. — For decorated cases, approve the print on the final substrate. For field use, specify the impact test and the functions that must work afterward.
+
 **How do I choose between a clear TPU case and a clear magnetic case?**
 
 Choose PC-002 for a flexible clear shell. Review PC-003 if the order calls for a colored rim and magnetic attachment. Confirm the exact phone mold for both.
@@ -458,6 +467,15 @@ Include artwork placement, the finish you need, and target packaging. We check t
 ### [OEM Tablet Accessories](https://portmotif.com/tablet-accessories/)
 
 Match iPad folios, rugged cases, keyboard cases and active styluses to each device model. Group quantities by iPad generation and keyboard layout.
+
+#### Custom tablet cases for field teams, schools and offices
+
+For custom iPad cases, group devices by A-number before assigning accessories. Note how each group carries, charges and stores its tablets. The same iPad may need different configurations for a field worker and a desk user.
+
+- Deployment — Models to compare — Check before a pilot run
+- Field inspections — Evaluate the TA-004 rugged tablet case when workers switch between carrying and desk use. — Specify a hand strap or shoulder strap and ask which hardware is available. Include glove use, dock dimensions and required test reports.
+- Classroom carts — Compare TA-005 for iPad mini groups with TA-001 for devices that need a folding cover. — Measure the occupied slot with the charging cable attached. Confirm the shell and asset-label position for every device group.
+- Office data entry — Compare the contact keyboard TA-002 and detachable Bluetooth TA-006. Consider TA-003 for handwritten forms. — Confirm pairing policy, language layout and app support. Run one form from sign-in to signature on the managed iPad.
 
 **Which iPad keyboard case works when detached?**
 
@@ -613,6 +631,15 @@ Both USB-C models here list USB 2.0. If a project needs higher data speeds or di
 
 Choose a printed case, branded packaging or both. For a giveaway, group orders by phone model. For retail, specify a separate barcode and label for each version.
 
+#### Existing mold or custom molded phone cases?
+
+For a logo, new color or printed sleeve, ask whether an existing shell already fits. Send the exact phone, the artwork file and quantity per version. Compare the cost of decoration with the cost of changing the shell.
+
+A new scanner opening, thicker corner or different mounting feature can require tooling changes. Send a dimensioned drawing and ask for a feasibility review, tool ownership terms, first-sample cost and a revision schedule. Confirm the mold reference and sample acceptance criteria before authorizing work.
+
+For repeat production, keep the approved material grade, mold revision, artwork and barcode on the order sheet. A change to the shell can affect which drop report applies.
+
+
 **Choose where the logo goes** — For a lasting mark, request a print proof on the PC-006 outer shell. For a short campaign, compare PC-002 with a printed insert. Ask for an insert drawing for each size and check the camera opening on a sample.
 
 **Split quantities by design** — Identify the exact phone, shell, color and artwork revision for each line. Ask for separate minimums for the shell, decoration and box.
@@ -640,6 +667,13 @@ A magnetic ring alone does not establish permission. Verify the product document
 ### [iPad Cases for Schools](https://portmotif.com/tablet-accessories/ipad-cases-for-schools/)
 
 Compare iPad cases for education by device generation, classroom use and storage space. Select a case for each group and tell us how the school identifies its devices.
+
+#### Will a full row of iPads fit the charging cart?
+
+Suppose a divider leaves 25 mm of usable space and a fitted tablet measures 23 mm at its thickest point. That leaves 2 mm in total before allowing for labels, manufacturing variation or a strap. Use the narrowest slot for the first trial. These dimensions are an example.
+
+Fill the two neighboring slots and connect all three cables. Have staff remove the center tablet without disturbing either plug. Check that the cart closes, scan the asset label and record the shell revision with the iPad A-number. Repeat for each cart design before deciding how many cases to order.
+
 
 **Group the devices** — Find the A-number on each iPad. Record the number of devices and spare cases needed for each model. Screen size alone cannot establish fit.
 
@@ -1331,6 +1365,20 @@ A magnetic TPU and polycarbonate phone case with an in-mold decoration finish. L
 - **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request a dimensioned ring layout and fit results for each phone and accessory combination. Specify your destination market. Coverage is subject to document review.
 
+#### One magnetic design across three iPhone 17 versions
+
+Use a separate approval record for iPhone 17, 17 Pro and 17 Pro Max. The same graphic can share a source file, but each shell needs its own cutout drawing and finished sample.
+
+- **Mold fit** — Align each camera opening, button cover and charging cutout with the correct device. Photograph each bare and fitted phone beside its mold code. Keep the three records separate.
+- **Decoration** — Check in-mold artwork at the corners and around the camera surround. Mark any stretching or registration shift on the proof for that specific shell.
+- **Magnetic accessory** — Place the intended ring stand on the back. Fold and rotate it through the working positions. Record clearance from the camera rim and inspect the surface for wear after repeated removal.
+
+**Magnetic shell and removable grip** (PC-001 + PS-002). Request a trial with the ring stand folded and extended for each phone version.
+
+**Can a ring stand stay attached during wireless charging?**
+
+Remove it unless both the stand and charging accessory explicitly support that arrangement. Test the case with the intended charger separately.
+
 #### Sample checks
 
 - Fit every ordered shell to its named phone and check camera clearance.
@@ -1359,6 +1407,20 @@ A flexible clear shell keeps the phone color visible. Select a separate mold for
 - **Artwork & packaging** — Specify the desired clarity and decide whether the logo belongs on the clear shell or a removable insert.
 - **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the TPU grade and aging test method before specifying resistance to discoloration. Specify your destination market. Coverage is subject to document review.
+
+#### Measuring a clear TPU phone case
+
+Use the same measurement points on the approved sample and the first production pieces. For a flexible shell, agree how much pressure the measuring tool applies so it does not flatten the TPU.
+
+- **Back thickness** — Mark a flat point away from texture and raised camera edges. Compare transparency and fit at the same wall thickness when reviewing two material samples.
+- **Screen lip** — Measure the rim above the display with the phone installed. Repeat after fitting the intended glass. A tall lip can overlap a protector. Run a finger around the fitted edge and inspect the corners after removal and refitting.
+- **USB-C opening** — Measure the opening width, height and recess depth. Include the molded plug housing in the drawing. Confirm that the largest lead in the kit seats fully without the housing pushing on the case.
+
+**Clear shell and tempered glass** (PC-002 + SP-001). Order one fit trial per phone variant before approving the case and glass labels.
+
+**How do I compare two clear samples for haze?**
+
+Place both over the same fine print and inspect under identical lighting. If the contract sets a numerical haze limit, request the method, specimen thickness and measured results for that finish.
 
 #### Sample checks
 
@@ -1401,6 +1463,20 @@ The clear back and colored bumper let buyers plan a color assortment around a ma
 - **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the shell drawing, ring location and a compatibility check for the intended magnetic accessory. Specify your destination market. Coverage is subject to document review.
 
+#### Magnetic ring alignment on a clear back
+
+Use the actual phone and charging puck to review the ring. A circle centered on a printed insert can still be off the charging coil once the phone sits inside the bumper.
+
+- **Ring position** — Ask for center coordinates from two fixed edges of the shell drawing. Compare the installed ring with the approved drawing for the exact phone. Check whether the camera rim lifts one side of the puck.
+- **Charging stability** — Keep the adapter, battery level and room conditions comparable. Compare the bare and cased phone through the same charging interval. Record interruptions and temperature changes.
+- **Visible finish** — View the ring and adhesive through the clear back in angled light. Agree on limits for exposed adhesive, bubbles and marks before signing off the colored bumper.
+
+**Clear magnetic case and charging puck** (PC-003 + WC-002). Ask for a matched sample with the phone variant and power source identified.
+
+**Will a printed insert affect magnetic charging?**
+
+Check its thickness, material and position. Keep metal foils away from the charging area. If the insert stays inside during use, include it in the charging test.
+
 #### Sample checks
 
 - Check the joint between the clear panel and colored frame for gaps.
@@ -1434,6 +1510,20 @@ A soft silicone exterior and microfiber lining give this iPhone 15 Plus shell a 
 - **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request material details for the exterior and lining plus a color approval record for each batch. Specify your destination market. Coverage is subject to document review.
 
+#### Choosing a silicone finish for shared phones
+
+For the iPhone 15 Plus, compare the exterior feel and the microfiber lining separately. A color swatch establishes a shade, but the daily handling and cleaning checks need a finished shell.
+
+- **Outer silicone** — Use the intended cleaning product and contact time after checking material compatibility. Compare color, tack and surface marks with an untreated control under the same light.
+- **Microfiber lining** — Fit and remove the device using the usual service routine. Look for lifted edges, exposed adhesive and trapped particles. Inspect the phone back before and after fitting.
+- **Button area** — Try the volume and side buttons with the gloves used on site, if applicable. Check for accidental input, slow return or difficulty finding a button by touch.
+
+**Silicone shell with matching glass** (PC-004 + SP-001). Specify the exact iPhone 15 Plus cut. Check the lip after the glass is installed.
+
+**Can I substitute a clear TPU sample for the color trial?**
+
+Use an actual silicone sample. The substrate, texture and opacity affect appearance. Retain the signed sample with the color code for reorder checks.
+
 #### Sample checks
 
 - Compare the shade against the signed swatch under consistent light.
@@ -1466,6 +1556,20 @@ The integrated stand supports hands-free viewing. The shell combines a rigid ext
 - **Artwork & packaging** — Mark the proposed logo away from the hinge and specify whether the stand and frame should match.
 - **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request hinge cycle results and a model-specific drop test before printing any protection claim. Specify your destination market. Coverage is subject to document review.
+
+#### How to assess a “military grade” phone case claim
+
+PC-005 has cushioned corners and a folding stand. No drop rating is established for this configuration. If a tender calls for a military grade phone case, translate that phrase into a written test requirement before comparing bids.
+
+- **Test method** — Ask for the named standard, revision, method and procedure. Record drop height, surface, orientations and number of drops per unit. The report quotes a standard but omits the test conditions, or the procedure differs from the tender.
+- **Case and device** — Match the phone, shell revision, liner and kickstand position. Check whether the lab used a working phone or a weighted fixture. The test covers a different mold, a lighter device or a shell without the stand.
+- **Pass criteria** — Define acceptable cosmetic damage and check screen, cameras, controls, charging and hinge operation after testing. Only exterior photos are available. Ask for functional results and sample counts before approving any claim.
+
+**Kickstand case and screen glass** (PC-005 + SP-001). Check the combined fit and document the exact assembly used in any drop test.
+
+**Does a drop report for the case cover a fitted screen protector?**
+
+Check the report’s list of components. If the protector was absent, agree on a separate test for the assembled kit before describing its protection level.
 
 #### Sample checks
 
@@ -1506,6 +1610,20 @@ Plan private label runs by phone model and artwork. This two-layer case carries 
 - **MOQ & lead time** — List units by phone mold, color and artwork. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the print template, print method and rub-test results for the chosen finish. Specify your destination market. Coverage is subject to document review.
 
+#### Production checks for printed phone cases
+
+Keep the mold code, artwork revision and print process together on the approval sheet. A photo of the design alone cannot identify which combination the buyer signed off.
+
+- **Before printing** — Fit the unprinted PC back and TPU liner. Mark the flat area available for the design. Save the outline for that mold and identify which layer receives the print.
+- **First print** — Compare fine text and solid colors at actual size. Include the edges nearest the camera and curved sides. Keep a signed physical sample and record the base color, ink system and any coating.
+- **Packed sample** — Remove and refit the shell. Check for scuffing where the printed back contacts the insert. Record the approved tray revision and barcode for each combination of artwork and phone.
+
+**Branded business phone kit** (PC-006 + SP-002). Choose the privacy orientation for the way staff use the phone. Check the glass against the case lip.
+
+**Can a new coating use the previous artwork approval?**
+
+Keep the existing file as the layout reference. Request a fresh print and rub test on the revised coating because color and adhesion can change.
+
 #### Sample checks
 
 - Match the proof revision to the phone model and inspect artwork near the camera opening.
@@ -1516,9 +1634,9 @@ Plan private label runs by phone model and artwork. This two-layer case carries 
 
 Use one source design, then request a placement proof for each mold. A different camera opening can cut through artwork that fits another version.
 
-**Can I reuse artwork across multiple phones?**
+**Which files should accompany a print request?**
 
-Start with the same artwork, then adjust the print template for each shell. Keep logos and fine text outside the cutouts and curved edges.
+Send the editable vector artwork, a PDF showing the intended placement and a color reference. Identify the phone mold and artwork revision in each file name. Ask for a full-size proof showing the bleed and safe area around the camera cutout.
 
 **How do I request a branded sample and MOQ?**
 
@@ -1543,6 +1661,20 @@ A fold-over PU folio cover for iPad. Order by the device model and generation so
 - **Artwork & packaging** — Indicate logo orientation with the cover closed. Keep artwork clear of the fold and stitching.
 - **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the shell fit list and an opening-cycle check for the hinge material. Specify your destination market. Coverage is subject to document review.
+
+#### Checking a folio for storage and transport
+
+Measure the closed folio with the actual tablet installed. A storage slot must accommodate the fold, the camera area and any label or glass fitted to the device.
+
+- **Charging cabinet** — Record the thickest point of the closed folio and the narrowest point of the slot. Test two occupied neighboring slots. Check that a cable plugs in without pushing the tablet against the divider.
+- **Reading stand** — Specify the viewing position and supporting surface. Fold the flap under the tablet and turn pages near the top corners. Record whether the hinge shifts or the base slides.
+- **Transport sleeve** — Measure the complete width at the hinge and any flap overhang. Close the sleeve without forcing the zip. Look for pressure on the display and movement of the flap after repeated removal.
+
+**Folio and screen glass** (TA-001 + SP-003). Confirm the finished stack thickness with the cover closed and the tablet in its storage slot.
+
+**Is automatic sleep and wake included?**
+
+The fold-over design alone does not confirm this feature. If it is required, request the magnet layout and check sleep and wake with the exact iPad and settings used in the deployment.
 
 #### Sample checks
 
@@ -1578,6 +1710,20 @@ An aluminum-alloy magnetic keyboard case with a multi-touch trackpad and a three
 - **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request a contact alignment drawing, key map and iPadOS test record for the ordered version. Specify your destination market. Coverage is subject to document review.
 
+#### Approving a three-pin iPad keyboard case
+
+The TA-002 reference covers iPad (A16) and iPad (10th generation). Keep the mechanical fit, keyboard layout and trackpad checks separate. A successful connection on one tablet cannot establish fit on another.
+
+- **Contact alignment** — List the A-number and the proposed keyboard case revision. Seat the tablet without an intervening shell. Check that all three contact points align and that typing resumes after reseating.
+- **Regional layout** — Specify key legends, input language and the shortcuts used in your software. Type a short test string containing local punctuation and currency symbols. Compare the printed legends with the selected iPadOS layout.
+- **Trackpad use** — Identify the apps and accessibility settings used at work. Check scrolling, selection and essential gestures in those apps. Repeat after sleep and wake.
+
+**Keyboard and writing kit** (TA-002 + TA-003). Check the stylus separately on the target iPad. Confirm storage clearance before closing the keyboard.
+
+**Can a requirement for an Apple Smart Connector keyboard be met by specifying three pins?**
+
+A pin count alone does not confirm the interface or any licensing status. Request the technical interface description and evidence for the exact keyboard revision if the tender names a specific connection.
+
 #### Sample checks
 
 - Seat the iPad and confirm the three contacts align without forcing the hinge.
@@ -1610,6 +1756,20 @@ A USB-C rechargeable active stylus with palm rejection and tilt support on compa
 - **MOQ & lead time** — List units by barrel finish and accessory pack. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for a tested iPad and app list, charging instructions and any required battery transport documents. Specify your destination market. Coverage is subject to document review.
 
+#### Active stylus vs passive stylus for iPad
+
+A passive capacitive tip generally acts like a fingertip. An active stylus uses electronics and needs a compatible device for additional pen features. TA-003 charges over USB-C. Test the exact iPad, app and screen surface as a set.
+
+- **Form entry** — For taps and short marks, compare a passive tip with the powered pen. Use the smallest checkbox and signature area in the real form. Record missed taps and accidental marks.
+- **Handwriting** — For palm rejection, check the iPad model, writing app and pen settings. Rest a hand on the display while writing across the page. Inspect for stray strokes and gaps near the edges.
+- **Drawing** — Test tilt with a brush that responds to pen angle. Keep pressure sensitivity as a separate requirement. Draw parallel strokes at different angles. Repeat on the intended film and inspect tip wear before deciding on spare tips.
+
+**Stylus and writing film** (TA-003 + SP-004). Compare the same tip on the bare display and textured film before selecting classroom spares.
+
+**Does USB-C charging establish iPad stylus compatibility?**
+
+USB-C describes the charging connection. Request the supported model list for the pen revision and test the features your application needs. Pressure sensitivity is not confirmed for this reference.
+
 #### Sample checks
 
 - Write on the actual iPad without pairing and check for gaps in diagonal strokes.
@@ -1638,6 +1798,20 @@ For field teams moving between handheld and desktop use, this case combines a re
 - **Artwork & packaging** — Mark an asset label area that stays visible with the strap attached and the stand folded.
 - **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the strap attachment drawing and test conditions for stand and anchor durability. Specify your destination market. Coverage is subject to document review.
+
+#### Choosing a rugged tablet case for field work
+
+Start with the iPad A-number, the time workers spend carrying it and the way they set it down. TA-004 lists a removable strap. Confirm the strap type, attachment hardware and supported shell before choosing it for an industrial tablet deployment.
+
+- **One-handed entry** — For a hand strap, provide the adjustment range needed for bare and gloved hands. Ask for a photo of the rear anchors. Check that staff can reach the controls, rotate the device and release their hand without pulling on the anchors.
+- **Between work areas** — For an iPad case with a shoulder strap, request the strap length, clip type and attachment drawing. Confirm availability for the chosen shell. Check carrying clearance and request an anchor load test for the assembled weight. A hand strap does not establish shoulder-carry suitability.
+- **Counter or vehicle dock** — Measure the case with the kickstand closed and the strap in its storage position. Check charging plug access, scanner visibility and whether the latch closes without compressing the case.
+
+**Field case and desk stand** (TA-004 + PS-004). Measure the tablet with the strap folded behind it. Confirm the cradle depth and load limit.
+
+**Can I specify an industrial tablet case for wet or dusty locations?**
+
+Describe the exposure and required ingress rating in the inquiry. TA-004 has no established ingress rating here. Require evidence for the assembled device and case before using it in a rated application.
 
 #### Sample checks
 
@@ -1672,6 +1846,20 @@ The handle and two-position stand suit shared classroom tablets. Separate older 
 - **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request outside dimensions with the handle included, plus material documents for the school purchasing policy. Specify your destination market. Coverage is subject to document review.
 
+#### Sorting iPad mini cases for a school order
+
+Group tablets by A-number before dividing the order by room or color. The carry handle changes the space each device takes in a cart. Make the first classroom trial with the protective glass and identification label fitted.
+
+- **Earlier mini models** — Keep mini generations 1 through 5 on separate lines until the shell drawing confirms any shared fit. Compare the camera, Home button and Lightning cable opening on each device.
+- **iPad mini 6** — Use a separate sample for A2567, A2568 or A2569. Record which model was tested. Check access to the top button and USB-C socket. Confirm the handle clears the cart shelf when the cable is connected.
+- **Replacement stock** — Allocate spares by shell code and label cartons with the approved generation. Ask a staff member to select a replacement from the carton and fit it using the label alone.
+
+**Classroom case and glass** (TA-005 + SP-003). Check the camera cutout and edge clearance on each iPad mini generation before labeling the packs.
+
+**Can we use one cleaning routine across classrooms?**
+
+Send the cleaning product, dilution and contact time. Check material compatibility first. Inspect the foam, printed area and handle on a sample after the agreed number of cleaning cycles.
+
 #### Sample checks
 
 - Sort the devices by A-number and fit a sample to each group, including mini 6 separately.
@@ -1705,6 +1893,20 @@ This configuration lets users remove the keyboard while keeping the shell on the
 - **MOQ & lead time** — List units by device version and finish. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the Bluetooth model ID, applicable radio documents and battery shipping records for the quoted keyboard. Specify your destination market. Coverage is subject to document review.
 
+#### Bluetooth keyboard checks for a shared iPad fleet
+
+For a detachable keyboard, decide whether each keyboard stays with one tablet or moves between users. Confirm that the organization allows Bluetooth pairing on its managed devices before approving a pilot.
+
+- **Dedicated tablet** — Pair the keyboard with the assigned device. Put both to sleep and reopen the working app. Record reconnection behavior, layout and trackpad response with the intended iPadOS version.
+- **Shared keyboard** — Remove the existing pairing and connect a second authorized tablet nearby. Document the reset steps and confirm keystrokes reach only the intended tablet. Label each matched set.
+- **Charging rotation** — Run a representative work session with the keyboard detached. Request the charging input, included lead and battery documentation. Set the charging schedule from the trial results.
+
+**Detachable keyboard and screen glass** (TA-006 + SP-003). Try typing, closing the case and removing the keyboard with the proposed glass installed.
+
+**What if Bluetooth is disabled by device policy?**
+
+Review the three-pin TA-002 for the supported tablet versions. Confirm operation with the same management profile before switching an entire fleet.
+
 #### Sample checks
 
 - Pair the keyboard with the intended iPad and confirm the requested regional key layout.
@@ -1732,6 +1934,15 @@ Compare specifications, check samples and prepare a production order by model.
 ### [How to Specify Phone Cases for Production](https://portmotif.com/guides/phone-case-production-specifications/)
 
 Build a quantity list by phone model, finish and packaging version. A total quantity alone leaves the supplier guessing how many shells and printed packs to price.
+
+#### What does “military grade phone case” mean in a purchase order?
+
+The phrase alone gives no test height, impact surface or acceptance criteria. If the specification calls for MIL-STD-810H, identify the applicable method and procedure with the buyer’s test team. For a shock requirement, check whether the report cites Method 516.8 and which procedure it actually used. A report for one setup cannot establish the result for a different assembly.
+
+Ask for a phone case drop test report that identifies the device or fixture, case revision, sample count, drop sequence, surface and results by unit. For a case with a stand, record its position. Specify whether cracking, case separation, a jammed button or a failed camera test would reject the sample.
+
+For example, a test of an empty shell cannot demonstrate that a working phone will remain functional. Compare the kickstand case report checklist against the intended assembly. Keep any unverified rating off the packaging.
+
 
 #### Example of a mixed order
 
@@ -1877,6 +2088,13 @@ Check the tray, labeling rules and barcode for each version. Ask if a common box
 
 First identify how the keyboard connects. A contact keyboard seats against the tablet’s connector. A Bluetooth keyboard needs power and pairing through the iPad’s Bluetooth settings.
 
+#### Bluetooth or contact keyboard for managed iPads?
+
+Ask IT whether users can pair new Bluetooth devices. If pairing is restricted, evaluate a contact keyboard with the required tablet and management profile. If the keyboard must work away from the shell, test a detachable Bluetooth model at the actual workstation distance.
+
+Confirm the connection independently of the magnets. If the purchase specification calls for Apple Smart Connector support, request explicit documentation for the proposed model. Three visible pins alone do not verify the interface. Use the iPad compatibility chart to group devices before the trial.
+
+
 #### Check the connection before pairing
 
 Confirm the iPad model and the keyboard revision on the packaging. Magnetic attachment describes how a tablet stays in place. Check the connection method separately.
@@ -1946,6 +2164,24 @@ The adapter still has a 20W ceiling. Check the cable specifications for connecto
 ### [How to Tell Which iPad Model You Have](https://portmotif.com/guides/identify-ipad-model-case-compatibility/)
 
 Use the iPad’s A-number to identify the device, then confirm which case, keyboard or stylus fits before ordering accessories.
+
+#### iPad model number lookup
+
+Find the model behind an A-number and choose a case to check. This list covers 10 iPad models from the catalog. Confirm the shell revision and test a sample before ordering.
+
+- iPad — A-numbers — Cases to check
+- iPad (A16) — A3354, A3355, A3356 — TA-002 · Three-pin keyboard, TA-006 · Bluetooth keyboard
+- iPad (10th generation) — A2696, A2757, A2777, A3162 — TA-004 · Rugged strap case, TA-002 · Three-pin keyboard, TA-006 · Bluetooth keyboard
+- iPad Air (5th generation) — A2588, A2589, A2591 — TA-004 · Rugged strap case
+- iPad Air (4th generation) — A2316, A2324, A2325, A2072 — TA-004 · Rugged strap case
+- iPad mini (6th generation) — A2567, A2568, A2569 — TA-005 · EVA handle case
+- iPad mini (5th generation) — A2133, A2124, A2126, A2125 — TA-005 · EVA handle case
+- iPad mini 4 — A1538, A1550 — TA-005 · EVA handle case
+- iPad mini 3 — A1599, A1600 — TA-005 · EVA handle case
+- iPad mini 2 — A1489, A1490, A1491 — TA-005 · EVA handle case
+- iPad mini — A1432, A1454, A1455 — TA-005 · EVA handle case
+Model numbers come from Apple’s iPad identification guide. Accessory suggestions use PortMotif reference models. For other iPads, send the A-number and intended use for review.
+
 
 #### Find the iPad model number
 
@@ -2098,6 +2334,15 @@ Use the same destination and shipping terms. Separate the cable, print setup, sa
 ### [TPU vs. PC Phone Cases for Private Label Orders](https://portmotif.com/guides/tpu-vs-pc-phone-cases/)
 
 Compare clear TPU, rigid polycarbonate and hybrid phone cases. Check print areas, fit and minimum quantities for each model before approving a production order.
+
+#### TPU vs silicone phone case materials
+
+Choose clear TPU when the phone color or an insert needs to show through. For an opaque grip with a lined interior, review a silicone construction. When comparing prices, ask what sits under the surface. A silicone coating on a rigid core, a molded silicone part and a soft-touch finish on plastic can look similar in a photo.
+
+Compare samples for the same phone model. Check the force needed to install the corners, pocket friction and button travel. Wipe each surface using the proposed maintenance procedure and compare with an untreated sample. Ask for the material grade and finish on the signed drawing.
+
+For a rigid polycarbonate back with a flexible edge, inspect the joint as well as the surface. The clear magnetic case also needs a ring-position check. For a thin one-piece TPU shell, compare the wall, screen lip and port recess separately.
+
 
 #### Which part of the case needs to flex?
 
