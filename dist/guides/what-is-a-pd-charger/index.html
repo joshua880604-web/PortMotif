@@ -36,6 +36,10 @@
 <tr><th scope="row">20V × 3.25A</th><td>65W. Current above 3A requires a suitable 5A electronically marked USB-C cable.</td></tr></tbody></table>
   <p class="muted">Technical reference · <a href="https://www.usb.org/usb-charger-pd">USB-IF overview of USB Power Delivery</a></p>
   <p>Identify the device’s required voltage and current first. For example, a laptop that requests 20V at 2.25A needs a matching profile. Ask for the output table on the <a href="/phone-chargers/45w-slim-gan-charger/">45W USB-C charger</a> before selecting it for that device.</p>
+<h2 id="pd-pps" style="scroll-margin-top:100px">USB PD vs PPS in a device specification</h2>
+<p>Programmable Power Supply (PPS) is an optional feature of USB Power Delivery. With a fixed profile, the device selects a voltage the charger offers, such as 9V. With PPS, the device can request adjustments within a supported voltage and current range as charging conditions change.</p>
+<p>For example, a phone requesting 8.4V at 3A needs 25.2W. A 30W fixed-output adapter may offer enough total power without offering that operating point. Check the <a href="/phone-chargers/30w-mini-gan-charger/">30W mini charger</a> against the phone’s required PPS range and current. Record the mode the phone actually negotiates.</p>
+<p>For a dual-port USB-C charger, repeat the check with the laptop connected. Ask for a separate protocol reading in shared mode and <a href="/phone-chargers/#project-fit">compare both devices’ power requirements</a> before approving the kit.</p>
 <h2>Specify a PD charger for a bundle</h2>
   <ol><li>Check which fixed voltage profiles or adjustable PPS ranges the target device needs.</li>
 <li>Ask for the output label for the intended plug version. For multiport models, request the output table when other devices are connected.</li>

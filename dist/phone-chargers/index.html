@@ -2,7 +2,7 @@
 <html class="procurement" lang="en" data-type="product"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><meta name="page-type" content="product"><meta name="site-kind" content="tech"><meta name="theme-color" content="#f7f8fa"><meta name="description" content="Compare 20W to 100W USB-C chargers for OEM projects. Specify the plug, output profiles, cable and packaging for each production run.">
 <title>OEM Phone Chargers | 20W to 100W USB-C | PortMotif</title>
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=ps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=mto1"><link rel="stylesheet" href="/assets/catalog.css"><script src="/assets/catalog.js" defer></script><!-- begin metadata -->
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=ps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=mto1"><link rel="stylesheet" href="/assets/catalog.css"><script src="/assets/catalog.js" defer></script><link rel="stylesheet" href="/assets/project-fit.css?v=power1"><script src="/assets/power-check.js" defer></script><!-- begin metadata -->
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://portmotif.com/phone-chargers/">
 <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
@@ -103,6 +103,23 @@
 <figure><img src="/assets/packaging/ch001-640.webp" srcset="/assets/packaging/ch001-640.webp 640w, /assets/packaging/ch001.webp 1448w" sizes="(max-width:760px) 92vw, 430px" width="640" height="480" loading="lazy" decoding="async" alt="Concept rendering of 20W US wall charger with a white paper tray and teal sleeve"></figure>
 <div><p class="pack-sku">Packaging concept · CH-001</p><h2 id="pack-title">20W wall charger in a printed sleeve</h2>
 <p>The insert in this example holds one US plug adapter. Compare a plain box with a printed sleeve and ask for the setup fee, minimum print run and cost per packed unit.</p><div class="pack-links"><a class="button secondary" href="/request-a-quote/?sku=CH-001&amp;casepack=shown&amp;sample=1">Request a packed sample</a><a href="/phone-chargers/20w-usb-c-wall-charger/">Check the 20W model</a></div></div></section>
+<section id="project-fit" class="project-fit" aria-labelledby="fit-title">
+<h2 id="fit-title">65W vs 100W charger for a two-device kit</h2>
+<p>Add the minimum watts both devices need at the same time. Then check the power each port can deliver in that combination. These examples compare total demand with the catalog ratings.</p>
+<table aria-labelledby="fit-title"><thead><tr><th scope="col">Required outputs</th><th scope="col">Total power</th><th scope="col">Which model to evaluate</th></tr></thead><tbody>
+<tr><th scope="row">45W + 18W</th><td data-label="Total power">63W fits within 65W.</td><td data-label="Which model to evaluate">Compare the dual-port USB-C charger <a href="/phone-chargers/65w-dual-usb-c-gan-charger/">CH-005</a> with <a href="/phone-chargers/65w-retractable-gan-charger/">CH-002</a> if one lead needs to stay attached. Ask for the actual split.</td></tr>
+<tr><th scope="row">65W + 20W</th><td data-label="Total power">85W exceeds 65W.</td><td data-label="Which model to evaluate">Start with the 100W GaN charger <a href="/phone-chargers/100w-multiport-gan-charger/">CH-006</a>. Confirm the second device can draw 20W while the laptop keeps 65W.</td></tr>
+<tr><th scope="row">90W + 15W</th><td data-label="Total power">105W exceeds both ratings.</td><td data-label="Which model to evaluate">Consider two separate adapters or request a higher-power design review. A higher-rated cable cannot increase adapter output.</td></tr>
+</tbody></table>
+<form id="power-check" action="/request-a-quote/" method="get" hidden>
+<fieldset><legend>Check your two USB-C loads</legend>
+<label>First device (W)<input type="number" inputmode="decimal" required min="0.1" max="240" step="0.1" value="65"></label>
+<label>Second device (W)<input type="number" inputmode="decimal" required min="0.1" max="240" step="0.1" value="20"></label></fieldset>
+<div><output aria-live="polite"></output><p>Confirm the port split and USB PD profiles on a sample.</p></div>
+<input type="hidden" name="sku"><input type="hidden" name="variant">
+<button class="button" type="submit">Request a split check <span aria-hidden="true">→</span></button>
+</form>
+</section>
 <div class="category-info">
 <div class="lower category-buying-guide" aria-labelledby="category-selection">
 <h2 id="category-selection">How to specify phone chargers for production</h2>

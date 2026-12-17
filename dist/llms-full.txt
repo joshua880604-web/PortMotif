@@ -345,6 +345,15 @@ Email [PortMotif](mailto:sales@hontan.com.cn). Review the draft and send it from
 
 Compare 20W to 100W models with US plug options for single-device and multiport use. Request pricing by model, quantity and pack type.
 
+#### 65W vs 100W charger for a two-device kit
+
+Add the minimum watts both devices need at the same time. Then check the power each port can deliver in that combination. These examples compare total demand with the catalog ratings.
+
+- Required outputs — Total power — Which model to evaluate
+- 45W + 18W — 63W fits within 65W. — Compare the dual-port USB-C charger CH-005 with CH-002 if one lead needs to stay attached. Ask for the actual split.
+- 65W + 20W — 85W exceeds 65W. — Start with the 100W GaN charger CH-006. Confirm the second device can draw 20W while the laptop keeps 65W.
+- 90W + 15W — 105W exceeds both ratings. — Consider two separate adapters or request a higher-power design review. A higher-rated cable cannot increase adapter output.
+
 **Can I combine chargers and cables in one retail box?**
 
 Yes, you can request a kit quote. Specify the adapter, lead length, connector types and quantities. Ask for the box insert and assembly costs separately, then check a packed sample.
@@ -376,6 +385,15 @@ List the destination market, plug, model, unit count, and target output. For a b
 ### [Custom USB-C Cables](https://portmotif.com/usb-c-cables/)
 
 Compare braided and retractable USB-C cables by connector, length, charging power and data rate. Specify quantities for each version in one request.
+
+#### When do you need a 5A USB-C cable?
+
+Divide the required watts by the voltage the device requests. Above 3A, use a suitably rated, electronically marked 5A cable. Check the voltage rating separately for USB Power Delivery Extended Power Range.
+
+- Device request — Current and cable — What to verify
+- 20V at 60W — 3A. Compare the 1 m and 2 m versions of CB-003. — Measure voltage drop under the intended load on the longest version. Test file transfer with the actual host.
+- 20V at 65W or 100W — 3.25A or 5A. Review CB-002 for either requirement. — Read the e-marker and verify 5A capability. Confirm the charger offers the required voltage and current on the chosen port.
+- 28V at 140W — 5A with EPR. Evaluate CB-004. — A 20V/5A rating is insufficient. Check EPR support on both devices and the cable. The data rate remains a separate requirement.
 
 **Does the retractable 5A cable support 100W?**
 
@@ -761,6 +779,16 @@ A compact 20W USB-C wall charger with a US plug and USB-C Power Delivery. Suitab
 - **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the US plug drawing, PD output profiles and a safety report matching the adapter model. Specify your destination market. Coverage is subject to document review.
 
+#### Specifying a 20W adapter for a device rollout
+
+For a mixed fleet, divide devices by charging connector before counting adapters. A single US plug design can still require different cables, inserts and box labels. Include CH-001 and the required output profiles on each line.
+
+- **USB-C phones** — A US plug adapter and a USB-C to USB-C lead for each new kit. Check a profile the phone actually accepts. For example, a device limited to 9V/2A at that setting draws up to 18W there.
+- **Replacement adapters** — Count the devices that already have a suitable cable. Look at the adapter end of the installed cable. A rectangular USB-A plug will not fit this charger.
+- **Shared device carts** — Provide the socket spacing, bank layout and planned adapter count. Check adjacent plug clearance with a full row installed. Have the cart provider confirm the allowable combined load before deployment.
+
+**US phone charging set** (CH-001 + CB-003). One adapter and one USB-C cable per device. Specify whether replacement adapters need a separate pack.
+
 #### Sample checks
 
 - Match the label to the approved plug and power profiles.
@@ -797,6 +825,16 @@ A multiport GaN charger with a built-in retractable USB-C cable, a separate USB-
 - **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the output matrix for all three connections and a retraction test summary with cycle count. Specify your destination market. Coverage is subject to document review.
 
+#### Built-in lead or two separate cables?
+
+Choose the 65W retractable GaN charger when the lead needs to stay with a shared kit. Compare CH-005 when the team needs two independently replaceable USB-C cables. Confirm the plug and the output of each connection combination.
+
+- **Laptop at a desk** — Extend the built-in lead from the actual outlet to the laptop. Record usable reach, strain at the plug and the profile negotiated with the built-in lead alone.
+- **Laptop and phone** — Keep the laptop on the built-in lead and add the phone to the USB-C port. Check the new power split and any charging interruption. Both loads must fit within 65W.
+- **Legacy device** — Use a separate USB-A lead while the built-in lead is active. Confirm the device connector, USB-A charging mode and remaining laptop power. Repeat with the plug orientation used at the site.
+
+**Retractable charger with a separate USB-A lead** (CH-002 + CB-005). For a second device with a USB-C socket, check the supported USB-A mode. Request the two loads together before approving this combination.
+
 #### Sample checks
 
 - Measure usable cable reach from the outlet to the device.
@@ -832,6 +870,16 @@ This compact single-port charger supports a phone charging kit with a separate U
 - **Artwork & packaging** — Request a scaled logo proof for the small housing and check the space left for the rating label.
 - **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the PPS voltage and current range and model-specific reports for the US plug version. Specify your destination market. Coverage is subject to document review.
+
+#### Checking a phone’s PPS requirements
+
+The 30W mini GaN design lists PPS support. Ask for the programmable range on the exact adapter revision. Use the operating point requested by the phone to check voltage, current and total power together.
+
+- **9V at 3A** — 27W falls within the total rating. Verify the requested voltage lies in the PPS range and that 3A is available there. A fixed 9V profile alone does not establish this.
+- **11V at 3A** — 33W exceeds the 30W rating. Ask which lower operating point the phone can use. For a mandatory 33W load, evaluate a different adapter with documented PPS support.
+- **Mixed phone models** — A second phone may request fixed USB PD profiles. Record the mode each phone selects using the same cable. List device revisions, battery conditions and any fallback mode on the approval sheet.
+
+**30W adapter and 3A lead** (CH-003 + CB-003). Ask for separate pricing for each cable length. Check both the packed sample and the phone’s charging mode before approving the artwork.
 
 #### Sample checks
 
@@ -870,6 +918,16 @@ The slim housing suits a shallow accessory tray. This listing covers the single 
 - **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request a dimensioned drawing showing the blades and a list of fixed and programmable output profiles. Specify your destination market. Coverage is subject to document review.
 
+#### Will the slim charger fit the enclosure?
+
+The 78 × 43.4 × 14.5 mm dimensions describe the reference housing. Compare the complete assembly with the available space in three positions before ordering an insert or specifying the adapter for a workstation.
+
+- **Packed in the tray** — Show the plug projection and the widest point of the shell, including the tolerance. Close the carton with the actual insert. Check for pressure marks and clearance between the blades and the cable.
+- **Plugged into a strip** — Mark the outlet spacing and plug orientation. Include the nearest switch or raised cover. Seat a second adapter on each side. Confirm access to the USB-C socket without putting sideways force on either plug.
+- **Cable connected** — Allow for the connector housing, strain relief and cable bend at the USB-C port. Route the intended cable with the cover in place. Check that the plug remains fully seated throughout normal use.
+
+**Slim charger for a shallow tray** (CH-004 + CB-003). For a 20V/2.25A laptop requirement, ask for a matching output profile. Check the cable path against the tray drawing.
+
 #### Sample checks
 
 - Check which parts are included in the listed 14.5 mm thickness.
@@ -891,6 +949,11 @@ Specify the destination market and required reports. We check the model number a
 ### [CH-005 · 65W Dual USB-C GaN Charger](https://portmotif.com/phone-chargers/65w-dual-usb-c-gan-charger/)
 
 Two USB-C ports let buyers specify a laptop and phone bundle with separate cables. The 65W figure is the total rating.
+
+#### Which 65W GaN charger fits a service team?
+
+Choose the dual-port USB-C charger when a technician must replace a damaged lead without replacing the adapter. Specify spare 5A laptop cables separately. For a shared travel case where loose cables often go missing, compare the retractable CH-002 and measure its reach. Use the two-device power check to screen both options.
+
 
 - **Total rating** — 65W
 - **Ports** — 2 × USB-C
@@ -947,6 +1010,16 @@ Two USB-C ports and one USB-A port accommodate both current and older cables. Us
 - **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the two-port and three-port allocation tables and a thermal test summary for sustained use. Specify your destination market. Coverage is subject to document review.
 
+#### How much power is available on each port?
+
+The 100W GaN charger has two USB-C ports and one USB-A port. For a laptop, phone and scanner on the same desk, assign each device to a port before requesting a sample. The figures below are example loads, not measured outputs.
+
+- **Laptop only** — 100W at 20V requires 5A on a single USB-C port. Ask which port offers 20V/5A with the other ports empty. Check sustained output with an electronically marked 5A lead.
+- **Laptop and phone** — 65W + 20W = 85W. This exceeds the total rating of CH-005. Request the two-port power split and protocol list. The spare 15W in the calculation may be unavailable on the third port.
+- **Three devices** — 65W + 20W + 10W = 95W. All three ports would be occupied. Connect the USB-A load last. Record any reset, the new power level at each port and whether the laptop stays in its required mode.
+
+**100W charger with a 5A USB-C cable** (CH-006 + CB-002). Start with the laptop lead. Add separate cables for other devices and specify the number of complete sets and spares.
+
 #### Sample checks
 
 - Match each output label to its corresponding port on the sample.
@@ -980,6 +1053,16 @@ A USB-C to USB-C charging cable with a braided jacket for accessory assortments 
 - **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the current rating, data specification and bend-test method for the quoted length. Specify your destination market. Coverage is subject to document review.
 
+#### Specifying a custom USB cable assembly
+
+Use CB-001 as a starting point for a braided USB-C to USB-C lead. Send a drawing revision with the electrical and mechanical requirements. If the project already calls for a defined 20V/5A lead, compare CB-002.
+
+- **Finished length** — Show both measurement points, tolerance and whether the plugs count toward the stated length. Check the shortest acceptable sample on the longest route. Include bends and access for unplugging the cable.
+- **Wire gauge and jacket** — List target current, maximum voltage drop, braid color and any outside diameter limit. Ask for the proposed conductor material, gauge and resistance for the complete circuit. Compare loaded readings on the finished length.
+- **USB-C interfaces** — Mark the plug envelope, strain relief and case opening. Specify data speed and power separately. Test both plug orientations. Include file transfer in the acceptance plan if the cable connects a host to a peripheral.
+
+**Cable routing for a compact adapter** (CB-001 + CH-004). Send a sketch of the installed adapter and the nearest obstruction. Confirm feasibility of the cable exit and the required charging profile together.
+
 #### Sample checks
 
 - Measure the cable using an agreed end-to-end convention.
@@ -997,6 +1080,11 @@ CB-002 lists up to 100W (20V/5A) and USB 2.0 data transfer up to 480 Mbps. Check
 ### [CB-002 · 100W Braided USB-C Cable](https://portmotif.com/usb-c-cables/100w-braided-usb-c-cable/)
 
 A braided USB-C to USB-C charge and sync cable. It supports charging up to 100W (20V/5A) with compatible equipment and USB 2.0 data up to 480 Mbps.
+
+#### What to record for each 5A USB-C cable
+
+Record the sample ID, lot, length and the electronic marker’s current rating. An e-marked USB-C cable can identify itself as a 3A cable, so check the actual value. Keep the readout beside the voltage-drop and data test results for the same sample. Repeat the test after a change to conductor gauge, plug construction or length.
+
 
 - **Connectors** — USB-C to USB-C
 - **Charging** — Up to 100W (20V/5A)
@@ -1060,6 +1148,16 @@ A 3A braided cable for USB-C phone and tablet bundles. Choose a 1 m pack-in cabl
 - **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request 3A voltage-drop results for each length and a USB 2.0 data check. Specify your destination market. Coverage is subject to document review.
 
+#### 60W vs 100W USB-C cable for a device kit
+
+At 20V, CB-003 carries up to 3A. The 100W CB-002 supports up to 5A at the same voltage. Start with the current required by the device at its actual charging voltage.
+
+- **30W at 15V** — 30W ÷ 15V = 2A. This fits the cable current limit. Confirm the adapter offers that fixed voltage and the phone or tablet accepts it.
+- **60W at 20V** — 60W ÷ 20V = 3A. This reaches the rating. Verify the 1 m and 2 m versions separately under the same load. Record the voltage at each end.
+- **45W at 10V** — 45W ÷ 10V = 4.5A. Even below 60W, this example exceeds 3A. Check a 5A electronically marked cable and confirm the source can supply that PPS operating point.
+
+**Short kit cable or longer desk lead** (CB-003 + CH-003). Compare both lengths on the same phone. Ask for the packed coil diameter and the cost of separate labels for each version.
+
 #### Sample checks
 
 - Measure both versions using the same connector reference points.
@@ -1099,6 +1197,16 @@ This high-power cable pairs a braided jacket with metal connector shells. Reachi
 - **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the cable identity readout showing 5A and EPR capability, plus test results for the selected length. Specify your destination market. Coverage is subject to document review.
 
+#### 100W vs 240W USB-C cable for a laptop
+
+Both CB-002 and CB-004 carry a 5A rating. The difference is the voltage the cable is designed to handle. Above 100W, check Extended Power Range (EPR) support across the cable, source and device.
+
+- **20V at 5A** — 100W. A suitable 100W cable already covers this profile. Compare connector clearance and available lengths. A 240W lead will not increase the power available from a 100W supply.
+- **28V at 5A** — 140W. The cable and both endpoints need to support EPR. Request the EPR cable identity and a test at 28V with the intended source and device. A 20V test cannot establish this capability.
+- **48V at 5A** — 240W. This reaches the top of the reference rating. Request the loaded voltage, connector temperature and test duration for the exact production length. Keep the USB 2.0 data specification separate.
+
+**One cable for two workstations** (CB-004 + CH-006). This desk adapter is limited to 100W. If the same lead must also serve a higher-power station, specify that separate EPR source and request a second test.
+
 #### Sample checks
 
 - Match the electronic marker data to the cable being sampled.
@@ -1134,6 +1242,16 @@ Use this cable where the power source has a rectangular USB-A port and the devic
 - **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for a pinout, a data test and voltage-drop results at the quoted current and length. Specify your destination market. Coverage is subject to document review.
 
+#### Matching USB-A ports in an existing installation
+
+CB-005 connects a rectangular USB-A source to a USB-C device. Separate charging outlets from data ports during the site survey. A cable with USB 2.0 wiring cannot add data service to a power-only outlet.
+
+- **Wall or seat outlet** — Identify the output label and whether several sockets share one supply. List the phone, required charging current and 1 m or 2 m cable length. Verify charging with adjacent sockets occupied.
+- **Computer or hub** — Confirm the USB-A port supports data and the device allows file access. Test a file in both directions. Repeat with the full set of connected devices to identify hub power limits.
+- **Vehicle console** — Check the receptacle type, recessed opening and cable path with the cover closed. Allow room for both molded plugs. Use a separate USB-C to USB-C model such as CB-003 for USB-C-only sources.
+
+**Cable for a dual-port car charger** (CB-005 + CC-001). This cable uses the USB-A socket. The separate USB-C port carries the adapter’s 20W reference rating. Verify the USB-A result independently.
+
 #### Sample checks
 
 - Check the USB-A end seats in the intended legacy adapter.
@@ -1168,6 +1286,16 @@ A retractable cable for travel kits where loose cable length is a concern. The r
 - **Artwork & packaging** — Supply a centered logo for the reel and request a proof showing the direction of pull.
 - **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the rated voltage, supported power profiles, marker data and reel cycle test results. Specify your destination market. Coverage is subject to document review.
+
+#### How much usable reach does the reel provide?
+
+The reference length is 1 m. For a travel kit, specify the distance between the two connected devices, including any height difference. The usable span depends on the reel position, extension stops and plug clearance.
+
+- **Short extension** — Measure the first stable stop with both plugs seated. Photograph the reel position. Check that the pull on the device port does not dislodge either plug.
+- **Working distance** — Use the intended desk height and outlet location. Extend the cable following its instructions. Record usable reach, charging profile and file transfer at this stop. Compare with a fixed CB-003 if extra distance is needed.
+- **After repeated use** — Agree on the cycle count, extension distance and direction of pull. Repeat the original electrical and locking checks. Record sticking, exposed conductors or uneven return as separate findings.
+
+**Retractable cable for a dual-port travel kit** (CB-006 + CH-005). The 5A listing alone does not establish a 65W kit rating. Ask for a matched test with the proposed adapter and device.
 
 #### Sample checks
 
@@ -2020,6 +2148,19 @@ Illustrations show original design concepts. Use the actual mold drawing for dim
 
 USB-C cables share the same plug shape on the USB-C end. Check connector type at both ends, charging wattage and data speed when comparing cables for a production order.
 
+#### What is the USB-C cable length limit?
+
+There is no single length limit for every USB-C cable. The required data rate, conductor resistance and cable construction all matter. A cable that charges a tablet across a desk may still fail a high-speed storage test. Specify the minimum usable reach and the data mode together.
+
+For a 2 m installation, measure the route with the case and strain relief in place. Compare the 1 m and 2 m CB-003 samples under the same load. If the source reads 20.0V and the far end reads 19.7V at 3A, the drop is 0.3V and the cable dissipates about 0.9W. This example illustrates the calculation. Set the permitted drop with your engineering team.
+
+#### How to verify USB-C cable data transfer speed
+
+Use a host and peripheral that both support the requested mode. Check the negotiated link speed, then time the same large file in both directions with a known reference cable and the sample. Record the file size, elapsed time and units. A USB 2.0 link rated at 480 Mbps has a theoretical ceiling of 60 MB/s before overhead. Storage and protocol overhead reduce actual throughput.
+
+For a 10 Gbps drive, require a cable rated for that data mode at the ordered length. A 240W charging rating alone gives no assurance of 10 Gbps operation.
+
+
 #### Compare charging power and data speed
 
 | Specification | What to verify |
@@ -2130,6 +2271,15 @@ The phone, charger, adapter and operating conditions determine available chargin
 ### [What Is a PD Charger?](https://portmotif.com/guides/what-is-a-pd-charger/)
 
 A USB Power Delivery (PD) charger offers power profiles over USB-C. A connected device requests a profile it supports, within the limits of the charger and cable.
+
+#### USB PD vs PPS in a device specification
+
+Programmable Power Supply (PPS) is an optional feature of USB Power Delivery. With a fixed profile, the device selects a voltage the charger offers, such as 9V. With PPS, the device can request adjustments within a supported voltage and current range as charging conditions change.
+
+For example, a phone requesting 8.4V at 3A needs 25.2W. A 30W fixed-output adapter may offer enough total power without offering that operating point. Check the 30W mini charger against the phone’s required PPS range and current. Record the mode the phone actually negotiates.
+
+For a dual-port USB-C charger, repeat the check with the laptop connected. Ask for a separate protocol reading in shared mode and compare both devices’ power requirements before approving the kit.
+
 
 #### How to read an output label
 

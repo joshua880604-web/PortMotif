@@ -88,3 +88,32 @@
   .pairing button.button { width: 100%; }
   .fit-links { flex-direction: column; align-items: flex-start; }
 }
+
+/* Shared power is a screening step. Leave the comparison visible without JS. */
+#power-check:not([hidden]) {
+  display: grid;
+  grid-template-columns: 320px 1fr auto;
+  gap: 24px;
+  align-items: center;
+  background: white;
+  border: 1px solid var(--line);
+  padding: 22px;
+  margin: 16px 0 0;
+  border-radius: 7px;
+}
+#power-check [hidden] { display: none; }
+#power-check fieldset { display: flex; width: min(100%, 320px); align-items: end; gap: 14px; padding: 0; border: 0; min-width: 0; margin: 0; }
+#power-check legend { padding: 0; margin: 0 0 10px; font-size: 1rem; font-weight: 750; }
+#power-check label { min-width: 0; flex: 1; font-size: .82rem; font-weight: 650; }
+#power-check input[type=number] { display: block; margin-top: 5px; width: 100%; max-width: 155px; border-radius: 5px; border: 1px solid #afbec1; padding: 9px; color: var(--ink); background: #fff; font: inherit; font-size: 1rem; }
+#power-check output { font-weight: 750; color: var(--blue-dark); }
+#power-check p { font-size: .9rem; margin-top: 5px; }
+#power-check button { cursor: pointer; min-height: 44px; }
+#power-check button:disabled { cursor: default; opacity: .6; }
+@media(max-width: 990px) {
+  #power-check:not([hidden]) { grid-template-columns: 1fr 1fr; gap: 14px; }
+  #power-check fieldset { grid-column: 1/-1; }
+}
+@media(max-width: 660px) {
+  #power-check:not([hidden]) { grid-template-columns: 1fr; padding: 16px; }
+}
