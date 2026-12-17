@@ -1,0 +1,60 @@
+/* Procurement examples use the catalog's existing type, colors and images. */
+.guide-shortcuts {
+  display:flex;
+  flex-wrap:wrap;
+  gap:0 22px;
+  margin-top:14px;
+}
+.guide-shortcuts a,.guide-ref,.brief-head a {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  color:var(--blue-dark);
+  font-size:.94rem;
+  font-weight:700;
+  text-underline-offset:4px;
+  text-decoration-color:#86a4a6;
+}
+.guide-index h2[id],.order-example,.guide-briefs {scroll-margin-top:110px}
+.order-example p,.brief-model p {line-height:1.65}
+.guide-ref {margin-top:6px;gap:6px}
+.guide-briefs {margin-top:36px;border-top:1px solid var(--line);padding-top:26px}
+.article .guide-briefs h2 {margin-top:0}
+.guide-briefs>p {color:var(--muted);max-width:68ch}
+.brief-choice {margin-top:18px;border:1px solid var(--line);border-radius:7px;background:var(--white)}
+.brief-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  background:#e8f0f0;
+  padding:8px 20px;
+  border-radius:6px 6px 0 0;
+}
+.brief-head h3 {font-size:1.07rem;line-height:1.4;letter-spacing:-.015em}
+.brief-head a {gap:6px;white-space:nowrap;text-decoration:none}
+.brief-head a:hover {text-decoration:underline}
+.brief-model {
+  display:grid;
+  align-items:center;
+  grid-template-columns:72px minmax(0,1fr);
+  gap:18px;
+  margin:0 20px;
+  padding:16px 0;
+}
+.brief-model+.brief-model {border-top:1px solid var(--line)}
+.brief-model img {width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.brief-model a {color:var(--blue-dark);font-weight:700;text-underline-offset:3px}
+.brief-model p {font-size:.95rem;color:var(--muted);margin-top:4px}
+@media(max-width:540px) {
+  .brief-head {padding:7px 12px}
+  .brief-head h3 {font-size:.98rem}
+  .brief-model {grid-template-columns:54px minmax(0,1fr);gap:10px;align-items:start;margin:0 12px}
+  .brief-model a,.brief-head a,.guide-shortcuts a {font-size:.9rem}
+  .brief-model p {font-size:.92rem}
+  .guide-shortcuts {column-gap:16px}
+}
+@media print {
+  .guide-shortcuts,.brief-head a {display:none}
+  .brief-choice {break-inside:avoid}
+}

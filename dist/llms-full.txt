@@ -1945,6 +1945,19 @@ Compare specifications, check samples and prepare a production order by model.
 
 Build a quantity list by phone model, finish and packaging version. A total quantity alone leaves the supplier guessing how many shells and printed packs to price.
 
+#### How many samples does a mixed case order need?
+
+Suppose three phone models each come in two finishes. That creates six combinations. If a logo appears on only one finish, there are three decorated versions to review. Ask whether each shell needs its own print template and which physical samples the team needs to approve.
+
+Use a reference such as “17 Pro / matte / artwork B” on the proof and the order line. If the finish changes after the fit trial, confirm whether the coating affects print adhesion or magnetic attachment and record which checks must be repeated.
+
+[Plan pilot quantities and approval](https://portmotif.com/order-process/#pilot-run)
+
+Example quotation requirements
+
+- Printed shells — [PC-006](https://portmotif.com/phone-cases/custom-printed-iphone-cases/) Confirm per-model print templates, setup charges and proof costs for each finish.
+- Impact protection — [PC-005](https://portmotif.com/phone-cases/rugged-iphone-case-kickstand/) Specify the tested device, stand position, drop sequence, surface and results by unit.
+
 #### What does “military grade phone case” mean in a purchase order?
 
 The phrase alone gives no test height, impact surface or acceptance criteria. If the specification calls for MIL-STD-810H, identify the applicable method and procedure with the buyer’s test team. For a shock requirement, check whether the report cites Method 516.8 and which procedure it actually used. A report for one setup cannot establish the result for a different assembly.
@@ -1989,6 +2002,14 @@ Include the artwork size, placement, color reference, label text and barcode. Re
 ### [How to Choose iPad Cases for Schools](https://portmotif.com/guides/choose-ipad-cases-for-schools/)
 
 Match iPad models to case samples, measure charging cart clearance and test asset labels before ordering covers for a school or district.
+
+#### How many cases should each campus receive?
+
+For the 120-device example, Campus A could take 50 mini cases and 10 strap cases. Campus B would then take 30 mini cases and 30 strap cases. Each site receives 60 cases, but a carton labeled only with the total could send the wrong mix to a school.
+
+Add the campus, device group and count to each carton label. Keep spares on a separate line and ask whether sending to two addresses changes the freight estimate.
+
+[Compare separate deliveries](https://portmotif.com/shipping-delivery/#split-shipment)
 
 #### Start with the device inventory
 
@@ -2044,6 +2065,14 @@ The cart and packaging illustrations are concepts. Dimensions in the example are
 
 Compare power profiles, shared output and packaging minimums before approving a production order. Download a checklist for your sample review.
 
+#### How do you count spares in a charger kit?
+
+If 300 kits each contain one wall charger and one cable, adding 15 spare adapters brings the charger count to 315. The order still needs 300 cables and 300 kit boxes. Ask for the 15 spare units in their own protective packs.
+
+Keep the spare adapters on a separate purchase order line so the receiving team can reconcile the count. Check the plug and output label against the destination for both packs.
+
+[Reconcile kit and carton counts](https://portmotif.com/shipping-delivery/#packing-list)
+
 #### Start with what plugs into each port
 
 A buyer ordering 300 conference kits needs to know which devices will be used together. A phone on its own, a tablet at a desk and a laptop charging alongside a phone call for different output profiles.
@@ -2098,6 +2127,19 @@ Check the tray, labeling rules and barcode for each version. Ask if a common box
 
 First identify how the keyboard connects. A contact keyboard seats against the tablet’s connector. A Bluetooth keyboard needs power and pairing through the iPad’s Bluetooth settings.
 
+#### What if the keyboard stops working after sleep?
+
+In a shared classroom, label two iPads A and B and type a different line into Notes on each. Lock both, wake one and type again. Record any missed first key, reconnection delay or text appearing on the other tablet. Repeat after a restart under the school’s management profile.
+
+For a contact keyboard, reseat the tablet and inspect the contact alignment. For Bluetooth, check the active pairing and battery state before resetting anything. Record the iPad A-number, iPadOS version, keyboard layout and test result together.
+
+[Find the iPad by A-number](https://portmotif.com/guides/identify-ipad-model-case-compatibility/#ipad-lookup)
+
+Example quotation requirements
+
+- Three-pin connection — [TA-002](https://portmotif.com/tablet-accessories/ipad-magnetic-keyboard-case/) Check wake response, contact alignment and trackpad gestures on an iPad (A16).
+- Detachable Bluetooth keyboard — [TA-006](https://portmotif.com/tablet-accessories/detachable-bluetooth-ipad-keyboard-case/) Verify pairing under device management, reconnect time and keyboard language.
+
 #### Bluetooth or contact keyboard for managed iPads?
 
 Ask IT whether users can pair new Bluetooth devices. If pairing is restricted, evaluate a contact keyboard with the required tablet and management profile. If the keyboard must work away from the shell, test a detachable Bluetooth model at the actual workstation distance.
@@ -2139,6 +2181,19 @@ List the A-number, quantity, layout language, trackpad requirement and preferred
 
 For many phones, 20W is a useful starting point. The fastest supported rate depends on the device, charging protocol and cable. A 65W adapter can still deliver 20W or less to a phone.
 
+#### Can a 65W charger run a laptop and phone together?
+
+A laptop that needs 45W and a phone that needs 20W require 65W at the same time. An adapter offering 45W on one port and 20W on the other could meet the target if both devices accept those profiles. A 30W + 30W split leaves the laptop 15W short.
+
+If the laptop needs 65W by itself, the combined target rises to 85W. Ask for the two-port output table and check both connection orders. A higher total rating still leaves the split to verify.
+
+[Check the power split by device](https://portmotif.com/phone-chargers/)
+
+Example quotation requirements
+
+- 45W laptop and 20W phone — [CH-005](https://portmotif.com/phone-chargers/65w-dual-usb-c-gan-charger/) Confirm simultaneous 45W + 20W on USB-C ports and supply the output profiles.
+- 65W laptop and 20W phone — [CH-006](https://portmotif.com/phone-chargers/100w-multiport-gan-charger/) Check 65W + 20W on the two USB-C ports with USB-A unused.
+
 #### Choose a power rating for the intended device
 
 For example, Apple specifies a 40W or higher adapter for its wired iPhone 17 fast-charge target of about 50% in 20 minutes under test conditions. Match the target device to the output available at one port.
@@ -2174,6 +2229,19 @@ The adapter still has a 20W ceiling. Check the cable specifications for connecto
 ### [How to Tell Which iPad Model You Have](https://portmotif.com/guides/identify-ipad-model-case-compatibility/)
 
 Use the iPad’s A-number to identify the device, then confirm which case, keyboard or stylus fits before ordering accessories.
+
+#### How should you split a mixed iPad order?
+
+Imagine an inventory of 36 tablets marked A3354, 24 marked A2696 and 12 marked A2567. These are three device groups covering iPad (A16), iPad (10th generation) and iPad mini (6th generation). Keep separate fit records even if two groups use the same accessory code.
+
+If a classroom needs keyboards on the larger iPads, test the contact position on both generations. Check the mini separately with its protective case and charging cable. Add quantities from your own inventory after choosing a draft.
+
+[Check charging cart clearance](https://portmotif.com/guides/choose-ipad-cases-for-schools/)
+
+Example quotation requirements
+
+- Two keyboard fit trials — [TA-002](https://portmotif.com/tablet-accessories/ipad-magnetic-keyboard-case/) A3354, iPad (A16). Confirm the keyboard layout and contact position. [TA-002](https://portmotif.com/tablet-accessories/ipad-magnetic-keyboard-case/) A2696, iPad 10th generation. Verify seating independently.
+- iPad mini protection — [TA-005](https://portmotif.com/tablet-accessories/eva-ipad-mini-case-schools/) A2567, iPad mini 6th generation. Verify shell fit, handle clearance and charging access.
 
 #### iPad model number lookup
 
@@ -2229,6 +2297,19 @@ Start with TA-002. Send your iPad A-number and preferred keyboard layout with th
 
 Buy a case made for the iPhone 17. The standard iPhone 17 is 2 mm taller than the iPhone 16, so a close-fitting iPhone 16 shell can leave corners exposed or sit unevenly.
 
+#### Can you reuse an iPhone 16 case drawing?
+
+On the two standard phones the width differs by just 0.1 mm, yet the height changes by 2 mm and the depth by 0.15 mm. Align the drawings at the same lower corner and overlay the button, camera and connector openings. Scaling a single outline can move those openings away from the controls.
+
+For a mixed order, keep an approved physical sample and label photo for every shell. If a base-model case fits but the Pro sample blocks the camera, hold the affected version and record the problem against its own drawing.
+
+[Document a fit issue](https://portmotif.com/quality-control/#deviations)
+
+Example quotation requirements
+
+- Standard iPhone 17 — [PC-001](https://portmotif.com/phone-cases/iphone-17-magnetic-case/) iPhone 17 base model. Verify corner seating, Camera Control access and plug clearance.
+- Two shell versions — [PC-001](https://portmotif.com/phone-cases/iphone-17-magnetic-case/) iPhone 17 Pro. Check camera lip and button alignment against the Pro drawing. [PC-001](https://portmotif.com/phone-cases/iphone-17-magnetic-case/) iPhone 17 Pro Max. Check fit separately and supply a matching label proof.
+
 #### Compare the two standard models
 
 Apple lists the following body dimensions. These measurements apply to the base phones only. Pro and Pro Max models need their own fit checks.
@@ -2261,6 +2342,32 @@ Use the phone case catalog to start a three-model quote. Enter the quantity for 
 
 A magnetic phone case contains magnets or an insert that helps an accessory attach. The right design depends on whether the buyer needs a mount, wallet, stand or wireless charger.
 
+#### How do you check a magnetic phone stand for slip?
+
+Try the same phone on the same desk in portrait and landscape. Mark the starting angle on a reference photo, then repeat a short touch sequence at the top of the screen. Record whether the entire stand slides, the hinge folds or the ring rotates on the case.
+
+Each result points to a different change. Review the contact surface for sliding, hinge resistance for folding and the case finish or ring position for rotation. Repeat with the final printed shell and a clean contact surface.
+
+[Check wireless charging separately](https://portmotif.com/guides/what-is-a-magsafe-case/)
+
+Example quotation requirements
+
+#### Why does a phone charge only with the case off?
+
+Start with a known working phone and charging puck. Record the adapter, battery level and room temperature. Repeat with the case fitted under similar conditions. If the puck rocks against the camera lip, photograph the gap from the side before changing the adapter.
+
+If charging starts and then stops, log when it happens and any temperature messages. Change just one component at a time. A result for one phone and puck covers that combination only. Confirm the evidence and trademark permissions required for any packaging claim.
+
+[Review the packaging proof](https://portmotif.com/customization/#artwork-review)
+
+Example quotation requirements
+
+- Case and charging puck — [PC-001](https://portmotif.com/phone-cases/iphone-17-magnetic-case/) iPhone 17. Check the camera lip and magnetic alignment with the proposed puck. [WC-002](https://portmotif.com/wireless-chargers/magnetic-wireless-charger/) Compare sustained charging with and without the case using the same adapter.
+- Clear case for an existing charger — [PC-003](https://portmotif.com/phone-cases/clear-magnetic-iphone-case/) Request a ring position drawing and finished back thickness for a puck fit trial.
+
+- Removable ring stand — [PC-003](https://portmotif.com/phone-cases/clear-magnetic-iphone-case/) Check ring position and retention on the finished clear shell. [PS-002](https://portmotif.com/phone-stands/magnetic-phone-ring-stand/) Test rotation and hinge stability with the proposed case in both orientations.
+- Integrated kickstand — [PC-005](https://portmotif.com/phone-cases/rugged-iphone-case-kickstand/) Check stand stability during touch input and clearance when the stand is folded.
+
 #### Identify the attachment design
 
 Ask for a drawing of the insert and a finished sample. A case designed for a particular car mount can behave differently on a charging stand, even when the backs look similar.
@@ -2292,6 +2399,14 @@ Confirm shell dimensions and cutouts first. A shared ring position alone cannot 
 ### [How to Specify Custom Charging Cables](https://portmotif.com/guides/order-custom-charging-cables/)
 
 Specify both connectors, split quantities by length and review logo placement. Use the downloadable checklist to record sample results.
+
+#### Can one print proof cover both connectors?
+
+Suppose the flat face of a connector measures 12 mm across and the print process needs a 1 mm margin on each side. That leaves 10 mm for artwork. An 11 mm logo would extend beyond the usable area even though it fits within the overall width.
+
+Ask for the flat print area on each connector drawing. If the logo must stay the same size across both versions, compare a shared paper band with separate connector marks.
+
+[Check the print proof](https://portmotif.com/customization/#artwork-review)
 
 #### Split a cable order by the adapter end
 
@@ -2344,6 +2459,14 @@ Use the same destination and shipping terms. Separate the cable, print setup, sa
 ### [TPU vs. PC Phone Cases for Private Label Orders](https://portmotif.com/guides/tpu-vs-pc-phone-cases/)
 
 Compare clear TPU, rigid polycarbonate and hybrid phone cases. Check print areas, fit and minimum quantities for each model before approving a production order.
+
+#### How do you compare a clear case after aging?
+
+Keep an unexposed sample from the same batch. Compare the exposed sample beside it on the same white backing under fixed lighting. On a hybrid case, record the flexible rim and the rigid panel separately so a change in one material stays visible.
+
+If a quotation includes an anti-yellowing claim, ask for the exposure method, duration, measurement points and agreed color limit. Converting test hours into a lifetime claim requires supporting evidence for the intended use.
+
+[Review test report coverage](https://portmotif.com/quality-control/#documents)
 
 #### TPU vs silicone phone case materials
 
@@ -2403,6 +2526,19 @@ Illustrations show original design concepts. Use the actual mold drawing for dim
 
 USB-C cables share the same plug shape on the USB-C end. Check connector type at both ends, charging wattage and data speed when comparing cables for a production order.
 
+#### Which cable fits a laptop deployment?
+
+For a 65W laptop at 20V, divide 65 by 20 to get 3.25A. A 3A cable limits this setup to 60W. Request an electronically marked 5A cable for the full target and verify the charger also offers the required voltage and current.
+
+For a 140W target at 28V and 5A, check Extended Power Range support across the charger, cable and device. Both cable examples below list USB 2.0. If the laptop also connects to a display or high-speed dock, specify the video and data modes separately before choosing a cable.
+
+[Inspect a 100W cable sample](https://portmotif.com/quality-control/?sku=CB-002#sample-checklist)
+
+Example quotation requirements
+
+- 65W at 20V — [CB-002](https://portmotif.com/usb-c-cables/100w-braided-usb-c-cable/) Verify the 5A e-marker and 65W charging at 20V. USB 2.0 data is sufficient.
+- 140W at 28V — [CB-004](https://portmotif.com/usb-c-cables/240w-braided-usb-c-cable/) Check 28V at 5A with EPR equipment and confirm the cable identification at 2 m.
+
 #### What is the USB-C cable length limit?
 
 There is no single length limit for every USB-C cable. The required data rate, conductor resistance and cable construction all matter. A cable that charges a tablet across a desk may still fail a high-speed storage test. Specify the minimum usable reach and the data mode together.
@@ -2457,6 +2593,19 @@ Some cables are sold for charging only. Confirm that the cable supports data tra
 ### [What Is a GaN Charger?](https://portmotif.com/guides/what-is-a-gan-charger/)
 
 A GaN charger uses gallium nitride in its power electronics. Faster switching can help designers reduce energy losses and build a smaller adapter for a given power rating.
+
+#### Will a compact GaN charger fit the kit?
+
+Suppose a tray has a 52 mm opening. A 50 mm charger body leaves 1 mm on each side when centered. If the plug or cable exit adds 3 mm along that axis, the assembly is 1 mm too wide. These dimensions illustrate the fit check.
+
+Ask for the maximum packed dimensions including tolerances. Try a full pack with the production insert and close the lid without pressing on the connector. Check the lead at the intended outlet as well as inside the box.
+
+[Check design changes before tooling](https://portmotif.com/customization/#design-changes)
+
+Example quotation requirements
+
+- Built-in lead — [CH-002](https://portmotif.com/phone-chargers/65w-retractable-gan-charger/) Confirm packed size, lead extension and connector clearance with the lead stowed.
+- Separate cables — [CH-005](https://portmotif.com/phone-chargers/65w-dual-usb-c-gan-charger/) Send the plug drawing and packed dimensions, including space for two cable coils.
 
 #### Compare two chargers with the same wattage
 
@@ -2526,6 +2675,19 @@ The phone, charger, adapter and operating conditions determine available chargin
 ### [What Is a PD Charger?](https://portmotif.com/guides/what-is-a-pd-charger/)
 
 A USB Power Delivery (PD) charger offers power profiles over USB-C. A connected device requests a profile it supports, within the limits of the charger and cable.
+
+#### Can two 45W profiles power the same device?
+
+Consider a device that requires a fixed 20V input at 2.25A. A port that offers 15V at 3A also reaches 45W, but that profile cannot supply the required voltage. Check whether the port also lists 20V with at least 2.25A available.
+
+For a PPS request, ask for the minimum and maximum voltage and the current limit at the requested voltage. Record a negotiated reading on the actual device. Keep the device firmware, cable and port identical when comparing samples.
+
+[Check shared output requirements](https://portmotif.com/guides/fast-charger-wattage/)
+
+Example quotation requirements
+
+- Fixed voltage — [CH-004](https://portmotif.com/phone-chargers/45w-slim-gan-charger/) Verify a fixed 20V profile at 2.25A or above on the intended plug version.
+- Adjustable voltage — [CH-003](https://portmotif.com/phone-chargers/30w-mini-gan-charger/) Verify PPS support at 8.4V and 3A and provide a negotiated reading if available.
 
 #### USB PD vs PPS in a device specification
 
