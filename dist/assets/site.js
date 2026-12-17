@@ -482,9 +482,11 @@ if (form) {
   function requestedLine(sku, index) {
     let qty = useExample ? example.rows[index][2] : quantity;
     let spec = variants[index]?.slice(0,180) || '';
-    if (configured) {
+    if (configured || (!project && params.get('source') === 'comparison')) {
       const count = params.get('units-' + sku);
       if (/^[1-9][0-9]{0,8}$/.test(count)) qty = Number(count);
+    }
+    if (configured) {
       const length = params.get('length-' + sku);
       if (sku.startsWith('CB-') && (length === '1' || length === '2' || (sku === 'CB-004' && length === '1.5'))) {
         spec = length + ' m';

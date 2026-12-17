@@ -64,36 +64,6 @@ if (header && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
   window.pfList={read,write};
   update();
   window.addEventListener('pageshow',update);
-  const button=document.querySelector('[data-save-models]');
-  if(!button)return;
-  const message=document.querySelector('[data-saved-message]');
-  const catalog=document.querySelector('[data-product-catalog]');
-  button.hidden=false;
-  function reset(){ message.textContent=''; }
-  catalog.addEventListener('change',reset);
-  window.addEventListener('pageshow',e=>{if(e.persisted)reset();});
-  catalog.querySelector('[data-clear]').addEventListener('click',reset);
-  button.addEventListener('click',()=>{
-    const data=read();
-    const skus=new Set(Array.from(catalog.querySelectorAll('.model-pick input:checked'),input=>input.value));
-    if(!skus.size)return;
-    let added=0;
-    for(const sku of skus){
-      if(!data.items.some(row=>row.sku===sku)){
-        data.items.push({sku,qty:'',variant:'',pack:''});
-        added++;
-      }
-    }
-    if(!write(data)){
-      message.textContent='Could not save. Use Quote selected to continue.';
-      return;
-    }
-    const review=document.createElement('a');
-    review.href='/request-a-quote/#saved-list';
-    review.textContent='Review saved quote ('+data.items.length+')';
-    message.textContent=added ? added+' added in this tab. ' : 'Already saved. ';
-    message.append(review);
-  });
 })();
 
 const chargerMenu = document.querySelector('.charger-menu');

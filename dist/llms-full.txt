@@ -357,6 +357,15 @@ Email [PortMotif](mailto:sales@hontan.com.cn). Review the draft and send it from
 
 Compare 20W to 100W models with US plug options for single-device and multiport use. Request pricing by model, quantity and pack type.
 
+#### Sample checks by model
+
+- [CH-001](https://portmotif.com/quality-control/?sku=CH-001#sample-checklist) — Verify the plug, output label and negotiated USB PD profile with the target phone.
+- [CH-002](https://portmotif.com/quality-control/?sku=CH-002#sample-checklist) — Measure usable lead length and record the power split with the lead and both ports in use.
+- [CH-003](https://portmotif.com/quality-control/?sku=CH-003#sample-checklist) — Provide the PPS voltage and current limits and a sample reading with the target device.
+- [CH-004](https://portmotif.com/quality-control/?sku=CH-004#sample-checklist) — Show the housing and plug dimensions against the proposed packaging insert.
+- [CH-005](https://portmotif.com/quality-control/?sku=CH-005#sample-checklist) — Record the output at each USB-C port with a laptop and phone connected together.
+- [CH-006](https://portmotif.com/quality-control/?sku=CH-006#sample-checklist) — Provide the power split for two USB-C devices, then repeat with USB-A occupied.
+
 #### 65W vs 100W charger for a two-device kit
 
 Add the minimum watts both devices need at the same time. Then check the power each port can deliver in that combination. These examples compare total demand with the catalog ratings.
@@ -397,6 +406,15 @@ List the destination market, plug, model, unit count, and target output. For a b
 ### [Custom USB-C Cables](https://portmotif.com/usb-c-cables/)
 
 Compare braided and retractable USB-C cables by connector, length, charging power and data rate. Specify quantities for each version in one request.
+
+#### Sample checks by model
+
+- [CB-001](https://portmotif.com/quality-control/?sku=CB-001#sample-checklist) — Confirm charging current and data mode at the requested cable length.
+- [CB-002](https://portmotif.com/quality-control/?sku=CB-002#sample-checklist) — Check the 5A e-marker and voltage drop under the agreed load at the ordered length.
+- [CB-003](https://portmotif.com/quality-control/?sku=CB-003#sample-checklist) — Record voltage drop at 3A and verify the USB 2.0 connection at the chosen length.
+- [CB-004](https://portmotif.com/quality-control/?sku=CB-004#sample-checklist) — Provide the EPR cable identification and load test results for the required power and length.
+- [CB-005](https://portmotif.com/quality-control/?sku=CB-005#sample-checklist) — Confirm connector fit on the USB-A source and current at the device end under load.
+- [CB-006](https://portmotif.com/quality-control/?sku=CB-006#sample-checklist) — Measure usable extension and check electrical continuity after the agreed retraction test.
 
 #### When do you need a 5A USB-C cable?
 
@@ -439,6 +457,15 @@ List each requested length, color, and quantity. We can check available configur
 
 Compare clear, magnetic, silicone, rugged and custom printed cases by phone model. Add a separate quantity and finish for each variant in your project request.
 
+#### Sample checks by model
+
+- [PC-001](https://portmotif.com/quality-control/?sku=PC-001#sample-checklist) — Check ring position, camera clearance and button operation on each ordered iPhone 17 version.
+- [PC-002](https://portmotif.com/quality-control/?sku=PC-002#sample-checklist) — Compare the clear finish on light and dark phones and check the corners after repeated fitting.
+- [PC-003](https://portmotif.com/quality-control/?sku=PC-003#sample-checklist) — Check puck clearance and charging stability through the finished shell on the target phone.
+- [PC-004](https://portmotif.com/quality-control/?sku=PC-004#sample-checklist) — Compare the finish with the approved color swatch and check the liner edges on iPhone 15 Plus.
+- [PC-005](https://portmotif.com/quality-control/?sku=PC-005#sample-checklist) — Check hinge play and stand stability after the agreed number of opening cycles.
+- [PC-006](https://portmotif.com/quality-control/?sku=PC-006#sample-checklist) — Verify print registration near the camera cutout and adhesion on the approved shell finish.
+
 #### Phone case materials for a production order
 
 Start with the surface your team needs to control. A transparent back, a printed panel and a soft grip call for different sample checks. Specify the material of each part on the drawing.
@@ -479,6 +506,15 @@ Include artwork placement, the finish you need, and target packaging. We check t
 ### [OEM Tablet Accessories](https://portmotif.com/tablet-accessories/)
 
 Match iPad folios, rugged cases, keyboard cases and active styluses to each device model. Group quantities by iPad generation and keyboard layout.
+
+#### Sample checks by model
+
+- [TA-001](https://portmotif.com/quality-control/?sku=TA-001#sample-checklist) — Check camera and charging openings and folio stability on the exact iPad generation.
+- [TA-002](https://portmotif.com/quality-control/?sku=TA-002#sample-checklist) — Verify three-pin alignment, first-key response after sleep and trackpad input on the target iPad.
+- [TA-003](https://portmotif.com/quality-control/?sku=TA-003#sample-checklist) — Test diagonal lines and palm rejection on the intended iPad, screen surface and drawing app.
+- [TA-004](https://portmotif.com/quality-control/?sku=TA-004#sample-checklist) — Check strap anchors, stand clearance and charging access with the case installed.
+- [TA-005](https://portmotif.com/quality-control/?sku=TA-005#sample-checklist) — Confirm the iPad mini A-number, handle clearance and fit in the intended charging cart.
+- [TA-006](https://portmotif.com/quality-control/?sku=TA-006#sample-checklist) — Test pairing, reconnection after sleep and the requested key layout under the intended device policy.
 
 #### Custom tablet cases for field teams, schools and offices
 
@@ -2742,6 +2778,13 @@ Start with the phones and cases that people actually use. A wireless charger tra
 
 **Magnetic charger and iPhone case** (WC-002 + PC-003). For a field kit, check the camera clearance and ring alignment on the exact iPhone version. Request both samples together.
 
+#### Sample checks by model
+
+- [WC-001](https://portmotif.com/quality-control/?sku=WC-001#sample-checklist) — Record the adapter input profile and sustained charging with the target phone centered on the pad.
+- [WC-002](https://portmotif.com/quality-control/?sku=WC-002#sample-checklist) — Compare puck alignment and charging stability on the same phone with and without its case.
+- [WC-003](https://portmotif.com/quality-control/?sku=WC-003#sample-checklist) — Test portrait and landscape charging with the smallest and largest cased phones in the project.
+- [WC-004](https://portmotif.com/quality-control/?sku=WC-004#sample-checklist) — Verify phone, watch and earbud compatibility individually and record simultaneous charging behavior.
+
 - [OEM Wireless Chargers](https://portmotif.com/wireless-chargers/) — Compare wireless charging pads, stands and multi-device stations for office and equipment kits. Check input power, device compatibility and sample requirements.
 - [Custom Wireless Chargers with Logo](https://portmotif.com/wireless-chargers/custom-wireless-chargers/) — Plan promotional wireless chargers for events, staff kits and client gifts. Compare logo placement, box inserts and sample checks before committing to a print run.
 - [Slim Wireless Charging Pad](https://portmotif.com/wireless-chargers/slim-wireless-charging-pad/) — A low-profile pad for welcome kits and hotel nightstands. The reference pad takes Micro-USB power. Specify a USB-C alternative separately. WC-001. Wireless output: Up to 10W (device dependent). Power input: Micro-USB. Input profiles: 5V/1A, 5V/2A or 9V/2A. Housing: ABS top and aluminum base. Size and weight: 98 × 98 × 6.5 mm, 63 g. Cable to quote: 1 m USB-A to Micro-USB. Request the input label and the test report for the exact connector version.
@@ -2837,6 +2880,13 @@ Choose the finish for the task, then match the cut to the hardware code. Two dev
 - **Classroom tablets** — Compare SP-003 clear glass for reading with SP-004 textured film for handwriting. Read small type under classroom lighting, then write with the intended stylus tip. Check glare, line accuracy and drag with the same settings.
 
 **Tablet glass and protective shell** (SP-003 + TA-004). Specify the iPad A-number for each group. Approve a fitted sample before printing the same device label on the glass sleeve and case box.
+
+#### Sample checks by model
+
+- [SP-001](https://portmotif.com/quality-control/?sku=SP-001#sample-checklist) — Dry-fit the glass and check edge lift with the intended phone case installed.
+- [SP-002](https://portmotif.com/quality-control/?sku=SP-002#sample-checklist) — Compare front and side visibility at fixed brightness and confirm the privacy direction.
+- [SP-003](https://portmotif.com/quality-control/?sku=SP-003#sample-checklist) — Check camera alignment and corner clearance with the tablet inside its protective case.
+- [SP-004](https://portmotif.com/quality-control/?sku=SP-004#sample-checklist) — Compare writing resistance and screen grain using the target stylus tip and display settings.
 
 - [Custom Screen Protectors](https://portmotif.com/screen-protectors/) — Specify tempered glass, privacy filters or textured films for phone and tablet deployments. Confirm the cut, finish and installation kit for each device.
 - [Private Label Screen Protectors](https://portmotif.com/screen-protectors/private-label-screen-protectors/) — Plan a private label screen protector range with model-specific labels, installation kits and retail packaging. Compare samples and print minimums across device sizes.
@@ -2934,6 +2984,13 @@ Group vehicles by outlet voltage and current limit. Then list the devices that m
 
 **Laptop charging in a service vehicle** (CC-004 + CB-002). For a 20V/5A target, check the vehicle outlet, laptop input profile and electronically marked cable together. Specify the cable route and finished length.
 
+#### Sample checks by model
+
+- [CC-001](https://portmotif.com/quality-control/?sku=CC-001#sample-checklist) — Check socket retention, port clearance and shared output in the target vehicle console.
+- [CC-002](https://portmotif.com/quality-control/?sku=CC-002#sample-checklist) — Measure reach to the device mount and check plug retention during cable retraction.
+- [CC-003](https://portmotif.com/quality-control/?sku=CC-003#sample-checklist) — Confirm the input requirements and output split with all three ports occupied.
+- [CC-004](https://portmotif.com/quality-control/?sku=CC-004#sample-checklist) — Check laptop charging at the required vehicle input and compare the display with a meter reading.
+
 - [OEM Car Chargers](https://portmotif.com/car-chargers/) — Specify USB car chargers for fleet vehicles and installation kits. Match the input voltage, port layout and output per device to the vehicle and equipment.
 - [Custom Car Chargers with Logo](https://portmotif.com/car-chargers/custom-car-chargers/) — Plan custom car chargers for dealerships, fleet teams and promotional gifts. Compare logo areas, printed boxes and cable options before requesting a proof.
 - [20W Dual Port USB Car Charger](https://portmotif.com/car-chargers/dual-port-usb-car-charger/) — A compact USB-C and USB-A adapter for dealership handovers and rental cars. The USB-C port has a 20W single-device rating. Check the split for two phones. CC-001. Single output: 20W USB-C reference. Connections: 1C + 1A (C = USB-C, A = USB-A). Socket input: 12-24V DC. USB-C PD: 5V/3A, 9V/2.22A or 12V/1.67A. USB-A QC: 5V/3A, 9V/2A or 12V/1.5A. Both ports: Request a two-device output table. Size and weight: 67 × 25 × 25 mm, 25 g reference. Request a product drawing, shared output table and reports matching the selected model.
@@ -3029,6 +3086,13 @@ Measure the complete device with its case, battery pack and any attached strap. 
 - **Fleet vehicles** — For PS-003, send a side view of the vent blade and the phone width with its case fitted. In a parked vehicle, check the clip, control clearance and driver visibility. Confirm the clamp avoids the side buttons and the mount stays clear of airbags.
 
 **Tablet stand for a shared workstation** (PS-004 + TA-004). Ask for a drawing showing the support depth. Check the rear strap and cable clearance with the tablet in its normal working position.
+
+#### Sample checks by model
+
+- [PS-001](https://portmotif.com/quality-control/?sku=PS-001#sample-checklist) — Check hook clearance and stability with the phone case and charging cable fitted.
+- [PS-002](https://portmotif.com/quality-control/?sku=PS-002#sample-checklist) — Check ring rotation, camera clearance and hinge stability on the intended magnetic case.
+- [PS-003](https://portmotif.com/quality-control/?sku=PS-003#sample-checklist) — Check the clamp against the intended vent and cased phone in a parked vehicle.
+- [PS-004](https://portmotif.com/quality-control/?sku=PS-004#sample-checklist) — Verify support lip contact and hinge stability with the heaviest cased tablet at the target angle.
 
 - [Custom Phone Stands](https://portmotif.com/phone-stands/) — Compare desk stands, magnetic rings and vehicle mounts for device deployments. Specify the device dimensions, weight and mounting requirements for your production run.
 - [Custom Phone Stands with Logo](https://portmotif.com/phone-stands/custom-phone-stands/) — Plan custom phone stands with your logo for events, welcome kits and retail bundles. Compare imprint locations, packaging and proof requirements across four designs.
