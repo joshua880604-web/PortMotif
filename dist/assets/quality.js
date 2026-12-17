@@ -7,17 +7,24 @@
   const work = new Map();
   let current;
   const ref = el("qc-ref"), date = el("qc-date"), next = el("qc-next");
+  const planFields = [
+    ["lot", "Lot / inspection stage"],
+    ["sampling", "Sample size and selection"],
+    ["criteria", "Acceptance criteria"],
+    ["owner", "Release approver"]
+  ].map(([key, label]) => ({key, label, input: el("qc-" + key)}));
   const batch = el("qc-batch");
   function record() {
     if (!current) return;
     const flags = boxes.map(b => b.checked);
-    const state = {flags, notes:notes.value, ref:ref.value, date:date.value, next:next.value};
-    if (flags.some(Boolean) || state.notes.trim() || state.ref.trim() || state.date || next.selectedIndex > 0) work.set(current,state);
+    const plan = Object.fromEntries(planFields.map(({key,input}) => [key, input.value]));
+    const state = {flags, plan, notes:notes.value, ref:ref.value, date:date.value, next:next.value};
+    if (Object.values(plan).some(value => value.trim()) || flags.some(Boolean) || state.notes.trim() || state.ref.trim() || state.date || next.selectedIndex > 0) work.set(current,state);
     else work.delete(current);
     batch.hidden = work.size < 2;
     batch.textContent = "Download all reviews (" + work.size + ")";
   }
-  [notes,ref,date,next].forEach(input => {
+  [notes,ref,date,next,...planFields.map(field => field.input)].forEach(input => {
     input.addEventListener("input",record);
     input.addEventListener("change",record);
   });
@@ -30,6 +37,7 @@
     current = select.value = sku;
     const model = models[current];
     const state = work.get(current);
+    planFields.forEach(({key,input}) => { input.value = state?.plan[key] || ""; });
     ref.value = state?.ref || "";
     date.value = state?.date || "";
     next.value = state?.next || "Pending review";
@@ -71,6 +79,8 @@
         "Sample ID / revision: " + (state?.ref || "________"),
         "Review date: " + (state?.date || "________"),
         "Next step: " + (state?.next || "Pending review"),
+        "", "PROPOSED INSPECTION PLAN",
+        ...planFields.map(({key,label}) => label + ": " + (state?.plan[key].trim() || "________")),
         "", "SAMPLE CHECKS",
         ...model.steps.map((step,i) => (state?.flags[i] ? "[x] " : "[ ] ") + step),
         "", "DOCUMENTS TO REQUEST", model.doc,

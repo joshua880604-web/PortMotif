@@ -86,3 +86,6 @@
 .qc-log label{min-width:0}
 #qc-batch{min-height:44px}
 @media(max-width:620px){.qc-log{grid-template-columns:minmax(0,1fr)}}
+.qc-evidence{clear:both;border-top:1px solid var(--line);margin-top:22px;padding-top:18px}
+.qc-model .qc-evidence h3{margin:0 0 8px}
+.qc-evidence p{margin:0}

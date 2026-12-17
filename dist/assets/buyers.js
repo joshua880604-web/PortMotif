@@ -62,8 +62,14 @@
     function calculate() {
       message.hidden = demo.disabled;
       if (!demo.disabled) message.textContent = "Example cartons. The quote will flag these as estimates. Clear the example to start a new shipment.";
+      const {freight: method, divisor} = freight.elements;
+      if (divisor) {
+        divisor.disabled = method.value === "sea";
+        if (divisor.disabled) divisor.value = "";
+      }
       const estimate = shipmentEstimate(new FormData(freight));
-      result.textContent = estimate ? estimate.totalCount + (estimate.totalCount === 1 ? " carton" : " cartons") + "  ·  " + estimate.volume + " m³  ·  " + estimate.gross + " kg gross" : "";
+      result.textContent = estimate ? estimate.totalCount + (estimate.totalCount === 1 ? " carton" : " cartons") + "  ·  " + estimate.volume + " m³  ·  " + estimate.gross + " kg gross" +
+        (estimate.chargeable ? "  ·  " + estimate.chargeable + " kg estimated chargeable weight" : "") : "";
       result.hidden = !estimate;
       return estimate;
     }

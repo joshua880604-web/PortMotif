@@ -25,6 +25,8 @@ All chargers, cables, cases and tablet accessories are made to order. We hold no
 
 PortMotif works with procurement teams, equipment brands and system integrators on made-to-order mobile accessories. Every order requires production. We hold no finished stock.
 
+For vendor onboarding, distinguish company records from product-specific evidence. Match the order code, drawing revision, sample and supporting documents. Confirm first-order timing separately from forecast demand.
+
 Suppose you need 100 charger kits, 20 spare cables and 40 phone cases. After reviewing the sample, your team changes the cable from 1 m to 2 m. Which parts of the order need another check?
 
 - **Your purchasing team** — Set target specifications, quantities by version and the destination market. Approve the sample, packaging proof and any agreed changes.
@@ -62,6 +64,8 @@ Include the inspection provider, stage, sampling plan and report requirements. C
 
 Start with the exact model, the approved sample and a written list of checks. PortMotif reviews these requirements for each model. Agree on who performs the inspection, how many units to check and what results you need before placing the order.
 
+A buyer can record the lot, sample selection, acceptance criteria and approver per model before downloading a review. An AQL plan requires agreed defect classes, sample sizes and decision limits. A completed worksheet does not authorize production.
+
 Use the model checklist to record sample IDs, findings and follow-up decisions. A downloaded checklist records buyer observations only. Test records and sample approval are separate.
 
 - **Before production** — Record the model and version, approved sample ID, artwork revision and any agreed tolerances. Identify defects that would prevent acceptance.
@@ -91,6 +95,8 @@ Inspection arrangements depend on the order. Specify the provider, location, sam
 ### [OEM branding & custom packaging](https://portmotif.com/customization/)
 
 Every order is made to your approved specifications. Share the model, quantity per version, artwork and packaging requirements.
+
+Changes to the housing, electrical design or cable length can affect fit, test coverage and packaging. Identify affected SKUs and separate one-time tooling costs from unit prices. Verify the revised sample before production.
 
 The OEM request form covers 40 models across eight categories. Example configurations include a logo on CH-003, a printed paper band on CB-003, a marked PS-004 stand with a retail carton and a boxed CH-003 plus CB-003 kit. Illustrations show design concepts. Verify the print area, method, fit and finish on a sample before ordering.
 
@@ -141,6 +147,8 @@ Send the destination market, intended claim and exact product version. Check the
 ### [From specification to shipment](https://portmotif.com/order-process/)
 
 Every order requires production. We hold no ready-to-ship inventory. Agree on the specification, sample requirements and production schedule in writing before placing your order.
+
+Agree whether pilot units count toward the finished order. Deduct only accepted deliverable units from the required quantity. Record test consumption, revision, release authority and any revised dates.
 
 #### Define the order
 
@@ -193,6 +201,8 @@ Report shortages, damage or a mismatch with the approved sample as soon as you f
 ### [Shipping & delivery](https://portmotif.com/shipping-delivery/)
 
 Send the destination, quantities and required arrival date. PortMotif checks the packing plan and production dates before comparing freight options for your order.
+
+For a per-carton carrier rule, sum the higher of gross kg or volume in cm³ divided by the carrier’s divisor for each carton. The mixed example at 5,000 cm³/kg gives 74.1 kg before rounding or minimums. Confirm the method with the carrier. Check separate packing lists and duplicated fees for split shipments.
 
 For identical cartons, multiply length, width and height in centimeters by the carton count and divide by 1,000,000 to obtain cubic meters. Multiply gross kilograms per carton by carton count for total gross weight. Add the results for all carton groups. Example measurements are illustrative. Ask the forwarder to confirm chargeable weight and freight costs.
 
