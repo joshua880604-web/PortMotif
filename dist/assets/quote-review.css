@@ -42,3 +42,49 @@
  .paper-notes{white-space:pre-wrap}
  .rfq-paper p{border-top:1px solid #c9d1d2;margin-top:20pt;padding-top:10pt;font-size:9.5pt}
 }
+
+/* The paste preview and request review share the same line layout. */
+.quote-catalog {display:flex;gap:0 22px;flex-wrap:wrap}
+#quote-form [hidden],#paste-link[hidden]{display:none}
+#quote-form :is(textarea,.quote-tool,summary,#project-details,#added-rows){scroll-margin-top:105px}
+#quote-form .variant textarea{display:block;min-height:47px;resize:vertical;field-sizing:content;line-height:1.5}
+#quote-form .quote-tool{padding:0;border:1px solid var(--line);border-radius:6px;margin-block:12px;overflow-wrap:anywhere}
+.quote-tool summary{padding:13px 16px;background:#edf3f3;font-size:.97rem;color:var(--blue-dark);border-radius:5px;cursor:pointer;line-height:1.5;font-weight:700}
+.quote-tool[open] summary{border-radius:5px 5px 0 0}
+.quote-tool>:not(summary){margin-inline:16px}
+.quote-tool .rfq-hint{padding:0;margin-block:12px}
+.paste-columns,.paste-controls{display:flex;align-items:center;gap:4px 18px;flex-wrap:wrap}
+.paste-columns{counter-reset:col;color:var(--blue-dark);font-size:.9rem;font-weight:660;margin-bottom:12px}
+.paste-columns span::before{counter-increment:col;content:counter(col) ". ";font-variant-numeric:tabular-nums}
+#paste-products label{display:block;margin-bottom:0;font-size:.9rem}
+#paste-input{display:block;width:calc(100% - 32px);white-space:pre;overflow:auto;resize:vertical;tab-size:10;font:1rem/1.5 ui-monospace,monospace}
+.paste-controls{margin-block:12px}
+.quote-tool .text-button,#edit-lines{font-size:.92rem;display:block;min-height:44px;color:var(--blue-dark);text-decoration:underline;text-underline-offset:4px}
+#edit-lines{display:inline-flex;align-items:center;margin-right:14px}
+#paste-status,#added-rows{font-size:.93rem;color:var(--blue-dark);font-weight:680;white-space:pre-line;padding:0}
+#paste-status:not(:empty),#added-rows:not(:empty){margin-block:14px}
+#paste-preview{margin-bottom:16px}
+.line-list{list-style:none;max-height:23rem;overflow:auto;overscroll-behavior:contain;padding:0;margin-block:0}
+.line-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:14px 0;line-height:1.5;font-size:.94rem}
+.line-list li+li{border-top:1px solid var(--line)}
+.line-list span{display:block;color:var(--muted);margin-top:3px;white-space:pre-wrap}
+.line-list .line-flag{color:var(--blue-dark);font-weight:700;border-left:3px solid var(--blue);padding-left:8px;margin-top:8px}
+.review-qty{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--blue-dark)}
+.review-qty button{margin-left:auto;padding-inline:5px}
+.quote-tool a.text-button{margin-block:5px;border-top:1px solid var(--line)}
+@media(max-width:540px){
+  .quote-tool>:not(summary){margin-inline:12px}
+  .quote-tool summary{padding:12px}
+  #paste-input{width:calc(100% - 24px)}
+  .paste-controls{gap:3px 14px}
+  .paste-columns{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+  .line-list li{font-size:.9rem;gap:9px}
+}
+#quote-form>.rows-label:first-child{margin-top:0}
+#quote-form #saved-list{margin-block:14px 24px}
+.quote-page .section-heading .lead{max-width:62ch}
+#quote-form .quote-line:focus-within{border-top-color:var(--blue)}
+#quote-form textarea[name=variant],#quote-form textarea[name=casepack]{min-height:48px}
+@supports not (field-sizing:content){
+  #quote-form .variant textarea{min-height:6.5em}
+}

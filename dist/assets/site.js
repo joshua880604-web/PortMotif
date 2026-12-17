@@ -14,6 +14,7 @@ if (form) {
     emailDraft.removeAttribute("href");
   }
 
+  let refreshReview;
   const summary = document.querySelector("#line-summary");
   const pasteHelp = document.querySelector("#quote-paste");
   function summarize() {
@@ -36,19 +37,20 @@ if (form) {
   function syncRows() {
     invalidateDraft();
     summarize();
+    refreshReview?.();
     lines.querySelectorAll(".remove-line").forEach(button => {
       button.disabled = lines.children.length === 1;
     });
   }
 
-  function addLine(sku, variant = "", quantity, packaging = "", after = null) {
+  function addLine(sku, variant = "", quantity, packaging = "", after = null, batch = false) {
     const fragment = template.content.cloneNode(true);
     const row = fragment.firstElementChild;
     const select = row.querySelector("select");
     if (Array.from(select.options).some(option => option.value === sku)) select.value = sku;
     if (quantity) row.querySelector('input[name="quantity"]').value = String(quantity);
-    const notes = row.querySelector('input[name="variant"]');
-    const pack = row.querySelector('input[name="casepack"]');
+    const notes = row.querySelector('[name="variant"]');
+    const pack = row.querySelector('[name="casepack"]');
     const packsBySku = new Map([[select.value, packaging]]);
     pack.addEventListener("input", () => packsBySku.set(select.value, pack.value));
     const variantsBySku = new Map([[select.value, variant]]);
@@ -88,7 +90,7 @@ if (form) {
     });
     if (after) after.after(fragment);
     else lines.append(fragment);
-    syncRows();
+    if (!batch) syncRows();
     return select;
   }
 
@@ -522,11 +524,229 @@ if (form) {
   form.addEventListener("change",flagChange);
   form.addEventListener("input", event => {
     invalidateDraft();
+    if (event.target.id === "paste-input") return;
+    if (lines.contains(event.target)) refreshReview();
     if (event.target.name === "sku" || event.target.name === "quantity") summarize();
     flagChange();
   });
-  form.addEventListener("change", invalidateDraft);
+  form.addEventListener("change", event => {
+    invalidateDraft();
+    if (event.target.id === "paste-input") return;
+    if (event.target.name === "sku") refreshReview();
+  });
   document.querySelector("#add-line").addEventListener("click", () => addLine().focus());
+
+  // Spreadsheet rows stay in memory until explicitly added. Clipboard content
+  // is always rendered as text and never treated as HTML or a formula.
+  function setupLineReview() {
+    const get = id => document.getElementById(id);
+    const paste = get("paste-products");
+    const input = get("paste-input");
+    const preview = get("paste-preview");
+    const message = get("paste-status");
+    const apply = get("apply-rows");
+    const review = get("quote-review");
+    const matchHint = get("match-hint");
+    const added = get("added-rows");
+    const names = new Map(Array.from(options, option => [option.value, option.textContent]));
+    const format = n => n.toLocaleString("en-US");
+    const key = ([sku, , variant, pack]) =>
+      JSON.stringify([sku, variant, pack].map(value => value.trim().replace(/\s+/g, " ").toLowerCase()));
+    let checked;
+    let example = false;
+
+    function lineItem(values, index, note, editRow) {
+      const [sku, qty, variant, pack] = values;
+      const item = document.createElement("li");
+      const info = document.createElement("div");
+      const heading = document.createElement("strong");
+      heading.textContent = (index + 1) + ". " + (sku ? names.get(sku) : "Choose a model");
+      info.append(heading);
+      for (const text of [variant.trim(), pack.trim() && "Pack · " + pack.trim()]) {
+        if (!text) continue;
+        const line = document.createElement("span");
+        line.textContent = text;
+        info.append(line);
+      }
+      if (note) {
+        const flag = document.createElement("span");
+        flag.className = "line-flag";
+        flag.textContent = note;
+        info.append(flag);
+      }
+      const amount = document.createElement("div");
+      amount.className = "review-qty";
+      amount.textContent = Number.isInteger(Number(qty)) && Number(qty) >= 1 && Number(qty) <= 999999999 ? "× " + format(Number(qty)) : "Check qty";
+      if (editRow) {
+        const edit = document.createElement("button");
+        edit.type = "button";
+        edit.className = "text-button";
+        edit.textContent = "Edit";
+        edit.setAttribute("aria-label", "Edit line " + (index + 1) + " " + sku);
+        edit.addEventListener("click", () => {
+          const target = editRow.querySelector(!sku ? "select" : !qty ? '[name="quantity"]' : '[name="variant"]');
+          target.focus({preventScroll:true});
+          target.scrollIntoView({block:"center"});
+        });
+        amount.append(edit);
+      }
+      item.append(info,amount);
+      return item;
+    }
+
+    function showReview() {
+      const rows = selectionKey();
+      review.hidden = rows.length < 2;
+      if (review.hidden) review.open = false;
+      const seen = new Map();
+      const entries = [];
+      let repeated = 0;
+      rows.forEach((values, index) => {
+        const identity = key(values);
+        const match = values[0] && seen.get(identity);
+        if (match) repeated++;
+        else seen.set(identity, index + 1);
+        if (review.open) entries.push(lineItem(values,index,match ? "Same model, specification and pack as line " + match + "." : "",lines.children[index]));
+      });
+      review.querySelector("summary").textContent = "Review all product lines" +
+        (repeated ? " · " + repeated + (repeated === 1 ? " possible repeat" : " possible repeats") : "");
+      matchHint.hidden = !repeated;
+      matchHint.textContent = repeated ? "Check repeated versions before sending. Quantities stay on separate lines." : "";
+      get("review-lines").replaceChildren(...entries);
+    }
+
+    function resetPreview() {
+      checked = null;
+      preview.hidden = true;
+      get("paste-list").replaceChildren();
+      message.textContent = "";
+      const pending = Boolean(input.value.trim());
+      get("try-rows").hidden = pending;
+      get("clear-rows").hidden = !pending;
+      input.setCustomValidity(pending ? "Preview and add these rows or clear the paste before preparing a draft." : "");
+    }
+    function checkRows() {
+      invalidateDraft();
+      resetPreview();
+      const raw = input.value.split(/\r?\n/);
+      const parsed = [];
+      const issues = [];
+      const seen = new Map();
+      const existing = selectionKey();
+      existing.forEach((values,i) => { if (values[0]) seen.set(key(values),"existing line " + (i+1)); });
+      let first = true;
+      for (const [i,line] of raw.entries()) {
+        if (!line.trim()) continue;
+        const fields = line.split("\t").map(cell => cell.trim());
+        const [code, qty = "", variant = "", pack = ""] = fields;
+        const sku = code.toUpperCase();
+        if (first && sku === "SKU" && /^(qty|quantity)$/i.test(qty) && fields.length <= 4) {
+          if ((variant && !/^(variant|specification|specs?)$/i.test(variant)) ||
+              (pack && !/^(pack|packaging|packaging request)$/i.test(pack))) {
+            message.textContent = "Use SKU, Quantity, Specification and Packaging in that order, or paste just the data rows.";
+            return;
+          }
+          first = false;
+          continue;
+        }
+        first = false;
+        let issue;
+        if (fields.length < 2 || fields.length > 4) issue = "Use 2 to 4 tab-separated columns.";
+        else if (!validProducts.has(sku)) issue = "Use a PortMotif model code such as CH-003.";
+        else if (!/^[1-9]\d{0,8}$/.test(qty)) issue = "Enter a whole quantity from 1 to 999999999 without separators.";
+        else if (variant.length > 180 || pack.length > 160) issue = "Keep the specification within 180 characters and packaging within 160.";
+        if (issue) issues.push("Row " + (i+1) + " — " + issue);
+        else {
+          const values = [sku, qty, variant, pack];
+          const identity = key(values);
+          const match = seen.get(identity);
+          parsed.push({values, note:match ? "Same version as " + match + ". Both lines will be kept." : ""});
+          if (!match) seen.set(identity,"pasted row " + (i+1));
+        }
+        if (parsed.length + issues.length > 120) {
+          message.textContent = "Paste up to 120 product rows at a time.";
+          return;
+        }
+      }
+      if (issues.length || !parsed.length) {
+        message.textContent = issues.length ? issues.slice(0,5).join("\n") + (issues.length > 5 ? "\nAdditional rows need correction." : "") : "Paste at least one model and quantity.";
+        return;
+      }
+      const total = parsed.reduce((n,x) => n + Number(x.values[1]),0);
+      const count = parsed.length;
+      const matches = parsed.filter(x => x.note).length;
+      message.textContent = (example ? "Example only. " : "") + count + (count === 1 ? " line" : " lines") + " · " + format(total) +
+        (total === 1 ? " item" : " items") + (matches ? " · Check repeated versions below." : "");
+      get("paste-list").replaceChildren(...parsed.map((x,i) => lineItem(x.values,i,x.note)));
+      checked = {rows:parsed, snapshot:JSON.stringify(existing), text:input.value};
+      apply.textContent = "Add " + count + (count === 1 ? " line" : " lines") + " to request";
+      preview.hidden = false;
+    }
+    input.addEventListener("input", () => { if (!input.value.trim()) example = false; resetPreview(); });
+    input.addEventListener("invalid", () => {
+      paste.open = true;
+      message.textContent = input.validationMessage;
+    });
+    get("preview-rows").addEventListener("click", checkRows);
+    get("try-rows").addEventListener("click", () => {
+      if (input.value.trim()) return;
+      input.value = "SKU\tQuantity\tSpecification\tPackaging\nCH-003\t100\tUS plug\tPlain box\nCB-003\t100\t1 m, USB-C to USB-C\tPaper band\nCB-003\t20\t2 m, USB-C to USB-C\tSpare cables";
+      example = true;
+      checkRows();
+    });
+    get("clear-rows").addEventListener("click", () => {
+      input.value = "";
+      example = false;
+      resetPreview();
+      input.focus();
+    });
+    apply.addEventListener("click", () => {
+      if (!checked || checked.snapshot !== JSON.stringify(selectionKey()) || checked.text !== input.value) {
+        checkRows();
+        if (checked) message.textContent = "The list changed. Review the updated preview. " + message.textContent;
+        return;
+      }
+      const rows = checked.rows;
+      const empty = Array.from(lines.children).filter(row =>
+        Array.from(row.querySelectorAll("input,select,textarea")).every(field => !field.value && !field.validity.badInput));
+      empty.forEach(row => row.remove());
+      for (const {values:[sku,qty,variant,pack]} of rows) addLine(sku,variant,qty,pack,null,true);
+      if (example) get("example-notice").hidden = false;
+      example = false;
+      input.value = "";
+      resetPreview();
+      paste.open = false;
+      syncRows();
+      review.open = rows.length <= 12 && lines.children.length > 1;
+      lines.dispatchEvent(new Event("input",{bubbles:true}));
+      added.textContent = rows.length + (rows.length === 1 ? " line added." : " lines added.") + " Review the quantities before preparing your draft.";
+      added.focus();
+    });
+    review.addEventListener("toggle",showReview);
+    resetPreview();
+    showReview();
+    return () => {
+      added.textContent = "";
+      showReview();
+    };
+  }
+
+  refreshReview = setupLineReview();
+  function openPaste() {
+    if (location.hash === "#paste-products") document.getElementById("paste-products").open = true;
+  }
+  window.addEventListener("hashchange",openPaste);
+  openPaste();
+  document.getElementById("edit-lines").addEventListener("click", () => {
+    const review = document.getElementById("quote-review");
+    if (review.hidden) {
+      lines.querySelector("select").focus();
+    } else {
+      review.open = true;
+      review.querySelector("summary").focus();
+      review.scrollIntoView({block:"start"});
+    }
+  });
 
   function projectDetails(data) {
     return [["application","Application"],["revision","Part or drawing revision"],
@@ -540,9 +760,9 @@ if (form) {
     const requests = Array.from(lines.children, row => {
       const option = row.querySelector("select").selectedOptions[0];
       const product = option.textContent;
-      const quantity = row.querySelector('input[name="quantity"]').value;
+      const quantity = row.querySelector('input[name="quantity"]').valueAsNumber;
       const variant = row.querySelector('[name="variant"]').value.trim();
-      const packaging = row.querySelector('input[name="casepack"]').value.trim();
+      const packaging = row.querySelector('[name="casepack"]').value.trim();
       return `- ${product} × ${quantity}${variant ? " — " + variant : ""}` + (packaging ? "\n  Packaging requested: " + packaging : "");
     });
     draft.value = [
@@ -596,7 +816,7 @@ if (form) {
       const packing = row.querySelector('[name="casepack"]').value.trim();
       for (const value of [row.querySelector("select").selectedOptions[0].textContent,
         [variant, packing && "Pack: " + packing].filter(Boolean).join("\n") || "To confirm",
-        row.querySelector('[name="quantity"]').value]) {
+        row.querySelector('[name="quantity"]').valueAsNumber]) {
         const cell = document.createElement("td");
         cell.textContent = value;
         tr.append(cell);
@@ -714,6 +934,7 @@ if (form) {
     });
     const dirty=()=>{feedback.textContent=store.read().items.length?'Changes are not saved until you update the list.':'';};
     form.addEventListener('input',event=>{
+      if(event.target.id === 'paste-input') return;
       if(!['contact','company','email','market'].includes(event.target.name))dirty();
     });
     form.addEventListener('click',e=>{if(e.target.closest('.remove-line,#add-line'))dirty();});
