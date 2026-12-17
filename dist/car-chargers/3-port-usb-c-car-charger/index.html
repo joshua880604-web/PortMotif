@@ -1,7 +1,8 @@
 <!doctype html>
 <html class="procurement" lang="en" data-type="product"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><meta name="page-type" content="product"><meta name="site-kind" content="tech"><meta name="theme-color" content="#f7f8fa"><meta name="description" content="Two USB-C ports and a USB-A port let a team share one vehicle outlet. Start with the laptop on C1 and check how the output changes as phones are added."><title>3-Port USB-C Car Charger for OEM Projects | PortMotif</title>
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=ps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=mto1"><link rel="stylesheet" href="/assets/details/product.css"><script defer src="/assets/details/product.js"></script><link rel="stylesheet" href="/assets/wireless.css"><!-- begin metadata -->
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=ps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=mto1"><link rel="stylesheet" href="/assets/details/product.css"><script defer src="/assets/details/product.js"></script><link rel="stylesheet" href="/assets/wireless.css"><link rel="stylesheet" href="/assets/project-fit.css">
+<!-- begin metadata -->
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://portmotif.com/car-chargers/3-port-usb-c-car-charger/">
 <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
@@ -46,7 +47,31 @@
 </fieldset>
 <button class="button" type="submit">Continue to quote <span aria-hidden="true">→</span></button>
 <p>Review your details and add other models before sending.</p>
-</form><div class="pf-alternative"><p class="eyebrow">Also compare</p><a href="/car-chargers/100w-usb-c-car-charger/"><img src="/assets/small/cc004-144.webp" loading="lazy" width="72" height="72" alt=""><span>CC-004 · 100W USB-C Car Charger with Display →</span></a></div><a class="pf-catalog" href="/assets/details/PortMotif-car-chargers.pdf" download>All four car charger spec sheets (PDF)</a><a class="pf-catalog" href="/assets/details/PortMotif-catalog.pdf" download>Full catalog · 40 models (PDF, 2.8 MB)</a></aside></div></section></main><footer class="footer"><div class="wrap footer-inner buyer-footer">
+</form><div class="pf-alternative"><p class="eyebrow">Also compare</p><a href="/car-chargers/100w-usb-c-car-charger/"><img src="/assets/small/cc004-144.webp" loading="lazy" width="72" height="72" alt=""><span>CC-004 · 100W USB-C Car Charger with Display →</span></a></div><a class="pf-catalog" href="/assets/details/PortMotif-car-chargers.pdf" download>All four car charger spec sheets (PDF)</a><a class="pf-catalog" href="/assets/details/PortMotif-catalog.pdf" download>Full catalog · 40 models (PDF, 2.8 MB)</a></aside></div>
+<section id="project-fit" class="project-fit" aria-labelledby="fit-title">
+<h2 id="fit-title">Building a three-port power allocation table</h2>
+<p>Give each fleet device a minimum power requirement and a preferred socket. The example below uses a laptop, a dispatch phone and a USB-A accessory. The combined output of CC-003 still needs testing at the fleet input voltage.</p>
+<table aria-labelledby="fit-title"><thead><tr><th scope="col">Example connection</th><th scope="col">Combined demand</th><th scope="col">Record on the test sheet</th></tr></thead>
+<tbody>
+<tr><th scope="row">C1 laptop</th><td data-label="Combined demand">65W for the laptop alone.</td><td data-label="Record on the test sheet">Record the negotiated voltage, current and cable identity. Repeat on C2 if staff may swap ports.</td></tr>
+<tr><th scope="row">C1 and C2</th><td data-label="Combined demand">65W plus an 18W phone gives 83W.</td><td data-label="Record on the test sheet">Note any interruption when the phone connects. Record the settled readings on both ports with the laptop under its normal workload.</td></tr>
+<tr><th scope="row">C1, C2 and USB-A</th><td data-label="Combined demand">Adding a 10W accessory raises the request to 93W.</td><td data-label="Record on the test sheet">Record each output, input current and test duration. Repeat with the accessory connected first and check the laptop still meets the minimum.</td></tr>
+</tbody></table>
+<div class="pairing">
+<div class="pair-products"><a href="/car-chargers/3-port-usb-c-car-charger/"><img loading="lazy" width="96" height="72" src="/assets/small/cc003-144.webp" alt="">CC-003</a><span aria-hidden="true">+</span><a href="/usb-c-cables/100w-braided-usb-c-cable/"><img loading="lazy" width="96" height="72" src="/assets/small/cb002-144.webp" alt="">CB-002</a></div>
+<div><h3>Three-port charger and laptop lead</h3><p>Start with the priority USB-C cable. List the other two leads separately if the installation team needs a complete kit.</p></div>
+<form method="get" action="/request-a-quote/">
+<input type="hidden" name="sku" value="CC-003"><input type="hidden" name="variant" value="Request separate 12V and 24V results for the intended three-device load.">
+<input type="hidden" name="sku" value="CB-002"><input type="hidden" name="variant" value="Check the 5A e-marker and voltage drop on the proposed laptop cable.">
+<button class="button" type="submit">Start a two-item quote <span aria-hidden="true">→</span></button>
+</form>
+</div>
+</section>
+<div class="lower"><h2>Buying questions</h2>
+<details><summary>Can a 12V outlet rated at 7.5A power the 93W example?</summary><p>The outlet provides at most 90W at 12V before losses. It cannot sustain 93W of output. Check the vehicle manual for limits shared with other sockets and reduce the requested load.</p></details>
+<details><summary>What does the listed 16A input figure tell me?</summary><p>It is a reference figure for the adapter. The vehicle’s permitted outlet current may be lower. Request the measured input at the intended load and keep it within the limits of both the outlet and the adapter.</p></details>
+</div>
+</section></main><footer class="footer"><div class="wrap footer-inner buyer-footer">
 <div><a class="brand" href="/"><img class="mark" src="/assets/mark.svg" alt="" width="32" height="32">PortMotif</a><p>Made-to-order accessories for OEM and enterprise projects.</p><a href="mailto:sales@hontan.com.cn">sales@hontan.com.cn</a><small class="copyright">© 2026 PortMotif</small></div>
 <div><strong>Product lines</strong><a href="/phone-chargers/">Phone chargers</a><a href="/wireless-chargers/">Wireless chargers</a><a href="/usb-c-cables/">USB-C cables</a><a href="/phone-cases/">Phone cases</a><a href="/tablet-accessories/">Tablet accessories</a><a href="/phone-stands/">Phone stands</a><a href="/car-chargers/">Car chargers</a><a href="/screen-protectors/">Screen protectors</a></div>
 <div><strong>Sourcing</strong><a href="/about/">About</a><a href="/manufacturing-partners/">Mixed orders</a><a href="/quality-control/">Quality control</a><a href="/customization/">OEM &amp; packaging</a></div>

@@ -2571,9 +2571,85 @@ Start with the phones and cases that people actually use. A wireless charger tra
 - [OEM Wireless Chargers](https://portmotif.com/wireless-chargers/) — Compare wireless charging pads, stands and multi-device stations for office and equipment kits. Check input power, device compatibility and sample requirements.
 - [Custom Wireless Chargers with Logo](https://portmotif.com/wireless-chargers/custom-wireless-chargers/) — Plan promotional wireless chargers for events, staff kits and client gifts. Compare logo placement, box inserts and sample checks before committing to a print run.
 - [Slim Wireless Charging Pad](https://portmotif.com/wireless-chargers/slim-wireless-charging-pad/) — A low-profile pad for welcome kits and hotel nightstands. The reference pad takes Micro-USB power. Specify a USB-C alternative separately. WC-001. Wireless output: Up to 10W (device dependent). Power input: Micro-USB. Input profiles: 5V/1A, 5V/2A or 9V/2A. Housing: ABS top and aluminum base. Size and weight: 98 × 98 × 6.5 mm, 63 g. Cable to quote: 1 m USB-A to Micro-USB. Request the input label and the test report for the exact connector version.
+
+#### Will the installed USB outlet power the pad?
+
+For a hotel or shared desk, photograph the outlet label and the cable route. The WC-001 pad takes Micro-USB input. Its 10W wireless rating depends on the power source, phone and alignment.
+
+- **5V at 1A** — 5W at the outlet, before losses in the cable and pad. This cannot support a 10W wireless output. If overnight charging is sufficient, time a trial with the actual guest-room outlet.
+- **5V at 2A** — 10W at the outlet. Some of that power is lost during conversion. Check whether nearby sockets share the supply. Repeat the trial with the adjacent outlet occupied.
+- **9V at 2A** — 18W if the source and pad negotiate that profile. Confirm the input mode with the proposed lead. Record the charge gained in a fixed interval on each target phone.
+
+**Flat pad and clear TPU case** (WC-001 + PC-002). For company phones, test the pad with the exact case fitted. Ask for the USB-A to Micro-USB lead as a separate line if needed.
+
+**Does wireless charging work through a clear case?**
+
+Transparency tells you little about the distance between the coils. Compare the same phone bare and in its case. Look for a raised camera lip that tilts the phone, and remove any card or metal insert before testing.
+
+**What should I send for a printed charging pad?**
+
+Send the artwork at actual size and mark the part of the pad that stays visible under a phone. Ask for a decorated sample and repeat the charging trial with the final ink and coating.
+
 - [Magnetic Wireless Charger](https://portmotif.com/wireless-chargers/magnetic-wireless-charger/) — A compact magnetic puck with a built-in USB-C cable for travel kits. Check alignment and holding strength with the exact phone and case. WC-002. Wireless output: Up to 15W (device dependent). Power input: Fixed USB-C lead. Input profiles: 5V/2A, 9V/2A or 12V/1.5A. Housing: ABS, folding zinc alloy ring on reverse. Size and weight: 60 mm diameter × 8 mm, 50 g. Cable length: 1 m, attached. Match the model and revision to the report. Ask for a listing ID before specifying a certification mark.
+
+#### Checking a magnetic wireless charger through a case
+
+The attached USB-C cable needs a compatible power source. Use the same adapter, phone and starting battery level across trials so a change in charging behavior can be traced to the case or puck position.
+
+- **Bare phone** — Use a phone that supports the intended magnetic attachment and charging mode. Record the negotiated input, charge gained over a fixed interval and any interruption. Use this as the reference for the cased trial.
+- **Case installed** — Fit the production shell and hold the cable in the same position. Check for rocking at the camera rim. Compare the ring center with the approved drawing and note any charging pauses.
+- **Ring extended** — Set the phone on a desk at the intended angle with the attached lead routed to the outlet. Check that cable tension does not rotate the puck. Repeat after picking up and replacing the phone.
+
+**Magnetic puck and matching shell** (WC-002 + PC-003). Specify one phone variant per line. Check seating and charging on each shell before approving shared packaging.
+
+**Is a USB-C socket enough to select a wall adapter?**
+
+Check the voltage and current profiles on the adapter and how the puck requests them. A high total wattage on a laptop adapter does not establish which mode the attached lead will negotiate.
+
+**What would support a Qi2 claim on a private label box?**
+
+Request the product name, model and certification identifier. Verify the entry in the Wireless Power Consortium product database and confirm that the proposed branded version is covered before printing the mark.
+
 - [Foldable Wireless Charging Stand](https://portmotif.com/wireless-chargers/foldable-wireless-charging-stand/) — A foldable desk stand for office and hotel programs. Check both portrait and landscape charging with the phones in your order. WC-003. Wireless output: 15W target (device dependent). Power input: To confirm. Coil layout: Dual coil reference design. Orientation: Portrait and landscape. Folded size: Request a dimensioned drawing. Power supply: Confirm input profile, cable and adapter. Request folded dimensions, the input label and a device-specific output test before printing a wattage.
+
+#### Choosing a wireless charging stand for shared desks
+
+Check the distance from the bottom of each cased phone to its charging coil. A thick lower bumper can raise the phone above the intended position. The dual-coil layout and 15W output are design references to verify on a sample.
+
+- **Small phone upright** — Seat the phone against the lower lip and check charging without holding it in place. If it only charges when lifted, request the coil drawing and support height for that phone.
+- **Large phone sideways** — Check the side buttons, camera surround and the amount of the phone resting on each side. If the phone tips or pauses charging, repeat with the bare phone to isolate the effect of the case.
+- **Folded for travel** — Measure the closed hinge, base and plug projection with the final cable packed alongside. If the insert presses on the hinge, change the tray depth before signing off the carton.
+
+**Desk stand and protective shell** (WC-003 + PC-002). Ask for the case and stand to be tested together. Specify the input cable only after checking the stand connector.
+
+**Can a dual-coil stand charge two phones at once?**
+
+The coil layout describes possible charging positions. Use WC-003 as a single-phone reference. For a phone, watch and earbuds on one base, compare WC-004 and verify the exact device combination.
+
+**What if staff only need a viewing stand?**
+
+If the phone will stay connected by cable, compare PS-001. Check the gap between its lower hooks against the molded cable plug and the case opening.
+
 - [3-in-1 Wireless Charging Station](https://portmotif.com/wireless-chargers/3-in-1-wireless-charging-station/) — A folding station for a phone, watch and earbuds. Specify all three models so the watch module and shared power requirements can be checked together. WC-004. Wireless output: By device (device dependent). Power input: USB-C. Input profiles: 5V/2A, 9V/2A or 12V/2A. Housing: ABS, silicone, magnet and acrylic. Listed size: 70 × 148 × 130 mm, confirm folded size. Weight and cable: 170 g, reference 1 m USB-A to USB-C. Request the simultaneous output table and identification of the watch module and power adapter.
+
+#### Planning a three-device charging trial
+
+List the exact phone, watch generation and earbud case. Run the tests below with one power source and cable. At the listed 12V/2A input, the station receives at most 24W before conversion losses.
+
+- **Each position alone** — Check the phone with its everyday case, the watch with its band fitted and the earbud case with its lid closed. Identify the watch module and confirm that the earbud case supports wireless charging. Record which position each device used.
+- **All three together** — Add the watch and earbuds while the phone is charging. Repeat with the phone added last. Record any resets and charge gained on each device over the same interval. Ask for per-position measurements with the indicated power supply.
+- **As packed** — Repeat the simultaneous trial using the lead and adapter proposed for the box. Record the adapter model, cable ends and input mode. If the kit ships without an adapter, state the required source on the instructions.
+
+**Charging station and alternative input lead** (WC-004 + CB-005). Compare this braided lead with the reference 1 m cable. Confirm the source protocol and cable fit before substituting it in the box.
+
+**Will a USB-C laptop charger work with the included cable?**
+
+The reference lead has a USB-A source end. A USB-C-only source needs a different lead. Ask whether this station revision accepts the proposed USB-C to USB-C connection and verify the input profile on a sample.
+
+**Can the same watch module cover different watch brands?**
+
+Request a supported model list for the exact module. Test each required watch generation before combining versions under a single package label.
+
 - [Wireless model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-wireless.pdf)
 
 ## Screen protectors
@@ -2591,9 +2667,85 @@ Choose the finish for the task, then match the cut to the hardware code. Two dev
 - [Custom Screen Protectors](https://portmotif.com/screen-protectors/) — Specify tempered glass, privacy filters or textured films for phone and tablet deployments. Confirm the cut, finish and installation kit for each device.
 - [Private Label Screen Protectors](https://portmotif.com/screen-protectors/private-label-screen-protectors/) — Plan a private label screen protector range with model-specific labels, installation kits and retail packaging. Compare samples and print minimums across device sizes.
 - [Clear Tempered Glass Screen Protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/) — Borderless clear glass for phone repair counters and retail packs. Match the earpiece opening, corner radius and case clearance to each phone model. SP-001. Device: Phone. Finish: Clear. Construction: Tempered glass, no printed border. Edge profile: 2.5D polished edge. Speaker area: Verify opening or integrated mesh by model. Thickness: Request glass and total thickness separately. Request a dimensioned drawing for each phone and the glass and adhesive specifications.
+
+#### Checking case clearance on tempered glass
+
+Use the opening inside the fitted case lip to specify the glass outline. The bare phone width includes the frame and can overstate the space available for the protector.
+
+- **Side clearance** — A 68 mm opening around 67 mm glass leaves 1 mm in total. Perfect centering would give 0.5 mm per side. Check the narrowest gap after allowing for cut tolerances and placement error. The example dimensions are not a recommended clearance.
+- **Corner radius** — Overlay the protector outline on the case opening drawing. Compare all four corner arcs. Install a sample using the intended alignment frame. Refit the case and check for a lifted corner or a trapped edge.
+- **Speaker opening** — Identify the earpiece and sensor positions on the device drawing. Specify a cutout or request the mesh version for review. Inspect the opening after application and compare call sound and sensor operation with the bare phone.
+
+**Clear glass and flexible phone case** (SP-001 + PC-002). Approve each phone size separately. Tell us whether the glass will be fitted before delivery or supplied as an installation kit.
+
+**What does a 2.5D edge tell me?**
+
+It describes the rounded edge finish. Request the actual glass outline, radius and edge section to judge coverage on a curved display.
+
+**How should a repair center order replacement glass?**
+
+Separate replenishment sheets from complete fitting kits. List the number of alignment frames, cleaning wipes and dust tabs per location. Label each stack with the full device variant and cut revision.
+
 - [Privacy Phone Screen Protector](https://portmotif.com/screen-protectors/privacy-phone-screen-protector/) — A micro-louver layer limits side views on a phone. Compare front brightness and side visibility at the same screen settings before choosing a privacy version. SP-002. Device: Phone. Finish: Privacy. Filter: Micro-louver privacy layer. Edge profile: 2.5D polished edge. Viewing direction: Check portrait and landscape separately. Privacy angle: Confirm test method and measured range. Request a filter diagram, viewing-angle test conditions and device-specific unlock results.
+
+#### How to compare privacy screen protectors
+
+For a customer-facing terminal, decide who should see the screen and where they stand. A micro-louver filter reduces visibility from particular directions. Define the viewing positions before agreeing on a privacy angle.
+
+- **Operator in front** — Disable automatic brightness and use a mock form with small text. Hold screen brightness, distance and room lighting constant. Compare readability with clear SP-001 glass. Record any brightness increase needed for the operator to read the same text.
+- **Person to the side** — Use a fixed viewing distance and move to defined angles on both sides. Measure from the line perpendicular to the screen. Record where the dummy text stops being legible. Distinguish the angle on each side from the full viewing cone.
+- **Landscape use** — Rotate the device and repeat the side-view trial with the same form. A directional filter rotates with the phone. Confirm that the restricted direction still protects the intended work area.
+
+**Privacy glass for company phones** (SP-002 + PC-006). Use a sample with the final case and screen settings. Check touch response and unlocking before approving a fleet pack.
+
+**Should I choose privacy glass or a matte protector?**
+
+Privacy glass restricts the angles from which text is visible. A matte finish diffuses reflections. For workstations that need both features, request a sample with both properties and assess them separately.
+
+**What happens if the phone uses an in-display fingerprint reader?**
+
+Confirm the sensor type. Follow the device maker’s setup instructions and compare repeated unlock attempts before and after installation. Record the phone version and protector revision together.
+
 - [Tablet Tempered Glass Screen Protector](https://portmotif.com/screen-protectors/tablet-tempered-glass-screen-protector/) — Clear glass for school and business tablets. Check the exact generation and front camera position, then test the protector with the case used in your fleet. SP-003. Device: Tablet. Finish: Clear. Glass thickness: 0.3 mm reference, glass layer only. Edge profile: 2.5D rounded edge. Surface: Oil-resistant coating, subject to sample. Fit check: Camera position, case lip and cover closure. Request a drawing, the total installed thickness and packaging test results for the proposed carton.
+
+#### Approving tablet glass for a mixed device rollout
+
+Build the order from tablet hardware codes, even when several devices share a screen size. The reference glass layer is 0.3 mm thick. Clearance checks need the complete installed thickness, including adhesive.
+
+- **Device group** — List the hardware code, front camera location and orientation used in video calls. Test the camera in the normal mount position. Confirm the protector does not obscure a sensor or interfere with the case opening.
+- **Case and storage** — Request the installed thickness and case lip section. Include any folio flap or keyboard that rests over the display. Close the cover and store the tablet in a representative slot. Inspect for edge lift or pressure marks after removal.
+- **Spare sheets** — For 80 tablets and an agreed 5% spare allowance, request 84 sheets for that cut. Count spare sheets per hardware code. Keep cut revisions identifiable on individual sleeves so technicians can replace glass without opening every pack.
+
+**Tablet glass and fold-over folio** (SP-003 + TA-001). For an iPad fleet, send each A-number with its case version. Check the complete stack in the charging cabinet.
+
+**Can one alignment frame serve several tablet models?**
+
+Compare outer dimensions, button positions and locating edges on the frame drawing. Confirm placement on each tablet with its case removed before combining tooling quantities.
+
+**When should a school choose clear glass over matte film?**
+
+Compare fine text and diagram labels on the reading apps used in class. For handwriting-heavy courses, include SP-004 in the trial and use the same stylus, display settings and lesson material.
+
 - [Paper-Feel iPad Screen Protector](https://portmotif.com/screen-protectors/paper-feel-ipad-screen-protector/) — Textured film for writing and sketching on iPad. Test the surface with your intended stylus and compare text clarity against a clear protector. Stylus sold separately. SP-004. Device: Tablet. Finish: Matte. Surface: Textured anti-glare finish. Film thickness: 0.095 mm reference, confirm by variant. Attachment: Confirm removable option by iPad model. Pack contents: Specify sheet count and storage folder. Request the attachment drawing, surface specification and compatible device list for the selected film.
+
+#### Matte vs clear screen protection for iPad
+
+Use the same iPad, stylus tip and writing app for both samples. A textured surface changes how the tip moves and how reflected light spreads. Evaluate handwriting and reading separately.
+
+- **Handwriting** — Write a short paragraph and draw a slow diagonal line across the display. Keep the same pen settings. Compare drag, control near the edges and line continuity. Inspect a fresh tip before and after a fixed period of use.
+- **Reading and color** — Display the same small text, grayscale image and diagram under overhead lighting. Compare visible grain, fine detail and glare against SP-003 clear glass. Keep the viewing angle and brightness fixed.
+- **Shared devices** — For a removable option, agree on the number of fitting cycles and the storage method. Inspect edge movement, trapped dust and alignment after refitting. Confirm the required attachment version for the iPad model.
+
+**Writing film and active stylus** (SP-004 + TA-003). Request a matched trial for each iPad generation. Specify extra sheets and replacement tips separately if required.
+
+**Can the paper-feel film go over existing glass?**
+
+Ask whether the attachment design permits a second layer. Added thickness can change stylus behavior, edge retention and case fit. Check the full stack before specifying an overlay.
+
+**Does the 0.095 mm figure include the attachment?**
+
+Treat it as a reference film thickness. Request a cross-section for the chosen version and measure the thickest installed area, including any attachment strips.
+
 - [Screen protector model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-screen-protectors.pdf)
 
 ## Car chargers
@@ -2611,9 +2763,85 @@ Group vehicles by outlet voltage and current limit. Then list the devices that m
 - [OEM Car Chargers](https://portmotif.com/car-chargers/) — Specify USB car chargers for fleet vehicles and installation kits. Match the input voltage, port layout and output per device to the vehicle and equipment.
 - [Custom Car Chargers with Logo](https://portmotif.com/car-chargers/custom-car-chargers/) — Plan custom car chargers for dealerships, fleet teams and promotional gifts. Compare logo areas, printed boxes and cable options before requesting a proof.
 - [20W Dual Port USB Car Charger](https://portmotif.com/car-chargers/dual-port-usb-car-charger/) — A compact USB-C and USB-A adapter for dealership handovers and rental cars. The USB-C port has a 20W single-device rating. Check the split for two phones. CC-001. Single output: 20W USB-C reference. Connections: 1C + 1A (C = USB-C, A = USB-A). Socket input: 12-24V DC. USB-C PD: 5V/3A, 9V/2.22A or 12V/1.67A. USB-A QC: 5V/3A, 9V/2A or 12V/1.5A. Both ports: Request a two-device output table. Size and weight: 67 × 25 × 25 mm, 25 g reference. Request a product drawing, shared output table and reports matching the selected model.
+
+#### Matching two car charger ports to a phone fleet
+
+Sort the cables already in each vehicle by the plug that goes into the charger. The device end may be USB-C on both leads even when one needs USB-A at the socket.
+
+- **USB-C to USB-C leads** — Use the USB-C PD port. Check the phone’s supported fixed profiles. The listed 9V/2.22A profile gives about 20W. A phone selecting 5V/3A has a 15W ceiling at that setting.
+- **USB-A to USB-C leads** — Use the USB-A port. Compare CB-005 when ordering replacement cables. The listed 9V/2A profile gives 18W if the phone and port agree on that mode. Verify the actual result on the fleet handset.
+- **Two drivers sharing** — Connect the primary phone first, then add the second phone on the other interface. Use the simultaneous output record to set expectations for each seat. Include a vehicle restart check where accessory power switches off.
+
+**USB-C lead for a vehicle handover** (CC-001 + CB-003). Check the plug recess on the driver’s phone case. Specify a separate USB-A lead for the second seat if required.
+
+**Will this give a USB-C phone access to the vehicle display?**
+
+The accessory socket supplies power. For wired phone projection or data, connect the phone to a data port supported by the vehicle’s infotainment system.
+
+**What should the handover label show?**
+
+Identify the cable ends and the intended port. Keep single-port figures distinct from any verified two-device rating and use the cable length printed on the approved pack.
+
 - [Retractable USB-C Car Charger](https://portmotif.com/car-chargers/retractable-usb-c-car-charger/) — A retractable USB-C lead keeps a shared vehicle tidy. This design brief uses a 70 cm cable and two spare sockets. Confirm reel travel and output on a sample. CC-002. Single output: 60W lead reference. Connections: 1C + 1A + lead (C = USB-C, A = USB-A). Socket input: 12-24V DC reference. Built-in USB-C: 70 cm target, up to 20V/3A on the lead. Spare ports: USB-C and USB-A, 30W each when used alone. Shared output: 90W design target, confirm each combination. Availability: Subject to matching hardware and sample approval. Request a reel cycle report, dimensioned drawing and power table for the proposed version.
+
+#### Is a 70 cm retractable lead long enough?
+
+Measure along the actual path from the socket to the mounted phone while the vehicle is parked. The 70 cm lead is a design target. Ask for the usable length at each locking position before specifying a fleet version.
+
+- **Cable path** — A 58 cm route plus 8 cm for handling needs 66 cm of usable extension. A nominal 70 cm lead leaves only 4 cm in this example. Check for a stable stop at that distance without pulling the plug sideways.
+- **Mount rotation** — Rotate the phone between the approved viewing positions. Measure the longest route and allow for the connector housing. If the reel pulls the mount off angle, compare a separate cable and CC-001 for a lower-power phone project.
+- **Stowed position** — Return the lead with the socket lid and adjacent ports in their normal positions. Check whether the plug obstructs the cover or either spare cable. Agree on a reel cycle test using the installed pull direction.
+
+**Retractable lead and vent holder** (CC-002 + PS-003). Send a parked-vehicle photo with the outlet and vent marked. Confirm the cable stays clear of controls and airbag areas.
+
+**Can I specify 60W on the lead and 30W on each spare port?**
+
+Those loads total 120W, above the 90W shared design target. Submit the minimum needed at each port and identify the priority device. Request a measured split for the proposed hardware.
+
+**How should a replacement reel be quoted?**
+
+Ask whether the reel is serviceable or the whole unit needs replacement. Include the required support period and spare-unit quantities before comparing lifetime costs.
+
 - [3-Port USB-C Car Charger](https://portmotif.com/car-chargers/3-port-usb-c-car-charger/) — Two USB-C ports and a USB-A port let a team share one vehicle outlet. Start with the laptop on C1 and check how the output changes as phones are added. CC-003. Single output: 100W USB-C1 reference. Connections: 2C + 1A (C = USB-C, A = USB-A). Socket input: 12-24V DC, up to 16A listed for the reference. USB-C1 and C2: Up to 20V/5A on either port individually. USB-A: Up to 12V/2.5A when used alone. Three devices: Combined rating pending input-specific test. Cable for 5A: Use a suitable electronically marked USB-C cable. Request the final rating label, power allocation matrix and thermal test for the specified input.
+
+#### Building a three-port power allocation table
+
+Give each fleet device a minimum power requirement and a preferred socket. The example below uses a laptop, a dispatch phone and a USB-A accessory. The combined output of CC-003 still needs testing at the fleet input voltage.
+
+- **C1 laptop** — 65W for the laptop alone. Record the negotiated voltage, current and cable identity. Repeat on C2 if staff may swap ports.
+- **C1 and C2** — 65W plus an 18W phone gives 83W. Note any interruption when the phone connects. Record the settled readings on both ports with the laptop under its normal workload.
+- **C1, C2 and USB-A** — Adding a 10W accessory raises the request to 93W. Record each output, input current and test duration. Repeat with the accessory connected first and check the laptop still meets the minimum.
+
+**Three-port charger and laptop lead** (CC-003 + CB-002). Start with the priority USB-C cable. List the other two leads separately if the installation team needs a complete kit.
+
+**Can a 12V outlet rated at 7.5A power the 93W example?**
+
+The outlet provides at most 90W at 12V before losses. It cannot sustain 93W of output. Check the vehicle manual for limits shared with other sockets and reduce the requested load.
+
+**What does the listed 16A input figure tell me?**
+
+It is a reference figure for the adapter. The vehicle’s permitted outlet current may be lower. Request the measured input at the intended load and keep it within the limits of both the outlet and the adapter.
+
 - [100W USB-C Car Charger with Display](https://portmotif.com/car-chargers/100w-usb-c-car-charger/) — A display-equipped car charger for laptop and phone kits. The primary output lists 20V at 5A. Confirm the socket rating, cable and laptop profile before specifying 100W. CC-004. Single output: 100W USB-C reference. Connections: 1C + 1A (C = USB-C, A = USB-A). Socket input: 12-24V DC, verify the outlet limit. Primary output: 5V/3A, 9V/3A, 12V/3A, 15V/3A or 20V/5A. Second output: Up to 30W separately, confirm shared mode. Total ceiling: 100W reference across both outputs. Display: Check voltage and current display modes. Request the 20V output test, input limits and display instructions for the exact sample.
+
+#### Reading the display on a 100W USB-C car charger
+
+Agree on what the display should show before deciding whether the sample passes. A vehicle supply reading and a USB-C output reading describe different points in the circuit.
+
+- **Vehicle input** — A display reads 12.4V while a USB-C meter reads 20V. The display may be showing the vehicle supply. Ask for the mode description and compare each reading at the same measurement point.
+- **Laptop output** — A USB-C meter shows 20V and 3.25A on the laptop port. That is 65W at that moment. Confirm the laptop’s requested profile, cable rating and battery state before investigating a lower reading.
+- **Two devices** — The laptop needs 85W while a second device needs 20W. The 105W total exceeds the 100W reference ceiling. Ask for a different power plan if both loads must be maintained.
+
+**Display charger and 5A laptop lead** (CC-004 + CB-002). Specify the laptop model and socket rating. Ask for a test record with the same lead length that will ship.
+
+**Can a 100W charger run from a 12V, 10A socket?**
+
+The theoretical input ceiling is 120W. At an illustrative 90% conversion efficiency, 100W out would draw about 9.3A at 12V. Confirm the continuous socket limit, actual efficiency, shared loads and permitted input current before approval.
+
+**Can we use the built-in display for inspection?**
+
+Agree on units, display resolution and permitted error. Compare the display with a calibrated instrument at several loads and record the meter identification. Use the agreed instrument for acceptance measurements.
+
 - [Car charger model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-car-chargers.pdf)
 
 ## Phone stands
@@ -2631,7 +2859,83 @@ Measure the complete device with its case, battery pack and any attached strap. 
 - [Custom Phone Stands](https://portmotif.com/phone-stands/) — Compare desk stands, magnetic rings and vehicle mounts for device deployments. Specify the device dimensions, weight and mounting requirements for your production run.
 - [Custom Phone Stands with Logo](https://portmotif.com/phone-stands/custom-phone-stands/) — Plan custom phone stands with your logo for events, welcome kits and retail bundles. Compare imprint locations, packaging and proof requirements across four designs.
 - [Foldable Desk Phone Stand](https://portmotif.com/phone-stands/foldable-desk-phone-stand/) — A compact folding stand for conference packs and desk kits. Check that the lower hooks hold the phone in its case and leave room for the charging plug. PS-001. Placement: Desk. Support: Folding cradle. Materials: ABS and PC with silicone contact pads. Tilt range: 0-100 degrees, reference design. Listed dimensions: 135 × 74 × 15 mm, confirm folded size. Fit check: Case thickness and lower hook depth. Request the folded drawing, cradle dimensions and hinge test conditions for the selected version.
+
+#### Will a cased phone sit in the folding cradle?
+
+Start with the thickest phone assembly and the shortest phone in the deployment. A cradle that holds a large device may leave the edge of a smaller screen behind the retaining hooks.
+
+- **Hook depth** — Measure the usable space between the back pad and the inner face of the hook after the pads are fitted. For example, a 12 mm opening and an 11 mm cased phone leave 1 mm before tolerances. Check that the phone sits on both pads without being wedged in.
+- **Screen access** — Compare the hook height with the distance from the phone base to the active display. Run the usual bottom-edge gestures and use any home button. Check for blocked controls after rotating the phone.
+- **Cable exit** — Measure the gap between the hooks and the clearance from the charging socket to the desk. Seat the actual plug and route the lead. A stiff strain relief can lift the phone off the supports or move the base.
+
+**Folding cradle and desk cable** (PS-001 + CB-003). The stand is passive. For a phone and power source with USB-C ports, compare 1 m and 2 m leads against the desk layout.
+
+**Will the logo show when the stand is in use?**
+
+Request front and side views with the smallest and largest phones installed. If the front mark disappears behind the device, compare a mark on the back leg with a printed sleeve.
+
+**How should I compare hinge samples?**
+
+Set the same angle and cased phone on each stand. Record any change after the agreed dwell time and repeat after a defined number of folds. Check that the folded parts do not rub the printed area.
+
 - [Magnetic Phone Ring Stand](https://portmotif.com/phone-stands/magnetic-phone-ring-stand/) — A removable magnetic ring that doubles as a phone grip and kickstand. Match the ring to the exact phone or case. The stand has no charging function. PS-002. Placement: Phone back. Support: Magnetic ring. Adjustment: 360-degree rotation, reference design. Attachment: Compatible magnetic back or case required. Ring size: Request inner and outer diameters. Holding force: Verify with the target case and phone weight. Ask for the magnet specification, retention test method and hinge cycle results on the matching case.
+
+#### How to specify magnetic grip and stand retention
+
+Use the heaviest phone in its finished case for the trial. Pulling a ring away from a flat back, sliding it down the case and supporting the phone at an angle put different demands on the attachment.
+
+- **Straight pull** — Use a fixture that pulls perpendicular to the case back. Record the shell finish and ring position. Request the separation force in newtons, pull speed and number of samples. Compare only results from the same test setup.
+- **Side slip** — With the phone secured over a padded surface, apply the agreed load parallel to the case. Record movement over time. Check whether the ring shifts toward the camera when the grip is turned.
+- **Desk support** — Open the hinge to the intended viewing angle and repeat in portrait and landscape. Mark the initial position. Check for rotation at the magnetic joint, hinge movement or base slip during a screen tap.
+
+**Removable grip and magnetic case** (PS-002 + PC-003). Ask for the two samples together. Specify the phone weight and case variant for each retention test.
+
+**Can I compare two suppliers by magnet count?**
+
+Magnet count omits layout, spacing, material and the gap through the case. Ask both suppliers to test on the same finished shell with the same fixture.
+
+**Can the ring serve as a safety tether?**
+
+Do not rely on a removable magnetic grip to prevent drops at height. Where retention is mandatory, specify an independently rated tether and an approved attachment point for that use.
+
 - [Car Air Vent Phone Holder](https://portmotif.com/phone-stands/car-air-vent-phone-holder/) — A mechanical phone holder with padded grips and a rotating joint. Check the vent blade profile and the width of the phone in its case before ordering for a fleet. PS-003. Placement: Car vent. Support: Side clamps. Materials: Steel, aluminum alloy, ABS and silicone. Adjustment: 360-degree ball joint, reference design. Vent interface: Verify blade spacing, thickness and orientation. Clamp range: Request minimum and maximum usable widths. Request clamp dimensions, compatible vent profiles and vibration test conditions for the chosen mount.
+
+#### Checking a vent phone holder across fleet vehicles
+
+Group vehicles by dashboard and vent design, including trim and model year. Check the installation while parked. Exclude positions that obstruct controls, sightlines or airbag deployment.
+
+- **Vent blade** — Provide a side view with the blade thickness, spacing and depth behind the front edge. Mark whether the blades pivot. The clip cannot seat fully, presses on a moving tab or forces the vent shut. Request a different mounting approach for that dashboard.
+- **Phone and case** — Measure across the fitted case at the intended clamp height. Mark side buttons and any camera projection. A grip presses a button or the lower support blocks the charging plug. Confirm the usable clamp range with the pads installed.
+- **Cable route** — Measure from the vehicle socket to the phone in each approved position. Include clearance around the steering and console controls. The lead pulls the holder off angle or crosses a control. Change the position or cable plan before the fleet trial.
+
+**Vent holder and retractable car charger** (PS-003 + CC-002). The 70 cm cable target needs a route check. Send a measured path and ask for the nearest stable reel stop.
+
+**Can one approval cover different trims of the same vehicle?**
+
+Compare the vent part and dashboard layout first. A different surround or blade profile can change the seating depth. Record a separate trial where those dimensions differ.
+
+**How should vibration resistance be checked?**
+
+Ask for a fixture representing the vent, the cased phone mass and the agreed vibration profile. Record joint movement and clip displacement. Inspect the blade and pads after removing the holder.
+
 - [Adjustable Phone and Tablet Stand](https://portmotif.com/phone-stands/adjustable-phone-and-tablet-stand/) — A raised desk stand for phones and tablets in classrooms or meeting rooms. Confirm the weight of the largest device with its protective case attached. PS-004. Placement: Desk. Support: Wide cradle. Materials: ABS and aluminum alloy with silicone pads. Adjustment: 90-degree adjustment, reference design. Listed dimensions: 110 × 195 mm, request full drawing. Load limit: Confirm at the intended angle and device weight. Request the base footprint, support depth and a load test stating the angle, weight and test duration.
+
+#### Choosing a stand for phones and cased tablets
+
+Test the narrowest phone for retention and the heaviest tablet for stability. Weigh the complete assembly and include the case, folded strap and any attached hardware when specifying the load.
+
+- **Check-in counter** — Use the heaviest tablet at the intended angle on the actual worktop. Measure movement at the base and change in viewing angle after repeated taps near each upper corner. Check both directions of tilt.
+- **Classroom rotation** — Swap between a narrow phone and a tablet in a rugged shell. Verify that both devices rest on the support pads. Check the strap, rear stand and camera area for contact that pushes the tablet forward.
+- **All-day display** — Route the power lead before setting the initial angle and use the agreed load for the planned session length. Record starting and ending angles with the same reference edge. Compare the result with the agreed drift limit and inspect the base pads.
+
+**Desk stand and field case** (PS-004 + TA-004). Verify the exact tablet shell, rear strap position and cable exit. Quote one stand per workstation and cases per device.
+
+**What load rating should appear on the purchase specification?**
+
+State the fitted device mass, orientation, angle, duration and test surface. Request results for those conditions. A supported mass at one angle cannot establish the full adjustment range.
+
+**Will the listed dimensions fit a restricted counter space?**
+
+Request a side drawing showing the base, raised arm and loaded device at the working angle. Include cable clearance and tablet overhang. The two listed dimensions alone do not describe the occupied space.
+
 - [Phone stand model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-phone-stands.pdf)
