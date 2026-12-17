@@ -1,0 +1,90 @@
+/* Project selection and two-item RFQs */
+.project-fit {
+  margin: clamp(36px, 5vw, 68px) 0 0;
+  scroll-margin-top: 100px;
+}
+.project-fit h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.35rem, 2.25vw, 1.85rem);
+  line-height: 1.25;
+}
+.project-fit p { margin: 0; color: var(--muted); line-height: 1.65; }
+.project-fit > p { max-width: 85ch; }
+.project-fit table {
+  width: 100%;
+  margin: 22px 0 0;
+  border-spacing: 0;
+  border-collapse: separate;
+  table-layout: fixed;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow: hidden;
+  font-size: .94rem;
+  line-height: 1.55;
+  background: white;
+}
+.project-fit :is(th,td) {
+  padding: 15px 20px;
+  text-align: left;
+  vertical-align: top;
+  border: 0;
+  background: transparent;
+  overflow-wrap: anywhere;
+}
+.project-fit thead th {
+  color: var(--blue-dark);
+  background: #e6eff0;
+  font-size: .86rem;
+  padding-block: 12px;
+}
+.project-fit thead th:first-child { width: 22%; }
+.project-fit thead th:nth-child(2) { width: 34%; }
+.project-fit tbody :is(th,td) { border-top: 1px solid var(--line); }
+.project-fit td { color: var(--muted); }
+.project-fit a, .fit-links a {
+  color: var(--blue-dark);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  text-decoration-color: #8caaae;
+}
+.project-fit td a { white-space: nowrap; }
+.pairing {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: clamp(16px, 2.3vw, 34px);
+  align-items: center;
+  padding: clamp(16px, 2vw, 25px);
+  margin-top: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.pair-products { display: flex; align-items: center; gap: 8px; color: var(--blue); }
+.pair-products a { text-align: center; font-size: .8rem; }
+.pair-products img { display: block; width: 92px; height: 69px; margin: 0 auto 6px; object-fit: contain; }
+.pairing h3 { font-size: 1.07rem; margin: 0 0 6px; line-height: 1.4; }
+.pairing p { font-size: .92rem; }
+.pairing form { padding: 0; border: none; margin: 0; background: none; }
+.pairing button.button { cursor: pointer; min-height: 44px; white-space: normal; }
+.fit-links { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 22px; font-size: .9rem; }
+@media (max-width: 950px) {
+  .pairing { grid-template-columns: auto 1fr; }
+  .pairing form { grid-column: 2; }
+  .pair-products { grid-row: span 2; }
+}
+@media (max-width: 740px) {
+  .project-fit table, .project-fit tbody, .project-fit tr, .project-fit tbody :is(td,th) { display: block; width: 100%; }
+  .project-fit thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .project-fit tbody th { padding: 11px 16px; background: #e6eff0; color: var(--blue-dark); }
+  .project-fit tbody tr:first-child th { border-top: 0; }
+  .project-fit tbody td { padding: 0 16px 14px; border-top: 0; }
+  .project-fit td:first-of-type { padding-top: 12px; }
+  .project-fit td::before { display: block; content: attr(data-label); font-size: .82rem; font-weight: 700; color: var(--ink); margin-bottom: 3px; }
+}
+@media (max-width: 620px) {
+  .pairing { display: flex; flex-direction: column; align-items: stretch; }
+  .pair-products { justify-content: center; gap: 14px; }
+  .pairing button.button { width: 100%; }
+  .fit-links { flex-direction: column; align-items: flex-start; }
+}

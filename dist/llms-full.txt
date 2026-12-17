@@ -904,6 +904,16 @@ Two USB-C ports let buyers specify a laptop and phone bundle with separate cable
 - **MOQ & lead time** — List units by plug version and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Request the C1, C2 and combined output table, plus a report with the matching model, plug and rating. Specify your destination market. Coverage is subject to document review.
 
+#### Will 65W cover both devices?
+
+CH-005 shares 65W across two USB-C ports. Add the minimum power each device needs while in use. The examples below are project requirements. The actual C1 and C2 allocation still needs a model-specific test.
+
+- **45W laptop + 15W phone** — 60W combined, leaving 5W within the total rating. Request a simultaneous 45W and 15W output test. Confirm which port must supply the laptop and whether both devices accept those profiles.
+- **65W laptop + 20W phone** — 85W combined, exceeding the rating by 20W. Rule out CH-005 for this load. Evaluate CH-006 and confirm its two-port split before specifying a 100W adapter.
+- **One laptop, either port** — A 65W laptop may request 20V at 3.25A. Check each port separately for that profile. A 3A cable would cap power at 60W at 20V. Specify an electronically marked 5A cable for 3.25A.
+
+**Dual USB-C charger and laptop cable** (CH-005 + CB-002). The 100W cable leaves the adapter’s 65W ceiling unchanged. This example includes one cable. Add a second lead if the phone also needs one.
+
 #### Sample checks
 
 - Test the laptop on each port separately with a suitable cable.
@@ -998,6 +1008,17 @@ A braided USB-C to USB-C charge and sync cable. It supports charging up to 100W 
 - **Artwork & packaging** — Request print dimensions for the connector shell. Specify if the band must display a power rating.
 - **MOQ & lead time** — List units by length, color and packaging. PortMotif checks minimums, sample fees and production timing before quoting.
 - **Documentation** — Ask for the 5A electronic marker readout and voltage-drop results for the actual production length. Specify your destination market. Coverage is subject to document review.
+
+#### Choosing a 100W USB-C cable for charging and data
+
+CB-002 combines a 20V/5A charging rating with USB 2.0 data up to 480 Mbps. Compare the power your equipment negotiates with the data rate your application needs. Specify length, braid color and packaging for each version.
+
+- **Phone or tablet up to 60W** — Compare CB-003 when 20V/3A and USB 2.0 meet both requirements. Check the device charging profile, connector clearance with the case on and the finished length between the two plugs.
+- **Laptop up to 100W** — Choose CB-002 for a 20V/5A target with USB 2.0 file transfer. Request the 5A e-marker readout and voltage drop under load for each length. Test file transfer in both directions using the intended devices.
+- **Power above 100W** — Evaluate CB-004 for USB PD Extended Power Range. Its data rating is still USB 2.0. Confirm that both the charger and device support the required EPR profile. Request the matching cable identification record.
+- **10 Gbps data or video** — The CB-002 specification covers neither 10 Gbps nor display output. Send the host, peripheral, target transfer rate and video requirements for a separate feasibility check before selecting a sample.
+
+**100W cable and vehicle adapter** (CB-002 + CC-004). Confirm socket limits and the cable length from the console to the laptop. Test the adapter and cable under the intended load.
 
 #### Sample checks
 
@@ -2142,6 +2163,16 @@ USB-C identifies the connector. Confirm Power Delivery support and the offered p
 
 ## Wireless chargers
 
+#### Which wireless charger fits your devices?
+
+Start with the phones and cases that people actually use. A wireless charger transfers energy between two coils. A raised camera rim or a thick case can move the coils apart even when the phone appears to sit flat.
+
+- **Shared desks** — For a flat pad, WC-001 uses Micro-USB. Consider WC-003 when the phone needs to stay upright. Set the smallest and largest phones on the stand in both orientations. Check whether charging resumes after each pickup.
+- **Field service kits** — WC-002 has an attached USB-C lead. Check the available power source and cable reach at the workstation. Compare the same phone with and without its case. Record alignment, temperature and any charging interruptions during a typical shift.
+- **Three-device stations** — For WC-004, list the phone, watch generation and earbud case. Specify whether the box needs a wall adapter. Test each device alone, then all three together. Request the output for each position with the proposed adapter.
+
+**Magnetic charger and iPhone case** (WC-002 + PC-003). For a field kit, check the camera clearance and ring alignment on the exact iPhone version. Request both samples together.
+
 - [OEM Wireless Chargers](https://portmotif.com/wireless-chargers/) — Compare wireless charging pads, stands and multi-device stations for office and equipment kits. Check input power, device compatibility and sample requirements.
 - [Custom Wireless Chargers with Logo](https://portmotif.com/wireless-chargers/custom-wireless-chargers/) — Plan promotional wireless chargers for events, staff kits and client gifts. Compare logo placement, box inserts and sample checks before committing to a print run.
 - [Slim Wireless Charging Pad](https://portmotif.com/wireless-chargers/slim-wireless-charging-pad/) — A low-profile pad for welcome kits and hotel nightstands. The reference pad takes Micro-USB power. Specify a USB-C alternative separately. WC-001. Wireless output: Up to 10W (device dependent). Power input: Micro-USB. Input profiles: 5V/1A, 5V/2A or 9V/2A. Housing: ABS top and aluminum base. Size and weight: 98 × 98 × 6.5 mm, 63 g. Cable to quote: 1 m USB-A to Micro-USB. Request the input label and the test report for the exact connector version.
@@ -2151,6 +2182,16 @@ USB-C identifies the connector. Confirm Power Delivery support and the offered p
 - [Wireless model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-wireless.pdf)
 
 ## Screen protectors
+
+#### Clear glass, privacy filter or matte film?
+
+Choose the finish for the task, then match the cut to the hardware code. Two devices with the same screen diagonal can have different camera openings, corner radii and usable edge space.
+
+- **Shared phones** — Start with clear tempered glass SP-001 when several users need to read the same screen. Fit the actual case and press each corner into place. Look for edge lift, then check gestures, calls and the front sensor area.
+- **Business phones** — SP-002 uses a micro-louver layer to limit side views. Specify whether users work in portrait, landscape or both. Compare the same text head-on and from each side at fixed brightness. Record the viewing angle and distance. Check fingerprint unlock where applicable.
+- **Classroom tablets** — Compare SP-003 clear glass for reading with SP-004 textured film for handwriting. Read small type under classroom lighting, then write with the intended stylus tip. Check glare, line accuracy and drag with the same settings.
+
+**Tablet glass and protective shell** (SP-003 + TA-004). Specify the iPad A-number for each group. Approve a fitted sample before printing the same device label on the glass sleeve and case box.
 
 - [Custom Screen Protectors](https://portmotif.com/screen-protectors/) — Specify tempered glass, privacy filters or textured films for phone and tablet deployments. Confirm the cut, finish and installation kit for each device.
 - [Private Label Screen Protectors](https://portmotif.com/screen-protectors/private-label-screen-protectors/) — Plan a private label screen protector range with model-specific labels, installation kits and retail packaging. Compare samples and print minimums across device sizes.
@@ -2162,6 +2203,16 @@ USB-C identifies the connector. Confirm Power Delivery support and the offered p
 
 ## Car chargers
 
+#### How to specify a USB car charger for a fleet
+
+Group vehicles by outlet voltage and current limit. Then list the devices that must charge at the same time. A 12V socket limited to 8A has a 96W input ceiling, so it cannot deliver 100W to a laptop even before conversion losses.
+
+- **Driver handover** — CC-001 gives drivers a choice of USB-A or USB-C cables. Choose CC-002 to keep a retractable USB-C lead with the vehicle. Measure from the socket to the mounted phone. With the vehicle parked, check that the lead reaches without pulling across controls.
+- **Laptop and phone** — For CC-004, specify the minimum laptop power with the phone connected. The 100W rating covers the whole unit. Ask for separate output records at the intended 12V or 24V input. Check the laptop under its normal workload when the second port connects.
+- **Shared service vehicles** — CC-003 has two USB-C ports and one USB-A port. Identify the device that needs priority when all three ports are in use. Request the three-port allocation and a sustained-load test at the specified ambient temperature. Record any reduction in charging power.
+
+**Laptop charging in a service vehicle** (CC-004 + CB-002). For a 20V/5A target, check the vehicle outlet, laptop input profile and electronically marked cable together. Specify the cable route and finished length.
+
 - [OEM Car Chargers](https://portmotif.com/car-chargers/) — Specify USB car chargers for fleet vehicles and installation kits. Match the input voltage, port layout and output per device to the vehicle and equipment.
 - [Custom Car Chargers with Logo](https://portmotif.com/car-chargers/custom-car-chargers/) — Plan custom car chargers for dealerships, fleet teams and promotional gifts. Compare logo areas, printed boxes and cable options before requesting a proof.
 - [20W Dual Port USB Car Charger](https://portmotif.com/car-chargers/dual-port-usb-car-charger/) — A compact USB-C and USB-A adapter for dealership handovers and rental cars. The USB-C port has a 20W single-device rating. Check the split for two phones. CC-001. Single output: 20W USB-C reference. Connections: 1C + 1A (C = USB-C, A = USB-A). Socket input: 12-24V DC. USB-C PD: 5V/3A, 9V/2.22A or 12V/1.67A. USB-A QC: 5V/3A, 9V/2A or 12V/1.5A. Both ports: Request a two-device output table. Size and weight: 67 × 25 × 25 mm, 25 g reference. Request a product drawing, shared output table and reports matching the selected model.
@@ -2171,6 +2222,16 @@ USB-C identifies the connector. Confirm Power Delivery support and the offered p
 - [Car charger model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-car-chargers.pdf)
 
 ## Phone stands
+
+#### How to size a stand for a phone or tablet
+
+Measure the complete device with its case, battery pack and any attached strap. Use the thickest assembly to check the cradle opening and the heaviest assembly to test stability. These may be different devices.
+
+- **Shared workstations** — For PS-001, compare the cradle depth with the lower case edge. On PS-004, check the wider support with your largest tablet. Tap the upper corners in portrait and landscape. Check for base movement, hinge drift and the space below the charging port with the cable fitted.
+- **Handheld devices** — For PS-002, match the magnetic ring position to the case drawing. Check the distance to the camera surround. Fold the ring flat, then use it as a support on the intended surface. Check for rotation or sliding with the finished case installed.
+- **Fleet vehicles** — For PS-003, send a side view of the vent blade and the phone width with its case fitted. In a parked vehicle, check the clip, control clearance and driver visibility. Confirm the clamp avoids the side buttons and the mount stays clear of airbags.
+
+**Tablet stand for a shared workstation** (PS-004 + TA-004). Ask for a drawing showing the support depth. Check the rear strap and cable clearance with the tablet in its normal working position.
 
 - [Custom Phone Stands](https://portmotif.com/phone-stands/) — Compare desk stands, magnetic rings and vehicle mounts for device deployments. Specify the device dimensions, weight and mounting requirements for your production run.
 - [Custom Phone Stands with Logo](https://portmotif.com/phone-stands/custom-phone-stands/) — Plan custom phone stands with your logo for events, welcome kits and retail bundles. Compare imprint locations, packaging and proof requirements across four designs.
