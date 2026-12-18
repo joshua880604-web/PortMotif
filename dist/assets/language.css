@@ -1,0 +1,6 @@
+.site-header .dlang{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:34px;text-decoration:none;color:#24565a;font-weight:800;font-size:14px}
+.site-header .dlang:hover{text-decoration:underline}
+@media(min-width:1121px){.site-header .header-inner{gap:10px}.site-header .wide-nav{gap:clamp(9px,1vw,16px)}}
+@media(max-width:1199px){body[data-oem-ui] .site-header .wide-nav{display:none}body[data-oem-ui] .site-header .compact-nav{display:block;margin-left:auto}.site-header .header-inner{gap:9px}}
+@media(max-width:510px){.site-header .header-inner{gap:4px}.site-header .brand{font-size:1rem;gap:5px}.site-header .brand .mark{width:21px;height:21px}.site-header .header-quote{padding-inline:7px;font-size:12px}.site-header .dlang{font-size:12px;min-width:26px}.site-header .compact-nav summary{padding-inline:3px;font-size:13px}}
+@media(max-width:370px){.site-header .brand .mark{display:none}.site-header .header-inner{width:calc(100% - 22px)}}

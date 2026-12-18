@@ -3192,3 +3192,24 @@ State the fitted device mass, orientation, angle, duration and test surface. Req
 Request a side drawing showing the base, raised arm and loaded device at the working angle. Include cable clearance and tablet overhang. The two listed dimensions alone do not describe the occupied space.
 
 - [Phone stand model sheets (PDF)](https://portmotif.com/assets/details/PortMotif-phone-stands.pdf)
+
+## Deutsch
+
+- [OEM-Zubehör für Mobilgeräte aus Shenzhen](https://portmotif.com/de/) — Mobilzubehör nach Maß aus Shenzhen. Vergleichen Sie USB-C-Kabel, Ladegeräte, Handyhüllen und Tablet-Zubehör und fragen Sie Muster und Serienpreise an.
+- [Handyhüllen für Marken und Unternehmen](https://portmotif.com/de/handyhuellen/) — Planen Sie Ihre eigene Kollektion nach Modell, Material und Auflage. Jede Geräteversion hat eine eigene Passform und Druckfläche.
+- [USB-C-Datenkabel und Ladekabel](https://portmotif.com/de/usb-kabel/) — Vergleichen Sie USB-C-Datenkabel nach Stecker, Ladestrom und Übertragungsrate. Wählen Sie eine Ausführung für Ihr Gerät oder Ihr Ladeset.
+- [Tablet-Zubehör für iPad-Projekte](https://portmotif.com/de/tablet-zubehoer/) — Wählen Sie eine Schutzhülle für das Tablet, eine Tastatur oder einen Stift passend zur iPad-Modellnummer. Wir prüfen die Varianten je Gerätebestand.
+- [USB-C-Ladegeräte für OEM-Projekte](https://portmotif.com/de/ladegeraete/) — USB-C-Netzteile von 20 bis 100 W für Ihre Geräte. Die Referenzen zeigen US-Ausführungen. Für Deutschland prüfen wir EU-Stecker und Nachweise je Modell.
+- [Magnetische iPhone-Hülle mit klarem Rücken](https://portmotif.com/de/handyhuellen/magnetische-handyhuelle/) — Transparente magnetische Handyhülle für iPhone-Projekte. Wählen Sie Modell und Rahmenfarbe und prüfen Sie den Magnetring mit Ihrem Zubehör.
+- [Handyhüllen mit Firmenlogo](https://portmotif.com/de/handyhuellen/mit-firmenlogo/) — Bedruckte iPhone-Hüllen für Unternehmen und Eigenmarken. Senden Sie Motiv, Gerätemodelle und Auflage für ein Angebot mit Musterprüfung.
+- [USB-C-Kabel mit 100 W und 5 A](https://portmotif.com/de/usb-kabel/usb-c-kabel-100w/) — Geflochtenes USB-C-Datenkabel für bis zu 100 W mit kompatiblem Netzteil und Endgerät. Die Datenrate entspricht USB 2.0.
+- [Einziehbares USB-C-Ladekabel](https://portmotif.com/de/usb-kabel/einziehbares-ladekabel/) — Einziehbares Ladekabel für Reise- und Gerätesets. Der Aufrollmechanismus verstaut das USB-C-Kabel zwischen den Einsätzen.
+- [iPad-Hülle mit Tastatur und Trackpad](https://portmotif.com/de/tablet-zubehoer/ipad-huelle-mit-tastatur/) — Tablet-Hülle mit Tastatur für iPad (A16) und iPad der 10. Generation. Die magnetische Konstruktion verbindet Tastatur und Multi-Touch-Trackpad.
+- [USB-C-Kabelbelegung und Pinbelegung](https://portmotif.com/de/ratgeber/usb-c-kabelbelegung/) — Welche Kontakte führen Strom, welche übertragen Daten? Die Grafik zeigt die Pinbelegung einer voll bestückten USB-C-Buchse von vorn.
+- [USB 2.0 vs. 3.0 bei USB-C-Kabeln](https://portmotif.com/de/ratgeber/usb-2-0-vs-3-0/) — USB 2.0 erreicht bis zu 480 Mbit/s, USB 3.0 bis zu 5 Gbit/s. Ein USB-C-Stecker allein verrät weder die Datenrate noch die mögliche Ladeleistung.
+- [Wie funktioniert eine Handyhülle mit Magnet?](https://portmotif.com/de/ratgeber/handyhuelle-mit-magnet/) — Ein Magnetring richtet die Hülle an einem passenden Zubehörteil aus. Entscheidend für die Auswahl sind Position, Abstand und die Kombination aus Telefon, Hülle und Zubehör.
+- [OEM-Zubehör nach Ihrer Spezifikation](https://portmotif.com/de/oem-fertigung/) — Von der Gehäusefarbe bis zum bedruckten Karton legen Sie fest, welche Teile wir für Ihre Marke anpassen sollen.
+- [Qualitätskontrolle für Mobilzubehör](https://portmotif.com/de/qualitaetskontrolle/) — Legen Sie messbare Kriterien für Muster und Serie fest. Jeder Prüfbericht sollte der bestellten Modellversion und dem Zielmarkt zugeordnet sein.
+- [Produktionsplanung in Shenzhen](https://portmotif.com/de/produktion/) — Planen Sie den Tagesbedarf für 40 Referenzmodelle und stimmen Sie Material, Muster, Prüfumfang und Liefertermin auf Ihren Auftrag ab.
+- [Häufige Fragen zum Einkauf](https://portmotif.com/de/faq/) — Antworten zu Mindestmengen, Mustern, technischen Änderungen und Lieferterminen bei PortMotif.
+- [Angebot anfordern](https://portmotif.com/de/angebot-anfordern/) — Fordern Sie ein Angebot für ein einzelnes Modell oder mehrere Varianten an. Erstellen Sie einen E-Mail-Entwurf mit technischen Daten und optionalen Anlagen.
