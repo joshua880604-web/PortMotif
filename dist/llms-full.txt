@@ -1,6 +1,6 @@
 # PortMotif OEM catalog and purchasing guide
 
-> PortMotif coordinates product selection, samples, packaging and made-to-order production for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories, screen protectors and phone stands.
+> PortMotif works with partner factories in Shenzhen, China. Available capacity is confirmed for each production order. PortMotif coordinates product selection, samples, packaging and made-to-order production for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories, screen protectors and phone stands.
 
 All products require production. PortMotif holds no finished inventory for immediate dispatch. Catalog models are references for specifications and project quotations. Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
@@ -15,7 +15,7 @@ All products require production. PortMotif holds no finished inventory for immed
 
 ### [Made-to-Order Mobile Accessories](https://portmotif.com/)
 
-All chargers, cables, cases and tablet accessories are made to order. We hold no finished stock. Send your specifications, quantities and target date for a production quote.
+Our Shenzhen factory network produces chargers, cables, cases and tablet accessories to order. [Calculate required output](https://portmotif.com/#capacity). We hold no finished stock. Send your specifications, quantities and target date for a production quote.
 
 - **Specifications** — List quantities by model. For a charger and cable bundle, specify both connector ends and the output you need.
 - **Customization and samples** — Share logo placement, colors and pack design. Ask for a sample of the exact configuration before approving a production run.
@@ -23,7 +23,7 @@ All chargers, cables, cases and tablet accessories are made to order. We hold no
 
 ### [Made-to-order accessory projects](https://portmotif.com/about/)
 
-PortMotif works with procurement teams, equipment brands and system integrators on made-to-order mobile accessories. Every order requires production. We hold no finished stock.
+PortMotif works with a network of partner factories in Shenzhen, China. We coordinate samples, production and quality checks for equipment brands, procurement teams and system integrators. All orders require production.
 
 For vendor onboarding, distinguish company records from product-specific evidence. Match the order code, drawing revision, sample and supporting documents. Confirm first-order timing separately from forecast demand.
 
@@ -38,7 +38,20 @@ Suppose you need 100 charger kits, 20 spare cables and 40 phone cases. After rev
 
 ### [Coordinating a mixed accessory order](https://portmotif.com/manufacturing-partners/)
 
-A single order can include individually packed items, bundled kits and spare parts. PortMotif checks each item separately, then brings the sample, packaging and delivery requirements together.
+Our Shenzhen factory network supports orders across eight accessory categories. We check available production time for each model, then plan kit assembly, inspection and delivery around the last component to be ready.
+
+#### Production planning examples
+
+Illustrative throughput requirements only. These figures do not represent installed or available capacity, order minimums or delivery commitments.
+
+- Phone chargers — 10,000 units over 20 production days would require 500 units per day. Check power components, load test stations and aging time. Separate plug versions may need different assembly slots.
+- USB-C cables — 30,000 units over 20 production days would require 1,500 units per day. Check connector supply, braiding, overmolding and electrical test time for each length.
+- Phone cases — 20,000 units over 20 production days would require 1,000 units per day. Check mold availability, color changes, printing and finish approval for each shell.
+- Tablet accessories — 3,000 units over 20 production days would require 150 units per day. Match each shell to a device. Allow for keyboard layout changes, functional checks and battery paperwork where applicable.
+- Wireless chargers — 5,000 units over 20 production days would require 250 units per day. Check coil and controller supply, alignment fixtures and charging tests for the intended devices.
+- Car chargers — 8,000 units over 20 production days would require 400 units per day. Check power boards, connector parts and simultaneous load tests at the requested vehicle input.
+- Screen protectors — 40,000 units over 20 production days would require 2,000 units per day. Check cutting and edge finishing, coating, inspection and packing of installation kits.
+- Phone stands — 6,000 units over 20 production days would require 300 units per day. Check molded or machined parts, hinge assembly, stability tests and individual packaging.
 
 - **Model requirements** — We check the requested configuration against the model specification. A 65W charger, for example, needs a matching plug and an output table for the intended devices. A case needs a mold for the exact phone.
 - **Minimums & pricing** — Ask for separate figures for each model, color, artwork revision and package. Shared packaging may have a different minimum from the items inside it.

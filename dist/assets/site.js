@@ -413,6 +413,21 @@ if (form) {
     params.get("docs") === "1" && "Please list available compliance documents for this model.",
     params.get("oem") === "1" && "Please include logo and packaging options with minimum quantities."
   ] : [];
+  const runDays = params.get("days");
+  const capacityRequest = fromDetail && quantity && params.get("source") === "capacity" &&
+    /^[1-9]\d{0,2}$/.test(runDays) && Number(runDays) <= 365;
+  function productionTarget(model, count) {
+    const span = runDays + (runDays === "1" ? " production day" : " production days");
+    if (!model || !count) return "Please check capacity for the requested items over " + span + ".";
+    const rate = Math.ceil(count / Number(runDays));
+    return "Please check capacity for " + model + " over " + span + ". The daily target is " +
+      rate + (rate === 1 ? " unit per day" : " units per day") + " (rounded up).";
+  }
+  let targetNote = capacityRequest ? productionTarget(products[0], quantity) : "";
+  if (targetNote) {
+    extras.push(targetNote,
+      "Please confirm the earliest available start, material lead time, inspection and packing dates, and whether split deliveries are needed.");
+  }
   const isCustom = fromDetail && params.get("brief") === "custom";
   const customFields = [];
   let companion = null;
@@ -518,7 +533,18 @@ if (form) {
     [row.querySelector("select").value, row.querySelector('[name="quantity"]').value,
      row.querySelector('[name="variant"]').value, row.querySelector('[name="casepack"]').value]);
   const startingLines = JSON.stringify(selectionKey());
+  function updateProductionTarget() {
+    // Only replace the generated line. Preserve any additional buyer instructions.
+    if (!targetNote || !notesField.value.split("\n").includes(targetNote)) return;
+    const row = lines.children.length === 1 && lines.firstElementChild;
+    const next = productionTarget(row && row.querySelector("select").value,
+      row && row.querySelector('[name="quantity"]').valueAsNumber);
+    if (targetNote === next) return;
+    notesField.value = notesField.value.split("\n").map(line => line === targetNote ? next : line).join("\n");
+    targetNote = next;
+  }
   function flagChange() {
+    updateProductionTarget();
     const changed = initialNotes && notesField.value === initialNotes && JSON.stringify(selectionKey()) !== startingLines;
     reviewHint.hidden = !changed;
     reviewHint.textContent = changed ? "Your product lines changed. Check that the quantities, models and packing instructions in the notes still match." : "";
@@ -536,7 +562,7 @@ if (form) {
     if (event.target.id === "paste-input") return;
     if (event.target.name === "sku") refreshReview();
   });
-  document.querySelector("#add-line").addEventListener("click", () => addLine().focus());
+  document.querySelector("#add-line").addEventListener("click", () => { addLine().focus(); flagChange(); });
 
   // Spreadsheet rows stay in memory until explicitly added. Clipboard content
   // is always rendered as text and never treated as HTML or a formula.
@@ -758,6 +784,7 @@ if (form) {
   }
   form.addEventListener("submit", event => {
     event.preventDefault();
+    updateProductionTarget();
     const data = new FormData(form);
     const requests = Array.from(lines.children, row => {
       const option = row.querySelector("select").selectedOptions[0];
