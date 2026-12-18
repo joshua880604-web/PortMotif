@@ -1,6 +1,6 @@
 # PortMotif OEM catalog and purchasing guide
 
-> PortMotif works with partner factories in Shenzhen, China. Available capacity is confirmed for each production order. PortMotif coordinates product selection, samples, packaging and made-to-order production for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories, screen protectors and phone stands.
+> PortMotif is an OEM mobile accessories supplier in Shenzhen, China. We confirm production capacity and lead time for each order. PortMotif coordinates product selection, samples, packaging and made-to-order production for phone chargers, wireless chargers, car chargers, USB-C cables, phone cases, tablet accessories, screen protectors and phone stands.
 
 All products require production. PortMotif holds no finished inventory for immediate dispatch. Catalog models are references for specifications and project quotations. Product images are concept renders. Confirm the exact variant and sample before production. Minimum order quantities (MOQs), price, lead time and document coverage depend on the model, packaging and destination. Example orders illustrate how to prepare a request.
 
@@ -15,15 +15,15 @@ All products require production. PortMotif holds no finished inventory for immed
 
 ### [Made-to-Order Mobile Accessories](https://portmotif.com/)
 
-Our Shenzhen factory network produces chargers, cables, cases and tablet accessories to order. [Calculate required output](https://portmotif.com/#capacity). We hold no finished stock. Send your specifications, quantities and target date for a production quote.
+PortMotif supplies custom chargers, USB-C cables, phone cases and tablet accessories for global brands and industrial buyers. [Calculate required output](https://portmotif.com/#capacity). We hold no finished stock. Send your specifications, quantities and target date for a production quote.
 
 - **Specifications** — List quantities by model. For a charger and cable bundle, specify both connector ends and the output you need.
 - **Customization and samples** — Share logo placement, colors and pack design. Ask for a sample of the exact configuration before approving a production run.
 - **Quality and documentation** — Specify the destination market and inspection criteria. We check which test reports and compliance documents cover the selected model.
 
-### [Made-to-order accessory projects](https://portmotif.com/about/)
+### [Your OEM Mobile Accessories Supplier in Shenzhen](https://portmotif.com/about/)
 
-PortMotif works with a network of partner factories in Shenzhen, China. We coordinate samples, production and quality checks for equipment brands, procurement teams and system integrators. All orders require production.
+PortMotif supplies made-to-order mobile accessories for international brands, distributors and industrial buyers. You can specify materials, finishes, branding and packaging for each model.
 
 For vendor onboarding, distinguish company records from product-specific evidence. Match the order code, drawing revision, sample and supporting documents. Confirm first-order timing separately from forecast demand.
 
@@ -36,13 +36,13 @@ Suppose you need 100 charger kits, 20 spare cables and 40 phone cases. After rev
 - **Sample and print** — A longer coil may need a deeper insert. We check the fit with the charger in place. Your team reviews the revised cable, box dimensions and length printed on the sleeve.
 - **Shipment** — Ask for revised carton measurements and a new freight estimate. If the phone cases are ready first, compare sending them separately with waiting for the kits.
 
-### [Coordinating a mixed accessory order](https://portmotif.com/manufacturing-partners/)
+### [OEM Manufacturing Capabilities](https://portmotif.com/manufacturing-capabilities/)
 
-Our Shenzhen factory network supports orders across eight accessory categories. We check available production time for each model, then plan kit assembly, inspection and delivery around the last component to be ready.
+Combine products from eight accessory categories in one order. We review specifications, sample approvals and production time for each model. For kits, the last component to be ready determines when assembly and inspection can start.
 
 #### Production checks by category
 
-The [production calculator](https://portmotif.com/#capacity) estimates the daily output required for a buyer’s quantity and production window. Our Shenzhen factory partners confirm capacity and timing per order.
+The [production calculator](https://portmotif.com/#capacity) estimates the daily output required for a buyer’s quantity and production window. We confirm capacity and timing for each order.
 
 - Phone chargers — Check power components, load test stations and aging time. Separate plug versions may need different assembly slots.
 - USB-C cables — Check connector supply, braiding, overmolding and electrical test time for each length.
@@ -360,7 +360,7 @@ List the SKU, quantity per version, customization, destination and any sample or
 
 ### [Contact PortMotif](https://portmotif.com/contact/)
 
-Contact PortMotif in China about accessory production projects, private label packaging, samples, shipping or an existing purchase.
+Contact PortMotif in Shenzhen, China, about OEM mobile accessories, private label packaging, samples, shipping or an existing order.
 
 Email [PortMotif](mailto:sales@hontan.com.cn). Review the draft and send it from your email application.
 
