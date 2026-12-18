@@ -40,18 +40,18 @@ Suppose you need 100 charger kits, 20 spare cables and 40 phone cases. After rev
 
 Our Shenzhen factory network supports orders across eight accessory categories. We check available production time for each model, then plan kit assembly, inspection and delivery around the last component to be ready.
 
-#### Production planning examples
+#### Production checks by category
 
-Illustrative throughput requirements only. These figures do not represent installed or available capacity, order minimums or delivery commitments.
+The [production calculator](https://portmotif.com/#capacity) estimates the daily output required for a buyer’s quantity and production window. Our Shenzhen factory partners confirm capacity and timing per order.
 
-- Phone chargers — 10,000 units over 20 production days would require 500 units per day. Check power components, load test stations and aging time. Separate plug versions may need different assembly slots.
-- USB-C cables — 30,000 units over 20 production days would require 1,500 units per day. Check connector supply, braiding, overmolding and electrical test time for each length.
-- Phone cases — 20,000 units over 20 production days would require 1,000 units per day. Check mold availability, color changes, printing and finish approval for each shell.
-- Tablet accessories — 3,000 units over 20 production days would require 150 units per day. Match each shell to a device. Allow for keyboard layout changes, functional checks and battery paperwork where applicable.
-- Wireless chargers — 5,000 units over 20 production days would require 250 units per day. Check coil and controller supply, alignment fixtures and charging tests for the intended devices.
-- Car chargers — 8,000 units over 20 production days would require 400 units per day. Check power boards, connector parts and simultaneous load tests at the requested vehicle input.
-- Screen protectors — 40,000 units over 20 production days would require 2,000 units per day. Check cutting and edge finishing, coating, inspection and packing of installation kits.
-- Phone stands — 6,000 units over 20 production days would require 300 units per day. Check molded or machined parts, hinge assembly, stability tests and individual packaging.
+- Phone chargers — Check power components, load test stations and aging time. Separate plug versions may need different assembly slots.
+- USB-C cables — Check connector supply, braiding, overmolding and electrical test time for each length.
+- Phone cases — Check mold availability, color changes, printing and finish approval for each shell.
+- Tablet accessories — Match each shell to a device. Allow for keyboard layout changes, functional checks and battery paperwork where applicable.
+- Wireless chargers — Check coil and controller supply, alignment fixtures and charging tests for the intended devices.
+- Car chargers — Check power boards, connector parts and simultaneous load tests at the requested vehicle input.
+- Screen protectors — Check cutting and edge finishing, coating, inspection and packing of installation kits.
+- Phone stands — Check molded or machined parts, hinge assembly, stability tests and individual packaging.
 
 - **Model requirements** — We check the requested configuration against the model specification. A 65W charger, for example, needs a matching plug and an output table for the intended devices. A case needs a mold for the exact phone.
 - **Minimums & pricing** — Ask for separate figures for each model, color, artwork revision and package. Shared packaging may have a different minimum from the items inside it.
