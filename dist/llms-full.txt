@@ -352,9 +352,11 @@ Ask for the coverage period, start date, exclusions, claim process and freight r
 
 ### [Request a quote](https://portmotif.com/request-a-quote/)
 
-Request an OEM production quote with specifications, quantities, destination and target delivery date. Paste a product list and review each variant before sending.
+Prepare a quick inquiry or an engineering RFQ for custom mobile accessories. Include model quantities, technical drawings and compliance needs in an email draft.
 
-Paste up to 120 rows at a time from a spreadsheet. Use tab-separated columns for the PortMotif SKU, quantity, optional specification and optional packaging. Preview rows before adding them. Repeated versions remain separate for review.
+[Quick inquiry](https://portmotif.com/request-a-quote/#quick-inquiry) accepts a product description without a model code. For a new design, use the [engineering RFQ](https://portmotif.com/request-a-quote/#engineering-rfq) and select Custom product. Annual volume, target price and document requirements are optional. Supporting files are included locally in a downloadable email draft. Request an NDA before sharing confidential files.
+
+Paste up to 120 rows at a time from a spreadsheet. Use CUSTOM and a specification for products outside the catalog. Use tab-separated columns for the PortMotif SKU, quantity, optional specification and optional packaging. Preview rows before adding them. Repeated versions remain separate for review.
 
 List the SKU, quantity per version, customization, destination and any sample or document requirements. To combine categories, select models and use Save in this tab. Review the saved list and add quantities. The quote tool prepares a draft. Send it from your email application to complete the inquiry.
 

@@ -1,34 +1,55 @@
-// A portable draft for clients with mailto length limits. Do not send anything.
+// Build a portable draft on the buyer's device. No network requests.
 (() => {
-  const address = document.getElementById('sales-address')?.textContent.trim();
+  const address = document.querySelector('#quick-form')?.dataset.recipient ||
+    document.getElementById('sales-address')?.textContent.trim();
   if (!address || !/^[a-z0-9._+-]+@[a-z0-9.-]+$/i.test(address)) return;
+  function encode(bytes) {
+    const lines = [];
+    for (let i=0; i<bytes.length; i+=57) lines.push(btoa(String.fromCharCode(...bytes.subarray(i,i+57))));
+    return lines.join('\r\n');
+  }
+  async function message(subject,text,files) {
+    const safe = subject.replace(/[^\x20-\x7e]/g,' ').slice(0,120);
+    const lines=['X-Unsent: 1','To: '+address,'Subject: '+safe,'MIME-Version: 1.0'];
+    const boundary = 'portmotif-'+Date.now();
+    if (files.length) lines.push('Content-Type: multipart/mixed; boundary="'+boundary+'"','','--'+boundary);
+    lines.push('Content-Type: text/plain; charset=UTF-8','Content-Transfer-Encoding: base64','',
+      encode(new TextEncoder().encode(text.replace(/\r\n?|\n/g,'\r\n'))));
+    for (const file of files) {
+      const name = encodeURIComponent(file.name).replace(/['()*]/g,c=>'%'+c.charCodeAt(0).toString(16));
+      lines.push('--'+boundary, 'Content-Type: application/octet-stream',
+        "Content-Disposition: attachment; filename*=UTF-8''"+name,
+        'Content-Transfer-Encoding: base64','',encode(new Uint8Array(await file.arrayBuffer())));
+    }
+    if (files.length) lines.push('--'+boundary+'--');
+    return new Blob([lines.join('\r\n')+'\r\n'], {type:'message/rfc822'});
+  }
   for (const button of document.querySelectorAll('[data-draft-file]')) {
-    const quote=button.dataset.draftFile === 'quote-text';
+    const quote=button.dataset.draftFile==='quote-text';
+    const quick=button.dataset.draftFile==='quick-text';
     const body=document.getElementById(button.dataset.draftFile);
-    const status=document.getElementById(quote?'quote-status':'contact-status');
-    const open=document.getElementById(quote?'open-quote-email':'contact-open');
+    const status=document.getElementById(quote?'quote-status':quick?'quick-status':'contact-status');
+    const open=document.getElementById(quote?'open-quote-email':quick?'quick-open':'contact-open');
     if (!body || typeof TextEncoder==='undefined') continue;
     button.hidden=false;
-    button.addEventListener('click',()=>{
+    button.addEventListener('click',async ()=>{
       if(!body.value || !open.hasAttribute('href'))return;
+      button.disabled=true;
       try {
+        const text=body.value;
         const subject=new URL(open.href).searchParams.get('subject')||'PortMotif inquiry';
-        // Keep the headers independent of user input, including non-ASCII product notes.
-        const safe=subject.replace(/[^\x20-\x7e]/g,' ').slice(0,120);
-        const bytes=new TextEncoder().encode(body.value.replace(/\r\n?|\n/g,'\r\n'));
-        const lines=['X-Unsent: 1','To: '+address,'Subject: '+safe,'MIME-Version: 1',
-          'Content-Type: text/plain; charset=UTF-8','Content-Transfer-Encoding: base64',''];
-        for(let i=0;i<bytes.length;i+=57)lines.push(btoa(String.fromCharCode(...bytes.subarray(i,i+57))));
-        const file=new Blob([lines.join('\r\n')+'\r\n'],{type:'message/rfc822'});
+        const files=quote ? Array.from(document.getElementById('rfq-files').files) : [];
+        const blob=await message(subject,text,files);
+        if (!body.value || body.value!==text) return;
         const a=document.createElement('a');
         a.download=quote?'PortMotif-quote.eml':'PortMotif-inquiry.eml';
-        a.href=URL.createObjectURL(file);
+        a.href=URL.createObjectURL(blob);
         a.click();
         setTimeout(()=>URL.revokeObjectURL(a.href),30000);
-        status.textContent='Open the file in a compatible email app, check the recipient and send. If it opens read-only, copy the text into a new email.';
+        status.textContent='Open the file in a compatible email app, review it and send. If it opens read-only, copy the text and attach files manually.';
       } catch {
-        status.textContent='Could not create the email file. Copy the text into a new email instead.';
-      }
+        status.textContent='Could not create the email file. Copy the text and attach any files in your email app.';
+      } finally { button.disabled=false; }
     });
   }
 })();

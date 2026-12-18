@@ -25,12 +25,12 @@ if (form) {
       const n = Number(row.querySelector('input[name="quantity"]').value);
       const remove = row.querySelector(".remove-line");
       remove.setAttribute("aria-label", "Remove line " + (i + 1) + (sku ? " (" + sku + ")" : ""));
-      if (!sku || !Number.isInteger(n) || n < 1 || n > 999999999) pending++;
+      if (!sku || (sku === "CUSTOM" && !row.querySelector('[name="variant"]').value.trim()) || !Number.isInteger(n) || n < 1 || n > 999999999) pending++;
       else units += n;
     });
     const count = rows.length;
     summary.textContent = count + (count === 1 ? " product line" : " product lines") +
-      (pending ? " · Choose a product and quantity for " + pending + (pending === 1 ? " line." : " lines.")
+      (pending ? " · Complete product details and quantity for " + pending + (pending === 1 ? " line." : " lines.")
                : " · " + units.toLocaleString("en-US") + (units === 1 ? " unit total" : " units total"));
   }
 
@@ -63,7 +63,13 @@ if (form) {
       copy.querySelector('[name="variant"]').select();
       copy.querySelector('[name="variant"]').dispatchEvent(new Event("input", {bubbles:true}));
     });
+    const checkSpec = () => notes.setCustomValidity(select.value === "CUSTOM" && !notes.value.trim()
+      ? "Describe the custom product or give a drawing reference." : "");
+    notes.addEventListener("input", checkSpec);
     function updateVariant() {
+      const custom = select.value === "CUSTOM";
+      notes.required = custom;
+      row.querySelector(".spec-caption").textContent = custom ? "Product description or drawing reference" : "Variant or specification (optional)";
       const chosen = select.selectedOptions[0];
       preview.hidden = !chosen.dataset.path;
       if (!preview.hidden) {
@@ -77,6 +83,7 @@ if (form) {
       notes.placeholder = select.selectedOptions[0].dataset.hint || "Model, color or other requirements";
       pack.value = packsBySku.get(select.value) || "";
       notes.value = variantsBySku.get(select.value) || "";
+      checkSpec();
     }
     updateVariant();
     notes.addEventListener("input", () => variantsBySku.set(select.value, notes.value));
@@ -554,13 +561,22 @@ if (form) {
     invalidateDraft();
     if (event.target.id === "paste-input") return;
     if (lines.contains(event.target)) refreshReview();
-    if (event.target.name === "sku" || event.target.name === "quantity") summarize();
+    if (event.target.name === "sku" || event.target.name === "quantity" || event.target.name === "variant") summarize();
     flagChange();
   });
   form.addEventListener("change", event => {
     invalidateDraft();
     if (event.target.id === "paste-input") return;
     if (event.target.name === "sku") refreshReview();
+  });
+  document.querySelector("#add-custom").addEventListener("click", () => {
+    const empty = Array.from(lines.children).find(row =>
+      [...row.querySelectorAll("input,select,textarea")].every(field => !field.value && !field.validity.badInput));
+    const select = empty ? empty.querySelector("select") : addLine("CUSTOM");
+    select.value = "CUSTOM";
+    select.dispatchEvent(new Event("change", {bubbles:true}));
+    summarize();
+    select.closest(".quote-line").querySelector('[name="variant"]').focus();
   });
   document.querySelector("#add-line").addEventListener("click", () => { addLine().focus(); flagChange(); });
 
@@ -680,6 +696,7 @@ if (form) {
         first = false;
         let issue;
         if (fields.length < 2 || fields.length > 4) issue = "Use 2 to 4 tab-separated columns.";
+        else if (sku === "CUSTOM" && !variant.trim()) issue = "Enter a description in the specification column for a custom product.";
         else if (!validProducts.has(sku)) issue = "Use a PortMotif model code such as CH-003.";
         else if (!/^[1-9]\d{0,8}$/.test(qty)) issue = "Enter a whole quantity from 1 to 999999999 without separators.";
         else if (variant.length > 180 || pack.length > 160) issue = "Keep the specification within 180 characters and packaging within 160.";
@@ -778,7 +795,9 @@ if (form) {
 
   function projectDetails(data) {
     return [["application","Application"],["revision","Part or drawing revision"],
-      ["stage","Project stage"],["target","Target delivery date"]]
+      ["stage","Project stage"],["target","Target delivery date"],
+      ["annual","Estimated annual volume (units)"],["budget","Target unit price"],
+      ["certs","Required certifications or reports"]]
       .filter(([key]) => data.get(key)?.trim())
       .map(([key, label]) => label + ": " + data.get(key).trim());
   }
@@ -806,6 +825,8 @@ if (form) {
       "",
       "Specifications or packaging requirements",
       ...projectDetails(data),
+      ...(data.has("nda") ? ["Please arrange an NDA before we exchange confidential materials."] : []),
+      ...Array.from(document.querySelector("#rfq-files").files, file => "Supporting file: " + file.name.replace(/[\r\n]/g," ")),
       "Please confirm the minimum quantity, sample terms and production lead time for each version.",
       ...(data.get("requirements").trim() ? [data.get("requirements").trim()] : []),
       ...(termsCheck.checked ? ["", "Please confirm in writing for each version:",
@@ -818,11 +839,22 @@ if (form) {
     const subject = encodeURIComponent("PortMotif OEM production RFQ");
     const prefix = `mailto:${recipient}?subject=${subject}`;
     const encoded = `${prefix}&body=${encodeURIComponent(draft.value.replace(/\n/g, "\r\n"))}`;
-    const hasBody = encoded.length <= 1900;
+    const withFiles = document.querySelector("#rfq-files").files.length > 0;
+    const hasBody = !withFiles && encoded.length <= 1900;
+    emailDraft.hidden = !hasBody;
+    pasteHelp.textContent = withFiles
+      ? "Download the email draft to include your files. Open it in a compatible email app and review the attachments before sending."
+      : "This request is too long for an email link. Download the full email draft or copy the text into your email app.";
+    const download = result.querySelector("[data-draft-file]");
+    download.textContent = withFiles ? "Download email with files (.eml)" : "Download email file (.eml)";
+    download.className = hasBody ? "text-button" : "button";
+    const actions = result.querySelector(".actions");
+    if (hasBody) actions.append(download);
+    else actions.prepend(download);
     emailDraft.href = hasBody ? encoded : prefix;
-    emailDraft.textContent = hasBody ? "Open email draft" : "Open email app (subject only)";
+    emailDraft.textContent = "Open email draft";
     emailDraft.classList.toggle("secondary", !hasBody);
-    document.querySelector("#copy-quote").classList.toggle("secondary", hasBody);
+    document.querySelector("#copy-quote").classList.add("secondary");
     result.hidden = false;
     pasteHelp.hidden = hasBody;
     status.textContent = "";
@@ -940,6 +972,7 @@ if (form) {
       const items=rows.map(rowValues);
       for(let i=0;i<items.length;i++){
         if(!items[i].sku){rows[i].querySelector('select').reportValidity();return;}
+        if(items[i].sku==="CUSTOM" && !rows[i].querySelector('[name="variant"]').reportValidity())return;
         const qty=rows[i].querySelector('[name="quantity"]');
         if((qty.value||qty.validity.badInput)&&!qty.reportValidity())return;
         if(qty.value)items[i].qty=String(qty.valueAsNumber);

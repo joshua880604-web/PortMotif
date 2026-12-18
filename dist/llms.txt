@@ -19,7 +19,7 @@ All products require production. PortMotif holds no finished inventory for immed
 - [From specification to shipment](https://portmotif.com/order-process/) — Plan an OEM accessory order from samples to shipment. Check payment terms, pilot quantities, inspection limits, production release and delivery records.
 - [Shipping & delivery](https://portmotif.com/shipping-delivery/) — Estimate carton volume, gross and chargeable weight for OEM accessory orders. Compare split shipments, freight methods and delivery terms from China.
 - [OEM procurement FAQ](https://portmotif.com/faq/) — Review the made-to-order process, production minimums, sample approval, inspection documents, packaging and delivery for OEM projects.
-- [Request a quote](https://portmotif.com/request-a-quote/) — Request an OEM production quote with specifications, quantities, destination and target delivery date. Paste a product list and review each variant before sending.
+- [Request a quote](https://portmotif.com/request-a-quote/) — Prepare a quick inquiry or an engineering RFQ for custom mobile accessories. Include model quantities, technical drawings and compliance needs in an email draft.
 - [Contact PortMotif](https://portmotif.com/contact/) — Contact PortMotif in Shenzhen, China, about OEM mobile accessories, private label packaging, samples, shipping or an existing order.
 
 ## Product categories

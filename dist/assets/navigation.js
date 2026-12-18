@@ -4,6 +4,9 @@ if (mobileMenu) {
   function dismissOutside(event) {
     if (mobileMenu.open && !mobileMenu.contains(event.target)) mobileMenu.open = false;
   }
+  mobileMenu.addEventListener("click", event => {
+    if (event.target.closest("a")) mobileMenu.open = false;
+  });
   document.addEventListener("click", dismissOutside);
   document.addEventListener("focusin", dismissOutside);
   document.addEventListener("keydown", event => {
@@ -30,7 +33,7 @@ if (header && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
   const here = document.querySelector('#quote-form');
   const label = link && link.textContent;
   const original = link && link.getAttribute("href");
-  const valid = x => x && typeof x.sku === 'string' && /^(?:(?:CB|CH|PC|TA)-00[1-6]|(?:WC|SP|CC|PS)-00[1-4])$/.test(x.sku)
+  const valid = x => x && typeof x.sku === 'string' && /^(?:CUSTOM|(?:CB|CH|PC|TA)-00[1-6]|(?:WC|SP|CC|PS)-00[1-4])$/.test(x.sku)
     && typeof x.variant === 'string' && x.variant.length <= 180
     && typeof x.pack === 'string' && x.pack.length <= 160
     && typeof x.qty === 'string' && (x.qty === '' || (/^[1-9]\d{0,8}$/).test(x.qty));
@@ -49,7 +52,7 @@ if (header && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
     link.textContent = n ? "Saved (" + n + ")" : label;
     if (n) link.setAttribute('aria-label','Review saved quote, ' + n + (n===1?' line':' lines'));
     else link.removeAttribute('aria-label');
-    link.href = here ? '#saved-list' : n ? '/request-a-quote/#saved-list' : original;
+    link.href = here ? (n ? '#saved-list' : '#inquiry-type') : n ? '/request-a-quote/#saved-list' : original;
   }
   function write(data) {
     try {
@@ -66,8 +69,7 @@ if (header && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
   window.addEventListener('pageshow',update);
 })();
 
-const chargerMenu = document.querySelector('.charger-menu');
-if (chargerMenu) {
+for (const chargerMenu of document.querySelectorAll('.wide-nav details')) {
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && chargerMenu.open) {
       chargerMenu.open = false;
