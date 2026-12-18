@@ -124,3 +124,16 @@ body .capacity-band :is(label,select){min-width:0;max-width:100%}
  .home .process-cards>a>b{grid-column:1 / -1;width:fit-content;max-width:none;white-space:nowrap}
  body[data-oem-ui] footer.footer .footer-inner.buyer-footer>div:not(:first-child){display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 }
+@media(min-width:1051px){.dfour{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.dfour .dcard div{padding:18px}.dpage main .dfour .dcard h2{font-size:1.14rem}}
+@media(max-width:1050px){.dfour{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.dfour{grid-template-columns:1fr}}
+@media(min-width:1200px){.site-header .wide-nav{gap:clamp(13px,1.22vw,22px)}}
+@media(min-width:951px){.dpage main .dproduct h1{font-size:clamp(2.25rem,3.05vw,3rem);hyphens:manual}}
+.dpage main .dproduct h1{overflow-wrap:normal;word-break:normal}
+@media(max-width:420px){.dpage main .dproduct h1{overflow-wrap:anywhere;font-size:1.68rem}}
+.dpage .dcatpdf{display:inline-flex;min-height:44px;align-items:center;margin:-20px 0 18px;text-underline-offset:4px;font-size:.925rem;font-weight:700;color:#20565d}
+@media(max-width:580px){
+ .footer .buyer-footer>div:nth-child(2){grid-column:1;grid-row:2/4}
+ .footer .buyer-footer>div:nth-child(3){grid-column:2;grid-row:2}
+ .footer .buyer-footer>div:last-child{grid-column:2;grid-row:3}
+}
