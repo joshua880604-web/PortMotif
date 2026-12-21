@@ -193,3 +193,12 @@ All products require production. PortMotif holds no finished inventory for immed
 - [Produktionsplanung in Shenzhen](https://portmotif.com/de/produktion/) — Planen Sie den Tagesbedarf für 40 Referenzmodelle und stimmen Sie Material, Muster, Prüfumfang und Liefertermin auf Ihren Auftrag ab.
 - [Häufige Fragen zum Einkauf](https://portmotif.com/de/faq/) — Antworten zu Mindestmengen, Mustern, technischen Änderungen und Lieferterminen bei PortMotif.
 - [Angebot anfordern](https://portmotif.com/de/angebot-anfordern/) — Fordern Sie ein Angebot für ein einzelnes Modell oder mehrere Varianten an. Erstellen Sie einen E-Mail-Entwurf mit technischen Daten und optionalen Anlagen.
+
+## Ressources en français
+
+- [PortMotif en français](https://portmotif.com/fr/)
+- [Guides techniques](https://portmotif.com/fr/guides/)
+- [Planification de la production](https://portmotif.com/fr/planification-production/)
+- [Contrôle qualité](https://portmotif.com/fr/controle-qualite/)
+- [Demande de devis](https://portmotif.com/fr/demande-de-devis/)
+- [Catalogue des 40 références en français](https://portmotif.com/assets/fiches-fr/PortMotif-FR.pdf)

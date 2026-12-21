@@ -1,0 +1,26 @@
+.pm-read .dintro h1{max-width:26ch;text-wrap:balance;font-size:clamp(1.95rem,3.5vw,3.2rem);line-height:1.14}
+.pm-read{overflow-wrap:anywhere;hyphens:auto}
+.pm-read .dlayout article h2,.pm-read .notes h2{font-size:clamp(1.26rem,2.1vw,1.62rem);line-height:1.3;letter-spacing:-.024em}
+.pm-read .dtable td:first-child{width:30%}
+.pm-read .dtable table{table-layout:fixed}
+.pm-read .dtable th:first-child{width:30%}
+.pm-read .drel img{display:block;width:calc(100% + 48px);max-width:none;margin:-24px -24px 20px;height:auto;aspect-ratio:16/9;object-fit:cover}
+.pm-read .drel{position:static}
+.pm-read .dcrumb{display:block}
+.pm-read .dcrumb a{display:inline}
+.pm-read .notes{padding:0 0 36px}
+.pm-read .notes h2{margin:10px 0 18px}
+.pm-read .notes>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+.pm-read .notes a{display:flex;gap:18px;align-items:center;text-decoration:none;color:#183e43;font-size:1.04rem;line-height:1.4;font-weight:750;border-top:1px solid #cedddd;padding:18px 0}
+.pm-read .notes img{height:76px;width:76px;object-fit:contain;flex:none;background:#fff;border-radius:5px}
+.pm-read .notes a:after{content:'→';margin-left:auto;color:#245960}
+.pm-read .notes a:hover span{text-decoration:underline;text-underline-offset:4px}
+#packing{background:#edf4f4;border:1px solid #cbdede;padding:clamp(14px,2vw,26px);border-radius:7px}
+#packing>div,#packing output:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#packing label,#packing output span{display:flex;flex-direction:column;justify-content:space-between;color:#184247;font-weight:700;font-size:.86rem;line-height:1.4}
+#packing input{width:100%;min-width:0;border:1px solid #90a9ac;background:white;margin-top:6px;border-radius:4px;padding:10px;font:inherit;font-size:16px;color:#16363b}
+#packing output:not([hidden]){margin-top:18px;padding-top:16px;border-top:1px solid #aecaca}
+#packing strong{font-size:1.18rem}
+#packing small{grid-column:1/-1;font-size:.91rem}
+#packing p{margin-top:14px;font-size:.9rem}
+@media(max-width:720px){.pm-read .notes>div{grid-template-columns:1fr}.pm-read .notes img{width:56px;height:56px}.pm-read .notes a{font-size:.98rem;gap:12px}.pm-read .notes{padding-bottom:24px}#packing>div{grid-template-columns:repeat(2,minmax(0,1fr))}#packing output:not([hidden]){grid-template-columns:1fr}#packing output span{flex-direction:row;align-items:center}.pm-read .dtable table{font-size:.88rem}}
