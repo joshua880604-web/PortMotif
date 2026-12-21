@@ -1,0 +1,14 @@
+.loc{position:relative;flex:none;font-size:14px;font-weight:700;color:#214e53}
+.loc summary{min-height:44px;display:flex;align-items:center;cursor:pointer;gap:5px;padding-inline:6px;list-style:none}
+.loc summary::-webkit-details-marker{display:none}
+.loc summary:after{content:"";width:6px;height:6px;transform:rotate(45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0;margin-bottom:4px}
+.loc div{position:absolute;right:0;background:white;box-shadow:0 5px 18px #132e3920;border:1px solid #d5e2e2;min-width:118px;z-index:30}
+.site-header .loc div a{display:block;font-size:14px;padding:12px 18px;text-decoration:none;margin:0;border:0}
+.loc a:hover{background:#eff5f5}
+.site-header details.loc{padding:0;border:0;border-radius:0;margin:0;background:none;box-shadow:none;overflow:visible}
+.site-header details.loc>summary{padding:0 5px;margin:0;min-height:40px;line-height:1;font-size:13px;list-style:none}
+.site-header details.loc>summary:after{content:"";width:6px;height:6px;transform:rotate(45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0;margin-bottom:4px}
+.site-header details.loc[open]>div{top:100%;padding:4px;border-radius:7px}
+@media(min-width:1200px){.site-header .wide-nav{margin:auto}.site-header details.loc{margin-right:8px}}
+@media(max-width:1199px){.site-header details.loc{margin-left:auto}.site-header .compact-nav{margin-left:3px!important}}
+@media(max-width:420px){body[data-oem-ui] .site-header .loc summary{font-size:12px;padding-inline:2px}.site-header .compact-nav summary{font-size:12px}}@media(min-width:1200px) and (max-width:1300px){html:lang(en) body[data-oem-ui] .site-header .wide-nav{gap:9px}html:lang(en) body[data-oem-ui] .site-header .header-inner{gap:6px}}
