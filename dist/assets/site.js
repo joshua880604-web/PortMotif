@@ -825,6 +825,7 @@ if (form) {
       "",
       "Specifications or packaging requirements",
       ...projectDetails(data),
+      ...(data.get("reviewBrief") ? [data.get("reviewBrief")] : []),
       ...(data.has("nda") ? ["Please arrange an NDA before we exchange confidential materials."] : []),
       ...Array.from(document.querySelector("#rfq-files").files, file => "Supporting file: " + file.name.replace(/[\r\n]/g," ")),
       "Please confirm the minimum quantity, sample terms and production lead time for each version.",

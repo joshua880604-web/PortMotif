@@ -1,0 +1,19 @@
+#sample-checklist{scroll-margin-top:16px}
+#sample-checklist .actions{gap:12px 18px;flex-wrap:wrap}
+#sample-checklist .button,#sample-checklist .text-button{white-space:normal;height:auto;min-height:46px;line-height:1.4;padding-block:11px}
+#sample-checklist .small-note{margin-top:16px;font-size:.9rem}
+#sample-checklist .qc-model select{max-width:100%;width:100%;min-width:0}
+#sample-checklist .qc-model img{height:auto;object-fit:contain}
+#sample-checklist .qc-log label{line-height:1.35;display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+#sample-checklist :is(.qc-model,.review-sheet){min-width:0;overflow-wrap:anywhere}
+#sample-checklist .qc-evidence p{font-size:1rem}
+#review-request{padding:16px 18px;background:#f2f7f7;border:1px solid #cedede;border-radius:6px;margin-block:14px;min-width:0}
+#review-request [hidden],#review-request[hidden]{display:none!important}
+#review-request>label{display:flex;align-items:flex-start;gap:10px;font-size:1rem;line-height:1.45;font-weight:700;color:#204950;cursor:pointer;margin:0}
+#review-request #request-records{margin:3px 0 0;width:18px;height:18px;min-height:0;flex:none;accent-color:#26565a;cursor:pointer}
+#review-request p,#quote-form .nda-advice,#records-preview li{font-size:.93rem;font-weight:400;line-height:1.55;color:#445962;margin:6px 0 0}
+#quote-form .nda-advice{max-width:74ch;margin:8px 0 12px}
+#records-preview{border-top:1px solid #cedede;padding-top:6px;margin-top:12px}
+#records-preview ul{padding-left:1.15em;margin:0}
+#records-preview li{list-style:disc;color:#1f4046}
+@media(max-width:780px){#sample-checklist .qc-model img{max-width:28%}#sample-checklist .qc-head h3{margin:0}}

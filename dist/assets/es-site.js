@@ -84,6 +84,7 @@
   const reset=bind(form,'quote-text','qresult','open-quote-email','qcopy','quote-status', f=>[
     'Solicitud de fabricación bajo pedido','',...list().map((v,i)=>(i+1)+'. '+(v.sku==='CUSTOM'?'Diseño a medida':rows()[i].elements.model.selectedOptions[0].text)+' · '+v.qty+' unidades\n'+v.variant),
     '', 'Destino: '+f.country.value, f.requirements.value,
+    ...(f.reviewBrief?.value ? [f.reviewBrief.value] : []),
     f.nda.checked?'Solicitamos un acuerdo de confidencialidad antes de compartir documentos.':'Adjuntos: '+(Array.from(files.files,x=>x.name).join(', ')||'ninguno'),
     'Indiquen pedido mínimo, coste de muestra, precio unitario y plazo por modelo.','',f.contact.value,f.company.value,f.email.value
   ]);

@@ -84,6 +84,7 @@
   const reset=bind(form,'quote-text','qresult','open-quote-email','qcopy','quote-status', f=>[
     'Anfrage zur Auftragsfertigung','',...list().map((v,i)=>(i+1)+'. '+(v.sku==='CUSTOM'?'Sonderanfertigung':rows()[i].elements.model.selectedOptions[0].text)+' · '+v.qty+' Stück\n'+v.variant),
     '', 'Lieferort: '+f.country.value, f.requirements.value,
+    ...(f.reviewBrief?.value ? [f.reviewBrief.value] : []),
     f.nda.checked?'Bitte senden Sie uns zuerst eine Vertraulichkeitsvereinbarung.':'Anlagen: '+(Array.from(files.files,x=>x.name).join(', ')||'keine'),
     'Bitte nennen Sie Mindestmenge, Musterkosten, Stückpreis und Lieferzeit je Modell.','',f.contact.value,f.company.value,f.email.value
   ]);

@@ -84,6 +84,7 @@
   const reset=bind(form,'quote-text','qresult','open-quote-email','qcopy','quote-status', f=>[
     'Demande de fabrication sur commande','',...list().map((v,i)=>(i+1)+'. '+(v.sku==='CUSTOM'?'Projet sur mesure':rows()[i].elements.model.selectedOptions[0].text)+' · '+v.qty+' pièces\n'+v.variant),
     '', 'Destination : '+f.country.value, f.requirements.value,
+    ...(f.reviewBrief?.value ? [f.reviewBrief.value] : []),
     f.nda.checked?'Nous souhaitons signer un accord de confidentialité avant tout échange de documents.':'Pièces jointes : '+(Array.from(files.files,x=>x.name).join(', ')||'aucune'),
     'Merci de préciser la quantité minimale, le coût de l’échantillon, le prix unitaire et le délai par modèle.','',f.contact.value,f.company.value,f.email.value
   ]);
