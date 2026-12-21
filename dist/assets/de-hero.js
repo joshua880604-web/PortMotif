@@ -7,15 +7,39 @@
   const toggle = root.querySelector('.pm-pause');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let paused = motion.matches, hover = false, visible = true, index = 0, timeout, start;
+  let preload, request=0;
+  function poster(i) {
+    const slide=slides[i];
+    const template=slide.querySelector('template[data-poster]');
+    if (template) template.replaceWith(template.content);
+    return slide.querySelector('picture img');
+  }
   function schedule() {
+    clearTimeout(preload);
+    if (visible && !document.hidden && !paused && !hover && !navigator.connection?.saveData) {
+      preload=setTimeout(()=>poster((index+1)%slides.length), 4200);
+    }
     clearTimeout(timeout);
     toggle.toggleAttribute('data-stopped', paused);
     toggle.setAttribute('aria-label', paused ? 'Diashow starten' : 'Diashow anhalten');
     if (!paused && !hover && visible && !document.hidden)
       timeout = setTimeout(() => go(index + 1, false), 8000);
   }
-  function go(n, manual = true) {
-    index = (n + slides.length) % slides.length;
+  async function go(n, manual = true) {
+    const ticket=++request;
+    clearTimeout(timeout);
+    clearTimeout(preload);
+    const target=(n+slides.length)%slides.length;
+    const image=poster(target);
+    if (image && !image.complete) {
+      try { await image.decode(); } catch {
+        if (ticket===request) schedule();
+        return;
+      }
+    }
+    if (ticket!==request) return;
+    if (image && !image.naturalWidth) { schedule(); return; }
+    index=target;
     slides.forEach((slide, i) => {
       const active = index === i;
       slide.toggleAttribute('data-active', active);
