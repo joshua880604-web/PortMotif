@@ -202,3 +202,23 @@ All products require production. PortMotif holds no finished inventory for immed
 - [Contrôle qualité](https://portmotif.com/fr/controle-qualite/)
 - [Demande de devis](https://portmotif.com/fr/demande-de-devis/)
 - [Catalogue des 40 références en français](https://portmotif.com/assets/fiches-fr/PortMotif-FR.pdf)
+
+## Polski
+
+- [Akcesoria mobilne na zamówienie](https://portmotif.com/pl/)
+- [Kable USB-C na zamówienie](https://portmotif.com/pl/kable-usb-c/)
+- [Ładowarki USB-C i GaN do telefonów i laptopów](https://portmotif.com/pl/ladowarki-usb-c/)
+- [Akcesoria do tabletów i etui do iPada](https://portmotif.com/pl/akcesoria-do-tabletow/)
+- [Etui na telefon z logo firmy](https://portmotif.com/pl/etui-na-telefon/)
+- [Ładowarki indukcyjne i magnetyczne z logo](https://portmotif.com/pl/ladowarki-indukcyjne/)
+- [Ładowarki samochodowe USB-C do flot](https://portmotif.com/pl/ladowarki-samochodowe/)
+- [Uchwyty na telefon i podstawki biurkowe](https://portmotif.com/pl/uchwyty-na-telefon/)
+- [Szkło hartowane i folie ochronne na ekran](https://portmotif.com/pl/ochrona-ekranu/)
+- [Poradniki techniczne](https://portmotif.com/pl/poradniki/)
+- [USB-C – schemat i opis pinów gniazda](https://portmotif.com/pl/poradniki/usb-c-schemat/)
+- [AWG na mm² – przelicznik i tabela](https://portmotif.com/pl/poradniki/awg-na-mm2/)
+- [Kalkulator spadku napięcia na przewodzie DC](https://portmotif.com/pl/poradniki/kalkulator-spadku-napiecia/)
+- [Projekty OEM i personalizacja](https://portmotif.com/pl/projekty-oem/)
+- [Planowanie produkcji w Shenzhen](https://portmotif.com/pl/planowanie-produkcji/)
+- [Kontrola jakości i dokumentacja](https://portmotif.com/pl/kontrola-jakosci/)
+- [Poproś o wycenę projektu](https://portmotif.com/pl/zapytanie-ofertowe/)
