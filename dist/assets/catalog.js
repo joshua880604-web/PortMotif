@@ -86,7 +86,11 @@
       if (qty) params.set('units-' + sku,qty);
       if (variant) params.append('variant',variant);
     }
-    bulk.href = '/request-a-quote/?' + params.toString();
+    bulk.href = '/request-a-quote/#engineering-rfq';
+    bulk.onclick = event => {
+      event.preventDefault();
+      if (bulk.hasAttribute('href')) window.pmTransfer('/request-a-quote/',params);
+    };
   }
   function applyDifferences() {
     for (const row of scroller.querySelectorAll('[data-same]')) row.hidden = differences.checked;

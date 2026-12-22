@@ -34,7 +34,7 @@ if (header && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
   const label = link && link.textContent;
   const original = link && link.getAttribute("href");
   const valid = x => x && typeof x.sku === 'string' && /^(?:CUSTOM|(?:CB|CH|PC|TA)-00[1-6]|(?:WC|SP|CC|PS)-00[1-4])$/.test(x.sku)
-    && typeof x.variant === 'string' && x.variant.length <= 180
+    && typeof x.variant === 'string' && x.variant.length <= 420
     && typeof x.pack === 'string' && x.pack.length <= 160
     && typeof x.qty === 'string' && (x.qty === '' || (/^[1-9]\d{0,8}$/).test(x.qty));
   function read() {

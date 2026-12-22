@@ -1,0 +1,59 @@
+.pm-memory,.pm-count,.pm-move,.pm-stepper{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pm-memory{max-width:910px;color:#50656a;line-height:1.55;font-size:.87rem;margin:14px 0 18px}
+.pm-erase{color:#26565a;border:0;background:none;font:inherit;font-weight:700;flex:none;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:8px 0}
+#quote-form.pm-wizard{min-width:0}
+.pm-wizard .rfq-panel[hidden]{display:none!important}
+.pm-stepper{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;scroll-margin-block:100px 18px}
+.pm-wizard .pm-step{display:flex;align-items:center;justify-content:center;gap:9px;font:inherit;font-size:.95rem;font-weight:650;min-height:56px;height:100%;color:#354e57;background:#f1f4f6;cursor:pointer;padding:8px;border:1px solid #d9e1e4;border-radius:5px;line-height:1.35}
+.pm-step span{font-size:.82rem;display:grid;place-items:center;flex:none;width:24px;height:24px;border:1px solid #a8b8bd;border-radius:50%}
+.pm-wizard .pm-step[aria-current]{background:#245860;color:white;border-color:#245860}
+.pm-step[aria-current] span{color:#204b53;background:white;border-color:white}
+.pm-wizard .pm-count{flex-wrap:wrap;color:#31535c;background:#fff;padding:12px 1px;border-bottom:1px solid #d6e1e3;font-size:.9rem;font-weight:650;line-height:1.55;margin:0 0 18px;font-variant-numeric:tabular-nums}
+.pm-wizard .pm-move{margin:20px 0 8px;padding-top:18px;border-top:1px solid var(--line)}
+#quote-form .pm-move .button{width:auto;margin:0 0 0 auto;cursor:pointer;min-height:46px;white-space:normal;text-align:center}
+.pm-move .text-button{margin:0;min-height:44px;flex-shrink:0}
+.pm-wizard .pm-optional{padding:0;border:1px solid var(--line);margin:14px 0;background:#fff;border-radius:6px}
+.pm-optional summary{padding:14px 15px;font-size:.96rem;font-weight:700;cursor:pointer;color:#204b53}
+.pm-optional[open] summary{border-bottom:1px solid var(--line)}
+#quote-form .pm-optional :is(#project-details,#saved-list){padding:15px;border:none;margin:0}
+.pm-wizard .pm-final{padding:16px 20px;background:#f5f8f9;border-left:3px solid #386a6f;margin-bottom:20px}
+#quote-form .pm-final h3{font-size:1.05rem;margin:0}
+.pm-final ul{padding:0;list-style:none;margin:10px 0 0}
+.pm-final li{padding:8px 0;display:grid;gap:4px;font-size:.94rem;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5}
+.pm-final li+li{border-top:1px solid #dbe4e6}
+.pm-wizard .pm-pair{font-size:.92rem;color:#2c5960;margin:8px 0 16px}
+.pm-wizard .dall{grid-column:1/-1}
+.pm-wizard textarea{resize:vertical}
+#quote-form .rfq-panel :is(input,textarea,select){max-width:100%;min-width:0}
+#quote-form .rfq-panel .dfields label{min-width:0}
+#quote-form .rfq-panel .dfields textarea{min-height:48px}
+@media(max-width:700px){
+ .pm-memory{align-items:flex-start;font-size:.81rem;gap:10px}
+ .pm-erase{padding:0;overflow-wrap:anywhere;max-width:28%;text-align:right;min-height:40px}
+ .pm-stepper{gap:4px}
+ #quote-form .pm-step{justify-content:flex-start;flex-direction:column;gap:5px;font-size:.81rem;padding:10px 3px;overflow-wrap:anywhere;hyphens:auto}
+ .pm-step span{width:22px;height:22px}
+ .pm-wizard .pm-count{font-size:.82rem;gap:4px 12px}
+ #quote-form .pm-move .button{padding:10px 14px}
+ #quote-form .rfq-panel .variant textarea{min-height:54px}
+ .pm-wizard .pm-final{padding:14px}
+}
+#engineering-rfq .dform>h2{margin-bottom:18px}
+#quote-form .rfq-panel{min-width:0}
+#quote-form #line-summary{display:none}
+#quote-form .rfq-panel .pm-pair{padding:10px 12px;background:#f2f7f7;border-left:3px solid #286068}
+#quote-form .pm-move .button:focus-visible,.pm-step:focus-visible,.pm-erase:focus-visible{outline:3px solid #517982;outline-offset:3px}
+#quote-form .pm-saved #saved-list{max-width:100%;overflow-wrap:anywhere}
+#quote-form .pm-saved summary{font-size:.9rem}
+#quote-form .rfq-panel .dfields{gap:12px}
+#quote-form .dfields textarea{font-size:1rem}
+#quote-form .pm-stepper+.pm-count{flex-wrap:wrap}
+@media(max-width:700px){
+ #quote-form .rfq-panel .dfields,#quote-form .pm-optional .two-grid{display:grid;grid-template-columns:minmax(0,1fr)}
+ #quote-form .rfq-panel .dfields>*{grid-column:1}
+ #quote-form .pm-step{font-size:clamp(.7rem,3.25vw,.84rem)}
+}
+.pm-memory-buttons{flex:none;display:grid;justify-items:end;max-width:40%}
+.pm-memory-buttons .pm-erase{max-width:100%;text-align:right}
+.pm-memory.wrap{margin:12px auto 18px;max-width:var(--wrap,1200px)}
+#engineering-rfq .pm-wizard #saved-list[hidden]{display:none!important}

@@ -1,7 +1,7 @@
 <!doctype html>
-<html class="procurement" lang="en" data-type="product"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html class="procurement" lang="en" data-type="product"><head><script defer src="/assets/rfq-bridge.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><meta name="page-type" content="product"><meta name="site-kind" content="tech"><meta name="theme-color" content="#f7f8fa"><meta name="description" content="Source a dual USB-C 65W GaN charger for laptop and phone bundles. Specify your two devices and request the combined output table before approving the pack."><title>65W Dual USB-C GaN Charger | PortMotif</title>
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=buyer13" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=buyer13"><link rel="stylesheet" href="/assets/details/product.css"><script defer src="/assets/details/product.js"></script><link rel="stylesheet" href="/assets/project-fit.css">
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=steps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=buyer13"><link rel="stylesheet" href="/assets/details/product.css"><script defer src="/assets/details/product.js?v=steps1"></script><link rel="stylesheet" href="/assets/project-fit.css">
 <!-- begin metadata -->
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://portmotif.com/phone-chargers/65w-dual-usb-c-gan-charger/">
@@ -44,7 +44,7 @@
 </dl></section>
 </div>
 <aside class="pf-aside">
-<form id="order-options" class="pf-order" action="/request-a-quote/" method="get">
+<form id="order-options" class="pf-order" action="/request-a-quote/" method="dialog" data-rfq-source>
 <p class="eyebrow">CH-005</p><h2>Plan a production run</h2>
 <input type="hidden" name="sku" value="CH-005">
 <label>Required power by device<input type="text" name="variant" placeholder="Laptop and phone, watts for each" maxlength="180"></label>
@@ -74,7 +74,7 @@
 <div class="pairing">
 <div class="pair-products"><a href="/phone-chargers/65w-dual-usb-c-gan-charger/"><img loading="lazy" width="96" height="72" src="/assets/small/ch005-224.webp" alt="">CH-005</a><span aria-hidden="true">+</span><a href="/usb-c-cables/100w-braided-usb-c-cable/"><img loading="lazy" width="96" height="72" src="/assets/small/cb002-224.webp" alt="">CB-002</a></div>
 <div><h3>Dual USB-C charger and laptop cable</h3><p>The 100W cable leaves the adapter’s 65W ceiling unchanged. This example includes one cable. Add a second lead if the phone also needs one.</p></div>
-<form method="get" action="/request-a-quote/">
+<form method="dialog" data-rfq-source action="/request-a-quote/">
 <input type="hidden" name="sku" value="CH-005"><input type="hidden" name="variant" value="Confirm C1, C2 and shared USB-C output profiles for laptop and phone.">
 <input type="hidden" name="sku" value="CB-002"><input type="hidden" name="variant" value="Check the 5A e-marker and finished length for the laptop lead.">
 <button class="button" type="submit">Start a two-item quote <span aria-hidden="true">→</span></button>
@@ -89,6 +89,7 @@
 <a href="/phone-chargers/custom-phone-chargers/">Custom phone chargers</a>
 <a href="/guides/fast-charger-wattage/">How Many Watts Is a Fast Charger?</a>
 <a href="/guides/choose-usb-c-wall-chargers/">Check shared power before selecting an adapter</a></nav>
+<section class="project-fit" id="device-setup"><h2>Charging a warehouse tablet and scanner</h2><p>A 45 W tablet and an 18 W scanner dock need 63 W together. Ask for the dual-port profiles and check both devices during a shift change. If the dock powers a spare battery, include that load in the measurement.</p><p><a class="link-label" href="/phone-chargers/#charger-63w">Check two USB-C loads →</a></p></section>
 <div class="lower"><h2>Buying questions</h2>
 <details><summary>Can both devices draw 65W at once?</summary><p>No. The two ports share the available output. Confirm the split before selecting this model for two devices.</p></details>
 <details><summary>How do I request a branded sample and MOQ?</summary><p>Use CH-005 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.</p></details>

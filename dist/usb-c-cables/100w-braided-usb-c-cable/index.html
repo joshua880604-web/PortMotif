@@ -1,7 +1,7 @@
 <!doctype html>
-<html class="procurement" lang="en" data-type="product"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html class="procurement" lang="en" data-type="product"><head><script defer src="/assets/rfq-bridge.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><meta name="page-type" content="product"><meta name="site-kind" content="tech"><meta name="theme-color" content="#f7f8fa"><meta name="description" content="100W braided USB-C to USB-C charge and sync cable with 20V/5A charging and USB 2.0 data transfer up to 480 Mbps. Request a project quote."><title>100W Braided USB-C Cable | PortMotif</title>
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=buyer13" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=buyer13"><link rel="stylesheet" href="/assets/details/product.css"><script defer src="/assets/details/product.js"></script><link rel="stylesheet" href="/assets/project-fit.css">
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=steps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=buyer13"><link rel="stylesheet" href="/assets/details/product.css"><script defer src="/assets/details/product.js?v=steps1"></script><link rel="stylesheet" href="/assets/project-fit.css">
 <!-- begin metadata -->
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://portmotif.com/usb-c-cables/100w-braided-usb-c-cable/">
@@ -44,7 +44,7 @@
 </dl></section>
 </div>
 <aside class="pf-aside">
-<form id="order-options" class="pf-order" action="/request-a-quote/" method="get">
+<form id="order-options" class="pf-order" action="/request-a-quote/" method="dialog" data-rfq-source>
 <p class="eyebrow">CB-002</p><h2>Plan a production run</h2>
 <input type="hidden" name="sku" value="CB-002">
 <label>Length and kit<input type="text" name="variant" placeholder="Length, laptop and adapter" maxlength="180"></label>
@@ -75,7 +75,7 @@
 <div class="pairing">
 <div class="pair-products"><a href="/usb-c-cables/100w-braided-usb-c-cable/"><img loading="lazy" width="96" height="72" src="/assets/small/cb002-224.webp" alt="">CB-002</a><span aria-hidden="true">+</span><a href="/car-chargers/100w-usb-c-car-charger/"><img loading="lazy" width="96" height="72" src="/assets/small/cc004-224.webp" alt="">CC-004</a></div>
 <div><h3>100W cable and vehicle adapter</h3><p>Confirm socket limits and the cable length from the console to the laptop. Test the adapter and cable under the intended load.</p></div>
-<form method="get" action="/request-a-quote/">
+<form method="dialog" data-rfq-source action="/request-a-quote/">
 <input type="hidden" name="sku" value="CB-002"><input type="hidden" name="variant" value="Verify 5A identity and loaded voltage drop at the installed length.">
 <input type="hidden" name="sku" value="CC-004"><input type="hidden" name="variant" value="Check vehicle socket limits and 20V/5A laptop output on the primary USB-C port.">
 <button class="button" type="submit">Start a two-item quote <span aria-hidden="true">→</span></button>
@@ -87,6 +87,7 @@
 <p>Record the sample ID, lot, length and the electronic marker’s current rating. An e-marked USB-C cable can identify itself as a 3A cable, so check the actual value. Keep the readout beside the <a href="/guides/usb-c-cable-charging-and-data/#length-limit">voltage-drop and data test results</a> for the same sample. Repeat the test after a change to conductor gauge, plug construction or length.</p></section>
 <nav class="fit-links" aria-label="Further reading"><a class="link-label" href="/guides/usb-c-cable-charging-and-data/">Compare USB-C cable specifications</a>
 <a class="link-label" href="/usb-c-cables/">Browse USB-C cables</a></nav>
+<section class="project-fit" id="device-setup"><h2>USB-C cable routing in a POS terminal</h2><p>Measure the path with the rear panel closed. Include service slack and clearance for the plug housing. Check charging and USB 2.0 sync with the terminal installed. If the display needs video over USB-C, request a separate cable review.</p><p><a class="link-label" href="/usb-c-cables/#cable-100w">Specify the cable length →</a></p></section>
 <div class="lower"><h2>Buying questions</h2><details><summary>What do I need to charge at 100W?</summary><p>Use a compatible charger and device. The charging power depends on what both devices support.</p></details><details><summary>Can this cable charge and sync?</summary><p>Yes. The catalog specification lists USB 2.0 data transfer up to 480 Mbps in addition to charging.</p></details><details><summary>Does a 100W rating mean faster data transfer?</summary><p>The power rating and transfer speed describe separate capabilities. CB-002 is listed at up to 100W for charging and up to 480 Mbps for data.</p></details>
 <details><summary>Why request a voltage-drop test for each cable length?</summary><p>For the same conductor and current, a longer path adds resistance. Ask for voltage at the source and device ends under the same load. Record the difference, test current and sample length against the agreed limit before approving a longer version.</p></details>
 <details><summary>How can I verify a 5A USB-C cable sample?</summary><p>Match the electronic marker readout to the sample ID and check its current capability. Request a separate load test for the finished cable. The marker alone cannot show connector temperature or voltage drop under load.</p></details>

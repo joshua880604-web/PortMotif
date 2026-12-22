@@ -1,0 +1,52 @@
+.eg-link[hidden],.eg-tool[hidden]{display:none!important}
+.dintro .eg-link{display:inline-block;margin-top:14px;font-size:15px;font-weight:650;color:#225c60}
+main .eg-tool,main .eg-bom{scroll-margin-top:12px;margin:42px auto;color:#1f323c;max-width:1216px;min-width:0;text-align:left}
+main .eg-tool h2,main .eg-bom h2{font-size:clamp(1.4rem,2.2vw,1.85rem);line-height:1.22;letter-spacing:-.022em;margin:0 0 10px;font-weight:700}
+main .eg-tool>p{font-size:1rem;line-height:1.55;margin:0;color:#536572;max-width:78ch}
+main .eg-builder{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);align-items:start;margin:22px 0 0;padding:0;background:white;border:1px solid #d2dedf;border-radius:8px;overflow:hidden;box-shadow:0 3px 10px #152e3b05}
+.eg-builder>div{min-width:0;padding:clamp(18px,2.6vw,34px)}
+.eg-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 22px}
+main .eg-builder label{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;gap:7px;margin:0;min-width:0;color:#253745;font-size:.9rem;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+main .eg-builder :is(input,select){display:block;width:100%;min-width:0;max-width:none;box-sizing:border-box;margin:0;padding:9px 11px;height:44px;font:inherit;font-size:16px;font-weight:400;color:#1f3640;border:1px solid #b9c9cd;background-color:white;border-radius:5px}
+main .eg-builder :focus-visible{outline:2px solid #236e74;outline-offset:2px}
+main .eg-builder details{margin:24px 0 0;padding:0;border:0;border-radius:0;border-top:1px solid #d7e2e3;background:white}
+main .eg-builder summary{display:list-item;cursor:pointer;padding:17px 0 0;min-height:44px;line-height:1.5;font-size:.94rem;font-weight:650;color:#20565a}
+.eg-builder summary::after{display:none}
+.eg-builder details .eg-fields{margin:18px 0 4px}
+.eg-builder .eg-review{background:#eef5f4;color:#214d50;display:flex;flex-direction:column;align-self:stretch;border-left:1px solid #d5e4e2}
+main .eg-review h3{margin:0;font-size:1.06rem;font-weight:700;color:#1e4648}
+.eg-art{display:block;max-width:345px;width:100%;margin:7px auto}
+.eg-total{font-size:clamp(2rem,4vw,3.1rem);font-weight:650;letter-spacing:-.04em;line-height:1.1;margin:15px 0 12px}
+.eg-meter{height:7px;border-radius:3px;overflow:hidden;background:#9abfbe;margin-bottom:16px}
+.eg-meter i{display:block;background:#285e61;height:100%}
+main .eg-review output{font-size:1rem;font-weight:700;line-height:1.45;overflow-wrap:anywhere}
+main .eg-review p{font-size:.92rem;line-height:1.55;color:#435f63;margin:10px 0 22px}
+main .eg-review p.eg-alert{color:#8b3718;font-weight:600}
+main .eg-review button{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;cursor:pointer;padding:11px 18px;text-align:left;margin:auto 0 0;border-radius:5px;border:none;font:inherit;font-size:.98rem;line-height:1.35;font-weight:650;background:#20585b;color:#fff}
+.eg-review button span{font-size:21px}
+.eg-review button:disabled{opacity:.55;cursor:default}
+.eg-review button:hover:not(:disabled){background:#164649}
+.eg-review small{display:block;font-size:.82rem;line-height:1.5;margin-top:12px;color:#536867}
+main .eg-bom dl{margin:22px 0 0}
+main .eg-bom dl div{display:grid;grid-template-columns:26% 1fr;gap:18px;padding:18px 0;border-top:1px solid #d4dfdf}
+main .eg-bom dt{font-weight:700;color:#20585b}
+main .eg-bom dd{line-height:1.6;margin:0;color:#435463}
+@media(max-width:860px){
+ main .eg-builder{grid-template-columns:minmax(0,1fr)}
+ .eg-builder .eg-review{border-left:none;border-top:1px solid #d5e4e2}
+ main .eg-bom dl div{grid-template-columns:1fr;gap:6px}
+ .eg-fields{gap:16px 12px}
+ main .eg-builder :is(input,select){padding-inline:6px}
+ main .eg-builder{overflow:visible}
+ .eg-review{border-radius:0 0 8px 8px}
+}
+@media(max-width:540px){
+ main .eg-tool,main .eg-bom{margin:30px auto}
+ main .eg-builder label{font-size:14px}
+ .eg-builder>div{padding:17px 14px}
+ .eg-builder details .eg-fields{grid-template-columns:1fr}
+ .eg-art{max-width:245px}
+}
+@media(max-width:359px){.eg-fields{grid-template-columns:1fr}}
+.eg-tool #eg-title{position:relative}
+.eg-tool #eg-title>span[id]{display:block;margin:0;padding:0;min-width:0;min-height:0;border:0;background:transparent;position:absolute;top:0;left:0;height:1px;width:1px;scroll-margin-top:14px}

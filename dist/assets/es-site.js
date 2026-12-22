@@ -56,7 +56,7 @@
     f=>['Buenos días,','', 'Solicitamos una cotización para '+f.interest.value.trim()+'.',
     'Cantidad: '+(f.estimate.value||'Indiquen el pedido mínimo.'),f.note.value,'',f.buyer.value,f.business.value,f.reply.value]);
   if (!form) return;
-  const parms = new URLSearchParams(location.search);
+  const {params:parms,restore}=window.pmBrief;
   const lines=el('dlines'), fields=form.elements, files=el('rfq-files');
   const rows=()=>Array.from(lines.children);
   const sku=parms.get('sku');
@@ -79,11 +79,12 @@
     });
   }
   function list() {
-    return rows().map(row=>({sku:row.elements.model.value,qty:row.elements.qty.value,variant:row.elements.spec.value.trim()}));
+    return rows().map(row=>({sku:row.elements.model.value,qty:row.elements.qty.value,variant:row.elements.spec.value.trim(),pack:row.elements.casepack.value.trim()}));
   }
   const reset=bind(form,'quote-text','qresult','open-quote-email','qcopy','quote-status', f=>[
-    'Solicitud de fabricación bajo pedido','',...list().map((v,i)=>(i+1)+'. '+(v.sku==='CUSTOM'?'Diseño a medida':rows()[i].elements.model.selectedOptions[0].text)+' · '+v.qty+' unidades\n'+v.variant),
+    'Solicitud de fabricación bajo pedido','',...list().map((v,i)=>(i+1)+'. '+(v.sku==='CUSTOM'?'Diseño a medida':rows()[i].elements.model.selectedOptions[0].text)+' · '+v.qty+' unidades\n'+v.variant+(v.pack?'\n'+form.dataset.pack+': '+v.pack:'')),
     '', 'Destino: '+f.country.value, f.requirements.value,
+    ...window.pmProjectText(),
     ...(f.reviewBrief?.value ? [f.reviewBrief.value] : []),
     f.nda.checked?'Solicitamos un acuerdo de confidencialidad antes de compartir documentos.':'Adjuntos: '+(Array.from(files.files,x=>x.name).join(', ')||'ninguno'),
     'Indiquen pedido mínimo, coste de muestra, precio unitario y plazo por modelo.','',f.contact.value,f.company.value,f.email.value
@@ -102,7 +103,8 @@
     const f=row.elements;
     if (Array.from(f.model.options).some(o=>o.value===v.sku))f.model.value=v.sku;
     f.qty.value=v.qty||'';
-    f.spec.value=[v.variant,v.pack].filter(Boolean).join(', ');
+    f.spec.value=v.variant||'';
+    f.casepack.value=v.pack||'';
     const sync=()=>{ f.spec.required=f.model.value==='CUSTOM'; f.spec.placeholder=f.spec.required?'Describa el producto y las especificaciones':'Equipo, conectores, color, impresión o embalaje';};
     f.model.onchange=sync;
     sync();
@@ -110,7 +112,7 @@
     renumber();
     return row;
   }
-  const saved=window.pfList.read();
+  const saved=restore ? {...restore,items:restore.items.map(x=>({...x,sku:x.sku||'CUSTOM'}))} : window.pfList.read();
   saved.items.forEach(add);
   fields.requirements.value=saved.notes;
   const units=parms.get('units'), days=parms.get('days');
@@ -125,9 +127,9 @@
   if(sku && !location.hash)history.replaceState(null,'',location.pathname+location.search+'#engineering-rfq');
   el('add').onclick=()=>add().elements.model.focus();
   el('save').onclick=()=>{
-    const items=list().map(i=>({...i,pack:i.variant.slice(180),variant:i.variant.slice(0,180)}));
+    const items=list();
     if(items.some(i=>i.pack.length>160)) {el('memory').textContent='Use un máximo de 340 caracteres por variante.';return;}
-    el('memory').textContent=window.pfList.write({items,notes:saved.notes,terms:saved.terms})?'Modelos guardados solo en esta pestaña.':'No se guardaron los modelos. Revise los datos.';
+    el('memory').textContent=window.pfList.write({items,notes:fields.requirements.value,terms:fields.written.checked})?'Modelos guardados solo en esta pestaña.':'No se guardaron los modelos. Revise los datos.';
   };
   el('clear').onclick=()=>{window.pfList.write(null);el('memory').textContent='Lista borrada. Se mantienen los campos del formulario.';};
   function filesChanged(){

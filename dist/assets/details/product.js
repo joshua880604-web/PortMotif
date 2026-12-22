@@ -30,27 +30,12 @@
     if (e.target === modal) modal.close();
   });
   const form = document.querySelector('.pf-order');
-  const quote = document.querySelector('.pf-actions a');
-  const updateQuote = () => {
-    const url = new URL(form.action);
-    for (const [key, value] of new FormData(form)) {
-      if (value.trim()) url.searchParams.set(key, value.trim());
-    }
-    quote.href = url.href;
-  };
   if (packAction?.tagName === 'BUTTON') {
     packAction.addEventListener('click', () => {
       const packaging = form.elements.namedItem('casepack');
       packaging.value = 'shown';
-      updateQuote();
       form.scrollIntoView({block:'start'});
       packaging.focus({preventScroll:true});
     });
   }
-  form.addEventListener('input', updateQuote);
-  form.addEventListener('change', updateQuote);
-  quote.addEventListener('click', e => {
-    if (!form.reportValidity()) e.preventDefault();
-  });
-  window.addEventListener('pageshow', updateQuote);
 })();

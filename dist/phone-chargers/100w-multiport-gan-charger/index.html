@@ -1,7 +1,7 @@
 <!doctype html>
-<html class="procurement" lang="en" data-type="product"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html class="procurement" lang="en" data-type="product"><head><script defer src="/assets/rfq-bridge.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><meta name="page-type" content="product"><meta name="site-kind" content="tech"><meta name="theme-color" content="#f7f8fa"><meta name="description" content="Compare the two USB-C ports and USB-A port on a 100W multiport GaN charger. Request a power-sharing table and US plug sample for your device mix."><title>100W Multiport GaN Charger | PortMotif</title>
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=buyer13" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=buyer13"><link rel="stylesheet" href="/assets/details/product.css"><script defer src="/assets/details/product.js"></script><link rel="stylesheet" href="/assets/project-fit.css">
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=steps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=buyer13"><link rel="stylesheet" href="/assets/details/product.css"><script defer src="/assets/details/product.js?v=steps1"></script><link rel="stylesheet" href="/assets/project-fit.css">
 <!-- begin metadata -->
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://portmotif.com/phone-chargers/100w-multiport-gan-charger/">
@@ -44,7 +44,7 @@
 </dl></section>
 </div>
 <aside class="pf-aside">
-<form id="order-options" class="pf-order" action="/request-a-quote/" method="get">
+<form id="order-options" class="pf-order" action="/request-a-quote/" method="dialog" data-rfq-source>
 <p class="eyebrow">CH-006</p><h2>Plan a production run</h2>
 <input type="hidden" name="sku" value="CH-006">
 <label>Three-device load<input type="text" name="variant" placeholder="C1, C2 and USB-A power needs" maxlength="180"></label>
@@ -74,7 +74,7 @@
 <div class="pairing">
 <div class="pair-products"><a href="/phone-chargers/100w-multiport-gan-charger/"><img loading="lazy" width="96" height="72" src="/assets/small/ch006-144.webp" alt="">CH-006</a><span aria-hidden="true">+</span><a href="/usb-c-cables/100w-braided-usb-c-cable/"><img loading="lazy" width="96" height="72" src="/assets/small/cb002-144.webp" alt="">CB-002</a></div>
 <div><h3>100W charger with a 5A USB-C cable</h3><p>Start with the laptop lead. Add separate cables for other devices and specify the number of complete sets and spares.</p></div>
-<form method="get" action="/request-a-quote/">
+<form method="dialog" data-rfq-source action="/request-a-quote/">
 <input type="hidden" name="sku" value="CH-006"><input type="hidden" name="variant" value="Request C1, C2 and USB-A allocation for the intended simultaneous loads.">
 <input type="hidden" name="sku" value="CB-002"><input type="hidden" name="variant" value="Check 20V/5A cable identification, length and voltage drop for the laptop.">
 <button class="button" type="submit">Start a two-item quote <span aria-hidden="true">→</span></button>
@@ -84,6 +84,7 @@
 <nav class="fit-links" aria-label="Further reading"><a class="link-label" href="/phone-chargers/">Compare phone chargers</a>
 <a class="link-label" href="/customization/">Branding and packaging options</a>
 <a href="/guides/what-is-a-gan-charger/">What Is a GaN Charger?</a></nav>
+<section class="project-fit" id="device-setup"><h2>Power for a field service kit</h2><p>Test the service laptop under diagnostic load while a second technician connects a handheld terminal. A 65 W laptop and a 20 W terminal need 85 W together. Record any USB-C renegotiation and check whether the diagnostic session stays active.</p><p><a class="link-label" href="/phone-chargers/#charger-selector">Check two USB-C loads →</a></p></section>
 <div class="lower"><h2>Buying questions</h2>
 <details><summary>Can I specify 100W on one USB-C port?</summary><p>Include the required port and voltage profile. Confirm its single-port rating and use a suitable 5A e-marked cable for 100W at 20V.</p></details>
 <details><summary>How do I request a branded sample and MOQ?</summary><p>Use CH-006 and list quantities by variant, logo position and packaging. PortMotif checks the minimum order, sample costs and lead time for your configuration.</p></details>

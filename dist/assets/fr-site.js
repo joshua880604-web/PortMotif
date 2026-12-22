@@ -56,7 +56,7 @@
     f=>['Bonjour,','', 'Merci de nous adresser un devis pour '+f.interest.value.trim()+'.',
     'Quantité : '+(f.estimate.value||'Merci de préciser la quantité minimale.'),f.note.value,'',f.buyer.value,f.business.value,f.reply.value]);
   if (!form) return;
-  const parms = new URLSearchParams(location.search);
+  const {params:parms,restore}=window.pmBrief;
   const lines=el('dlines'), fields=form.elements, files=el('rfq-files');
   const rows=()=>Array.from(lines.children);
   const sku=parms.get('sku');
@@ -79,11 +79,12 @@
     });
   }
   function list() {
-    return rows().map(row=>({sku:row.elements.model.value,qty:row.elements.qty.value,variant:row.elements.spec.value.trim()}));
+    return rows().map(row=>({sku:row.elements.model.value,qty:row.elements.qty.value,variant:row.elements.spec.value.trim(),pack:row.elements.casepack.value.trim()}));
   }
   const reset=bind(form,'quote-text','qresult','open-quote-email','qcopy','quote-status', f=>[
-    'Demande de fabrication sur commande','',...list().map((v,i)=>(i+1)+'. '+(v.sku==='CUSTOM'?'Projet sur mesure':rows()[i].elements.model.selectedOptions[0].text)+' · '+v.qty+' pièces\n'+v.variant),
+    'Demande de fabrication sur commande','',...list().map((v,i)=>(i+1)+'. '+(v.sku==='CUSTOM'?'Projet sur mesure':rows()[i].elements.model.selectedOptions[0].text)+' · '+v.qty+' pièces\n'+v.variant+(v.pack?'\n'+form.dataset.pack+': '+v.pack:'')),
     '', 'Destination : '+f.country.value, f.requirements.value,
+    ...window.pmProjectText(),
     ...(f.reviewBrief?.value ? [f.reviewBrief.value] : []),
     f.nda.checked?'Nous souhaitons signer un accord de confidentialité avant tout échange de documents.':'Pièces jointes : '+(Array.from(files.files,x=>x.name).join(', ')||'aucune'),
     'Merci de préciser la quantité minimale, le coût de l’échantillon, le prix unitaire et le délai par modèle.','',f.contact.value,f.company.value,f.email.value
@@ -102,7 +103,8 @@
     const f=row.elements;
     if (Array.from(f.model.options).some(o=>o.value===v.sku))f.model.value=v.sku;
     f.qty.value=v.qty||'';
-    f.spec.value=[v.variant,v.pack].filter(Boolean).join(', ');
+    f.spec.value=v.variant||'';
+    f.casepack.value=v.pack||'';
     const sync=()=>{ f.spec.required=f.model.value==='CUSTOM'; f.spec.placeholder=f.spec.required?'Décrivez le produit et ses caractéristiques':'Appareil, connecteurs, coloris, impression ou emballage';};
     f.model.onchange=sync;
     sync();
@@ -110,7 +112,7 @@
     renumber();
     return row;
   }
-  const saved=window.pfList.read();
+  const saved=restore ? {...restore,items:restore.items.map(x=>({...x,sku:x.sku||'CUSTOM'}))} : window.pfList.read();
   saved.items.forEach(add);
   fields.requirements.value=saved.notes;
   const units=parms.get('units'), days=parms.get('days');
@@ -125,9 +127,9 @@
   if(sku && !location.hash)history.replaceState(null,'',location.pathname+location.search+'#engineering-rfq');
   el('add').onclick=()=>add().elements.model.focus();
   el('save').onclick=()=>{
-    const items=list().map(i=>({...i,pack:i.variant.slice(180),variant:i.variant.slice(0,180)}));
+    const items=list();
     if(items.some(i=>i.pack.length>160)) {el('memory').textContent='Maximum 340 caractères par variante pour enregistrer la sélection.';return;}
-    el('memory').textContent=window.pfList.write({items,notes:saved.notes,terms:saved.terms})?'Références enregistrées dans cet onglet uniquement.':'Enregistrement impossible. Vérifiez les données saisies.';
+    el('memory').textContent=window.pfList.write({items,notes:fields.requirements.value,terms:fields.written.checked})?'Références enregistrées dans cet onglet uniquement.':'Enregistrement impossible. Vérifiez les données saisies.';
   };
   el('clear').onclick=()=>{window.pfList.write(null);el('memory').textContent='Sélection effacée. Les champs du formulaire restent inchangés.';};
   function filesChanged(){

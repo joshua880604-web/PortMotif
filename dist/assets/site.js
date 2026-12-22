@@ -101,7 +101,9 @@ if (form) {
     return select;
   }
 
-  const params = new URLSearchParams(location.search);
+  const {params,restore} = window.pmBrief;
+  const pair = params.get('paired');
+  const paired = pair && params.getAll('sku').length === 2 && params.getAll('sku').includes(pair);
   const projectNotes = new Map(Object.entries({
     "iphone-project": "USB-C chargers for iPhone projects. Confirm target devices, plug, output profiles, sample terms and minimums. Quote adapters, cables and packing separately.",
     "clear-cases": "Clear TPU cases. Confirm each mold and minimum quantity separately. Quote individual model labels.",
@@ -413,9 +415,9 @@ if (form) {
   const options = template.content.querySelector("select").options;
   const validProducts = new Set(Array.from(options, option => option.value).filter(Boolean));
   const fromDetail = products.length === 1 && validProducts.has(products[0]) && !project && !useExample;
-  const units = fromDetail && params.get("units");
+  const units = (fromDetail || paired) && params.get("units");
   const quantity = units && /^[1-9][0-9]{0,8}$/.test(units) ? Number(units) : null;
-  const extras = fromDetail ? [
+  const extras = fromDetail || paired ? [
     params.get("sample") === "1" && "Please quote a sample and its lead time.",
     params.get("docs") === "1" && "Please list available compliance documents for this model.",
     params.get("oem") === "1" && "Please include logo and packaging options with minimum quantities."
@@ -501,6 +503,9 @@ if (form) {
   if (configured && project === 'branded-cables' && field('braid')) brief.push('Requested braid color: ' + field('braid'));
   if (configured && project === 'iphone-project' && field('device')) brief.push('Target devices: ' + field('device'));
   if (configured && params.get('sample') === '1') brief.push('Please quote sample costs and timing before the production order.');
+  if (paired && params.get('buyerSpec') && variants[products.indexOf(pair)]) {
+    brief.push(pair + ' — ' + variants[products.indexOf(pair)]);
+  }
   function requestedLine(sku, index) {
     let qty = useExample ? example.rows[index][2] : quantity;
     let spec = variants[index]?.slice(0,180) || '';
@@ -519,6 +524,10 @@ if (form) {
         spec = field('model-' + sku);
       }
     }
+    if (paired && sku===pair) {
+      spec = params.get('buyerSpec') || spec;
+      return [sku, spec, qty, packCode==='shown' ? shownPacks.get(sku) : singlePack.get(packCode)];
+    }
     return [sku, spec, qty, projectPack || packRequests[index]];
   }
 
@@ -534,6 +543,11 @@ if (form) {
     for (const [sku, variant] of order.items) addLine(sku, variant, order.count);
   }
   if (companion) addLine(companion[0], companion[1], quantity);
+  if (restore) {
+    for (const x of restore.items) addLine(x.sku,x.variant,x.qty,x.pack,null,true);
+    syncRows();
+    notesField.value = restore.notes;
+  }
   if (!lines.children.length) addLine();
   const initialNotes = notesField.value;
   const selectionKey = () => Array.from(lines.children, row =>

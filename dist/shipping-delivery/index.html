@@ -1,7 +1,7 @@
 <!doctype html>
-<html class="procurement" lang="en" data-type="support"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html class="procurement" lang="en" data-type="support"><head><script defer src="/assets/rfq-bridge.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><meta name="page-type" content="support"><meta name="site-kind" content="tech"><meta name="theme-color" content="#f7f8fa"><meta name="description" content="Estimate carton volume, gross and chargeable weight for OEM accessory orders. Compare split shipments, freight methods and delivery terms from China."><title>Shipping &amp; Delivery for OEM Accessories from China | PortMotif</title>
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=buyer13" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=buyer13"><link rel="stylesheet" href="/assets/buyers.css"><script src="/assets/freight.js?v=dim1" defer></script><script src="/assets/buyers.js?v=dim1" defer></script><!-- begin metadata -->
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/direction.css"><link rel="stylesheet" href="/assets/procurement.css"><script src="/assets/navigation.js?v=steps1" defer></script><link rel="stylesheet" href="/assets/oem-style.css?v=buyer13"><link rel="stylesheet" href="/assets/buyers.css"><script src="/assets/freight.js?v=dim1" defer></script><script src="/assets/buyers.js?v=dim1" defer></script><!-- begin metadata -->
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://portmotif.com/shipping-delivery/">
 <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,7 +40,7 @@
 <p class="support-note">For courier or air freight, choose a divisor only if your carrier compares weights per carton. Divide each carton’s volume in cm³ by that divisor. The calculator uses the higher of this dimensional weight and the gross weight for each carton, then adds the results.</p>
 <details class="support-note"><summary style="cursor:pointer;font-weight:700">How the eight-carton example works</summary><p class="support-note">Try the mixed shipment with a divisor of 5,000. Each phone case carton measures 40 × 30 × 20 cm, so it counts as 4.8 kg even though it weighs 3 kg. Across all eight cartons, the estimate is 74.1 kg against 70.5 kg gross.</p></details>
 <p class="support-note">Confirm the carrier’s divisor, rounding and minimums. Leave the divisor blank for ocean freight or shipment-level pricing. This estimate excludes freight rates.</p></div>
-<form id="carton-form" action="/request-a-quote/" method="get">
+<form id="carton-form" action="/request-a-quote/" method="dialog" data-rfq-source>
 <input type="hidden" name="cartonDemo" id="carton-demo" value="1" disabled>
 <div id="carton-groups">
 <fieldset class="pack-group"><legend>Carton group 1</legend>
