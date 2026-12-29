@@ -1,6 +1,6 @@
 // Keep project values out of HTTP requests, copied links and browser history.
 (() => {
-  const paths = ['/it/preventivo/', '/ja/request-a-quote/', '/pl/zapytanie-ofertowe/', '/request-a-quote/', '/de/angebot-anfordern/', '/es/solicitar-cotizacion/', '/fr/demande-de-devis/'];
+  const paths = ['/zh-cn/request-a-quote/', '/it/preventivo/', '/ja/request-a-quote/', '/pl/zapytanie-ofertowe/', '/request-a-quote/', '/de/angebot-anfordern/', '/es/solicitar-cotizacion/', '/fr/demande-de-devis/'];
   const lang = document.documentElement.lang;
   const fail = {
     en:'Tab storage is unavailable. Keep this page open and copy the requirements into a new quote manually.',
@@ -8,6 +8,7 @@
     es:'El almacenamiento de la pestaña no está disponible. Mantenga esta página abierta y copie los datos manualmente en otra solicitud.',
     ja:'保存できません。この画面を開いたまま、新しい依頼に仕様をコピーしてください。',
     it:'Salvataggio non riuscito. Tieni aperta questa pagina e copia i dati nella nuova richiesta.',
+    'zh-CN':'无法保存。请保留当前页面，并将规格复制到新询价单。',
     pl:'Pamięć karty niedostępna. Pozostaw tę stronę otwartą i skopiuj wymagania do nowego zapytania.',
     fr:'Stockage indisponible. Gardez cette page ouverte et copiez les informations dans une nouvelle demande.'
   }[lang];
