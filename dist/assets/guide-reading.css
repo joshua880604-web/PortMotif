@@ -1,0 +1,70 @@
+/* Reading layout for the English buying guides. */
+#main .article .section-heading {display:block;max-width:none;margin-bottom:26px}
+#main .article h1 {font-size:clamp(2rem,4.2vw,2.9rem);line-height:1.14;text-wrap:balance;max-width:none}
+#main .article h2 {text-wrap:pretty}
+#main .article [id],#main .guide-index h2[id] {scroll-margin-top:128px}
+#main .article .guide-intro {
+  display:grid;grid-template-columns:minmax(0,1fr) 194px;gap:24px;align-items:center;
+  border-top:1px solid #cfdcde;border-bottom:1px solid #cfdcde;
+  padding:22px 0;margin-top:22px
+}
+#main .guide-intro .answer-title {
+  font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.11em;
+  color:#235961;margin:0 0 9px;line-height:1.35
+}
+#main .guide-intro .lead {max-width:100%;line-height:1.64;font-size:1.1rem;color:#293f44;margin:0}
+#main .article .guide-photo {margin:0}
+#main .guide-photo img {border-radius:6px;display:block;width:100%;height:145px;object-fit:contain;background:#f0f0f0}
+#main .guide-photo figcaption {text-align:center;color:#52636a;font-size:.77rem;margin:6px 0 0;line-height:1.4}
+#main .article .guide-shortcuts {margin-top:6px;gap:0 24px}
+#main .article .guide-shortcuts a::after {content:'↓';margin-left:6px;font-weight:600;font-size:.92em}
+#main .article .guide-shortcuts a:hover,#main .guide-index .guide-shortcuts a:hover {text-decoration:underline}
+#main .article .section-heading + h2 {margin-top:24px}
+#main .article > p,#main .article li {line-height:1.71}
+#main .article .guide-contact {font-size:.96rem;color:#445961;border-top:1px solid #ccd7da;padding-top:20px;margin:26px 0 0}
+#main .guide-contact a {font-weight:700;white-space:nowrap}
+#main .guide-ask {font-size:1rem;color:#47575b;line-height:1.6}
+#main .guide-calc {margin:22px 0 34px;padding:22px 24px;background:#e9f2f1;border-radius:7px;border:1px solid #c5dcd9}
+#main .guide-calc .calc-title {display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+#main .guide-calc button {font:inherit;font-size:.91rem;background:none;border:none;color:#20565d;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:7px}
+#main .guide-calc h3 {font-size:1.23rem;color:#163e43;line-height:1.3;margin:0}
+#main .guide-calc p {margin:6px 0 18px;font-size:.95rem;line-height:1.6}
+#main .calc-fields {display:grid;grid-auto-columns:1fr;grid-auto-flow:column;gap:16px}
+#main .guide-calc label {display:flex;flex-direction:column;justify-content:space-between;gap:6px;margin:0;min-width:0;color:#24494d;font-size:.89rem;font-weight:700}
+#main .guide-calc :is(input,select) {width:100%;min-width:0;height:45px;background:white;border:1px solid #abc1c2;border-radius:4px;margin:0;font:inherit;font-size:1rem;padding:8px 12px;color:#152e34}
+#main .guide-calc :focus-visible {outline:2px solid #20565d;outline-offset:3px}
+#main .guide-calc output {display:block;border-top:1px solid #b9d1cf;padding:15px 0 0;margin-top:18px;color:#103e43;line-height:1.6;font-size:1.02rem;font-weight:700}
+#main .guide-index .section-heading {max-width:760px}
+#main .guide-index .guide-card {
+  display:grid;grid-template-columns:108px minmax(0,1fr);grid-template-rows:auto 1fr auto;
+  gap:9px 22px;align-items:start;padding:23px;overflow-wrap:break-word
+}
+#main .guide-card img {width:108px;height:108px;display:block;object-fit:contain;background:#f0f0f0;grid-row:1 / -1;border-radius:5px}
+#main .guide-index .guide-card :where(h3,p,.link-label) {margin:0;grid-column:2}
+#main .guide-card h3 {font-size:1.2rem;line-height:1.36;text-wrap:pretty}
+#main .guide-card p {font-size:.965rem;line-height:1.55}
+#main .guide-index .guide-card .link-label {padding-top:5px}
+#main .guide-index .guide-card:hover,#main .guide-index .guide-card:focus-visible {border-color:#557f81}
+@media(max-width:960px){
+  #main .guide-index .guide-card {grid-template-columns:78px minmax(0,1fr);gap:9px 16px;padding:18px}
+  #main .guide-card img {height:78px;width:78px}
+}
+@media(max-width:640px){
+  #main .article .guide-intro {display:block;padding:17px 0;margin-top:18px}
+  #main .guide-intro .lead {font-size:1.03rem;line-height:1.6}
+  #main .article .guide-photo {display:none}
+  #main .article .guide-shortcuts {gap:0 15px}
+  #main .article .guide-shortcuts a {font-size:.9rem}
+  #main .article .section-heading {margin-bottom:16px}
+  #main .article .section-heading + h2 {margin-top:18px}
+  #main .guide-calc {padding:16px}
+  #main .calc-fields {display:flex;flex-direction:column;gap:12px}
+  #main .guide-calc label {display:grid;grid-template-columns:minmax(0,1fr) 38%;align-items:center}
+  #main .article [id],#main .guide-index h2[id] {scroll-margin-top:148px}
+}
+@media(max-width:480px){
+  #main .guide-index .guide-card {grid-template-columns:minmax(0,1fr) 76px;grid-template-rows:auto auto auto;align-items:center;gap:10px}
+  #main .guide-index .guide-card img {width:76px;height:76px;grid-column:2;grid-row:1}
+  #main .guide-index .guide-card h3 {grid-column:1;grid-row:1;font-size:1.1rem}
+  #main .guide-index .guide-card :is(p,.link-label) {grid-column:1/-1}
+}
