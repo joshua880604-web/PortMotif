@@ -1,0 +1,179 @@
+/* German buying guides */
+#main.rg{--deep:#15383e;--accent:#00685f;--fog:#edf5f3;--rule:#d5e2e0;--note:#50666b;color:var(--deep);background:#fff;padding:0;line-height:1.6;font-size:17px}
+#main.rg .wrap{width:min(1140px,calc(100% - 80px));margin-inline:auto}
+#main.rg :is(p,li,small,td){color:#344e53;line-height:1.63}
+#main.rg :is(h1,h2,h3){color:var(--deep);line-height:1.16;text-wrap:balance;letter-spacing:-.035em;font-weight:760;margin:0;max-width:none;hyphens:manual}
+#main.rg h1{font-size:clamp(2.2rem,3.74vw,3.4rem);line-height:1.1;letter-spacing:-.047em;max-width:25ch}
+#main.rg h2{font-size:clamp(1.55rem,2.3vw,2.1rem)}
+#main.rg h3{font-size:1.23rem}
+#main.rg a{color:var(--accent);text-decoration-thickness:1px}
+#main.rg a:hover{text-decoration:underline;text-underline-offset:.24em}
+#main.rg :is(button,summary){cursor:pointer}
+#main.rg button{background:transparent;color:var(--accent);padding:0;border:0;font-weight:700}
+#main.rg a:focus-visible,#main.rg :is(button,input,summary):focus-visible{outline:3px solid #098575;outline-offset:3px}
+.rg-top{background:linear-gradient(116deg,#f6f9f8,#e4efee);border-bottom:1px solid var(--rule)}
+#main.rg .rg-crumb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;line-height:1.4;color:var(--note);font-size:13px;padding-top:24px}
+#main.rg .rg-crumb a{font-size:inherit;color:inherit}
+.rg-crumb span{color:#778e8e}
+.rg-hero{display:grid;grid-template-columns:1.5fr 1fr;gap:6%;align-items:center;padding:40px 0 56px}
+#main.rg .rg-over{font-size:12px;color:var(--accent);font-weight:820;letter-spacing:.12em;text-transform:uppercase;margin-bottom:15px}
+#main.rg .rg-hero p{font-size:clamp(17px,1.4vw,20px);max-width:61ch;margin:20px 0 0;line-height:1.55;text-wrap:pretty}
+.rg-actions,.rg-chaps{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:26px}
+#main.rg .rg-btn{display:inline-flex;justify-content:space-between;align-items:center;gap:18px;padding:14px 21px;background:var(--accent);border-radius:7px;line-height:1.4;color:white;text-decoration:none;font-size:15px;font-weight:730}
+#main.rg .rg-btn:hover{background:var(--deep)}
+.rg-btn span{font-size:19px;line-height:1}
+#main.rg .rg-next,#main.rg .rg-chaps a{font-size:15px;font-weight:750;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+#main.rg .rg-next:hover,#main.rg .rg-chaps a:hover{text-decoration:underline}
+#main.rg .rg-model{display:grid;justify-items:center;text-decoration:none;gap:14px}
+.rg-model img{display:block;max-width:100%;width:auto;height:auto;max-height:clamp(245px,23vw,314px);object-fit:contain;mix-blend-mode:multiply;border-radius:10px}
+#main.rg .rg-model span{font-size:13px;color:var(--note);font-weight:680}
+#main.rg .rg-model:hover span{text-decoration:underline}
+#main.rg .rg-layout{display:grid;grid-template-columns:minmax(0,780px) minmax(210px,1fr);gap:7%;align-items:start;padding-top:50px;padding-bottom:70px}
+.rg-rail{grid-column:2;grid-row:1;position:sticky;top:106px;padding:6px 0 6px 24px;border-left:1px solid var(--rule)}
+#main.rg .rg-rail nav{display:block}
+#main.rg .rg-rail a{display:block;font-size:15px;text-decoration:none;font-weight:610;color:var(--note);padding:7px 0}
+#main.rg .rg-rail a:hover{color:var(--accent);text-decoration:underline}
+#main.rg .rg-rail .rg-back{margin-top:17px;color:var(--accent)}
+.rg-copy{grid-column:1;grid-row:1;min-width:0}
+#main.rg .rg-copy section+section{border-top:1px solid var(--rule);margin-top:42px;padding-top:35px}
+#main.rg .rg-copy h2{margin-bottom:18px}
+#main.rg .rg-copy h3:not(.rg-trow h3){margin-top:24px;margin-bottom:12px}
+#main.rg .rg-copy p+p{margin-top:15px}
+#main.rg .rg-copy a{font-weight:650}
+#main.rg .rg-copy .rg-key{border-left:4px solid #b47029;background:#fff8ee;padding:16px 20px;color:#553b20;margin:22px 0}
+#main.rg .rg-table{margin:23px 0;overflow:auto;border:1px solid var(--rule);border-radius:9px}
+#main.rg table{border-collapse:collapse;font-size:15.5px;width:100%;table-layout:fixed}
+#main.rg :is(td,th){padding:13px 16px;line-height:1.5;vertical-align:top;text-align:left;hyphens:auto;overflow-wrap:anywhere}
+#main.rg th{color:var(--deep);font-weight:740}
+#main.rg thead{background:#e6f1ee}
+#main.rg :is(td,th):first-child{width:26%}
+#main.rg tbody tr{border-top:1px solid var(--rule)}
+#main.rg tbody tr:nth-child(even){background:#f7faf9}
+#main.rg .rg-steps{list-style:none;counter-reset:rg;margin:18px 0;padding:0}
+#main.rg .rg-steps li{counter-increment:rg;padding:10px 0 10px 45px;position:relative}
+.rg-steps li:before{content:counter(rg);position:absolute;top:10px;left:0;font-weight:750;font-size:15px;color:var(--accent);background:#e1f1ed;line-height:30px;text-align:center;width:30px;border-radius:50%}
+#main.rg figure{margin:24px 0}
+.rg-photo img{display:block;width:100%;max-height:370px;object-fit:cover;border-radius:9px}
+#main.rg .rg-photo figcaption,#main.rg small{display:block;margin-top:11px;font-size:14px;line-height:1.5;color:var(--note)}
+#main.rg details{border-top:1px solid var(--rule)}
+#main.rg summary{padding:17px 40px 17px 0;font-weight:710;color:var(--deep);position:relative;list-style:none;line-height:1.45}
+#main.rg summary::-webkit-details-marker{display:none}
+#main.rg summary:after{position:absolute;right:6px;content:'+';color:var(--accent);font-size:22px;top:12px}
+#main.rg details[open] summary:after{content:'−'}
+#main.rg details p{margin:0 0 19px}
+#main.rg .rg-tool,#main.rg .rg-pins,#main.rg .rg-copy .rg-ask{background:var(--fog);border:1px solid #c4ded8;border-radius:12px;padding:clamp(16px,2.1vw,30px);margin:22px 0}
+#main.rg .rg-copy .rg-ask{margin-top:40px}
+#main.rg .rg-ask ul{padding-left:22px;margin:14px 0}
+.rg-ask li+li{margin-top:5px}
+#main.rg .rg-in{display:flex;gap:16px;flex-wrap:wrap}
+#main.rg .rg-in label{flex:1 0 144px;display:flex;flex-flow:column;justify-content:space-between}
+#main.rg label{display:block;font-size:14px;color:var(--deep);font-weight:720}
+#main.rg input:not([type=checkbox]){display:block;width:100%;min-width:0;max-width:310px;background:white;color:var(--deep);padding:10px 12px;font-size:17px;line-height:1.4;border:1px solid #91b0ae;border-radius:6px;margin-top:6px}
+#main.rg .rg-trow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+#main.rg .rg-trow button{font-size:14px;text-decoration:underline;text-underline-offset:.22em}
+#main.rg output,#match:not(:empty),#rg-brief{display:block;font-size:17px;color:#064e48;border-top:1px solid #c2d8d3;padding-top:16px;margin-top:17px;font-weight:720}
+#main.rg #probe label{display:flex;align-items:flex-start;gap:11px;font-size:16px;font-weight:550;padding:7px 0;cursor:pointer}
+#probe input{width:18px;height:18px;flex:none;margin:4px 0 0;accent-color:var(--accent)}
+#main.rg #anfrage form{margin-top:14px}
+#main.rg #modelle a{display:block;padding:4px 0}
+#main.rg #modelle table{margin:0}
+#main.rg #modelle .rg-table{margin-top:0}
+#main.rg .rg-pins{margin:24px 0}
+.rg-pins figcaption{font-weight:750}
+.rg-pick{display:inline-flex;border-radius:7px;background:white;border:1px solid #bfd6d1;padding:3px;margin:12px 0 0}
+#main.rg .rg-pick button{font-size:15px;border-radius:5px;padding:7px 18px}
+#main.rg .rg-pick button[aria-pressed=true]{background:var(--accent);color:white}
+.rg-shell{background:#2c4b52;padding:13px 18px;border-radius:42px;margin:15px 0}
+.rg-contacts{display:grid;grid-template-columns:repeat(12,1fr);gap:9px 3px}
+.rg-contacts span{font:600 clamp(10px,1.1vw,14px)/1.5 ui-monospace,monospace;text-align:center;background:#d9e2e4;border-radius:4px;padding:6px 0}
+.rg-contacts b{display:block;font-weight:450;font-size:90%}
+.rg-contacts .high{background:#d1e3ff}.rg-contacts .cc{background:#f9e8a6}.rg-contacts .pwr{background:#ffd2c3}.rg-contacts .usb{background:#b7f0d7}.rg-contacts .aux{background:#e5dafb}
+#main.rg .rg-map p{font-size:16px}
+#main.rg .rg-links h2{font-size:1.26rem;margin-bottom:14px}
+#main.rg .rg-links a{display:block;width:fit-content;padding:6px 0;font-size:15px;font-weight:620;text-decoration:none}
+#main.rg .rg-links a:hover{text-decoration:underline}
+.rg-foot{background:#f1f6f5;border-top:1px solid var(--rule);padding:43px 0 54px}
+.rg-cols,.rg-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px 44px}
+#main.rg .rg-hero>img{width:100%;height:auto;max-height:310px;object-fit:cover;border-radius:12px}
+#main.rg-hub h1{max-width:18ch}
+.rg-groups{padding:40px 0 66px}
+.rg-group+.rg-group{margin-top:34px}
+#main.rg .rg-group h2{font-size:clamp(1.4rem,2.15vw,1.85rem);margin-bottom:18px}
+.rg-cards{gap:15px 24px}
+#main.rg .rg-card{display:grid;grid-template-columns:118px 1fr auto;gap:20px;align-items:center;text-decoration:none;border-top:1px solid #bcd4d0;padding:18px 0 7px}
+#main.rg .rg-card h3{font-size:clamp(18px,1.55vw,22px);text-wrap:pretty;line-height:1.25}
+#main.rg .rg-card p{font-size:15px;line-height:1.5;margin-top:6px;color:var(--note)}
+.rg-card img{width:100%;height:110px;object-fit:contain;border-radius:8px;background:#f4f5f4}
+#main.rg .rg-card span{align-self:start;font-size:22px;line-height:1}
+#main.rg .rg-card:hover h3{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:1050px){
+ #main.rg .wrap{width:calc(100% - 52px)}
+ .rg-hero{gap:4%}
+ #main.rg .rg-layout{gap:4%}
+ #main.rg .rg-card{grid-template-columns:94px 1fr auto;gap:14px}
+}
+@media(max-width:915px){
+ #main.rg .rg-layout{display:block;padding:36px 0 42px;max-width:760px}
+ .rg-rail{display:none}
+ #main.rg .rg-actions{gap:8px 14px}
+ .rg-cards{grid-template-columns:1fr;gap:12px}
+ #main.rg .rg-card{grid-template-columns:112px 1fr auto}
+ .rg-card img{height:92px}
+}
+@media(max-width:720px){
+ #main.rg .wrap{width:calc(100% - 36px)}
+ #main.rg{font-size:16px}
+ #main.rg .rg-crumb{font-size:12px;gap:5px;padding-top:17px}
+ #main.rg h1{font-size:clamp(1.87rem,7.7vw,2.45rem);line-height:1.14}
+ #main.rg h2{font-size:1.5rem}
+ .rg-hero{grid-template-columns:1fr;gap:22px;padding:25px 0}
+ #main.rg .rg-over{margin-bottom:11px;font-size:11px}
+ #main.rg .rg-hero p{margin-top:14px;font-size:16px}
+ #main.rg .rg-actions{margin-top:19px;gap:5px 19px}
+ #main.rg .rg-btn{font-size:14px;padding:13px 15px;gap:11px}
+ #main.rg .rg-next{font-size:14px}
+ #main.rg .rg-model{display:flex;justify-content:flex-start;gap:17px}
+ #main.rg .rg-model img{height:76px;max-width:118px}
+ #main.rg .rg-model span{font-size:12px}
+ #main.rg .rg-chaps{gap:6px 17px;margin:15px 0 -7px}
+ #main.rg .rg-chaps a{font-size:14px}
+ #main.rg .rg-hero>img{max-height:180px;object-position:center 55%}
+ .rg-groups{padding:28px 0 42px}
+ .rg-group+.rg-group{margin-top:25px}
+ #main.rg .rg-card{grid-template-columns:78px 1fr auto;gap:12px;padding:14px 0 3px}
+ #main.rg .rg-card h3{font-size:17px}
+ #main.rg .rg-card p{font-size:14px}
+ .rg-card img{height:80px}
+ .rg-cols{grid-template-columns:1fr;gap:28px}
+ #main.rg .rg-copy section+section{margin-top:29px;padding-top:26px}
+ #main.rg .rg-tool,#main.rg .rg-copy .rg-ask{padding:17px}
+ #main.rg .rg-in label{flex-basis:180px}
+ #main.rg .rg-trow{gap:6px}
+ #main.rg table{font-size:14px}
+ #main.rg :is(th,td){padding:10px 8px}
+ #main.rg .rg-pins{padding:14px}
+}
+@media(max-width:600px){
+ .rg-shell{padding:10px 7px;border-radius:16px}
+ .rg-contacts{gap:6px 2px}
+ .rg-contacts span{writing-mode:vertical-rl;transform:rotate(180deg);min-height:73px;display:flex;gap:4px;justify-content:space-around;align-items:center;font-size:12px;line-height:1}
+ .rg-contacts b{order:1;font-size:11px}
+ #main.rg table{display:block}
+ #main.rg thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #main.rg :is(tbody,tr,th,td){display:block;width:100%!important}
+ #main.rg tbody tr:first-child{border:0}
+ #main.rg tbody tr{padding:14px}
+ #main.rg tbody :is(th,td){padding:0;border:none}
+ #main.rg tbody th{font-size:16px}
+ #main.rg tbody td{margin-top:8px;font-size:15px}
+ #main.rg tbody td:before{display:block;content:attr(data-label);font-size:12px;font-weight:740;color:var(--accent)}
+}
+@media print{
+ #main.rg .rg-rail,#main.rg .rg-actions,#main.rg .rg-pick,#main.rg .rg-trow button{display:none}
+ #main.rg .rg-map[hidden]{display:block!important}
+ #main.rg .rg-layout{display:block}
+ #main.rg .rg-copy :is(figure,tr,.rg-tool){break-inside:avoid}
+}
+#main.rg #anfrage form{background:none;box-shadow:none;border:0;padding:0;display:block}
+#main.rg #anfrage form input[type=number]{width:min(215px,100%)}
+#main.rg .rg-tool output,#main.rg #rg-brief{overflow-wrap:anywhere}
