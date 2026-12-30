@@ -37,11 +37,10 @@
 #main .field :is(section,div)[id]{scroll-margin-top:130px}
 #main .field a{color:var(--ocean);font-weight:700;text-underline-offset:4px}
 #main .field .return{font-size:14px;text-decoration:none}
-#main .leadbox{display:grid;grid-template-columns:minmax(0,1fr) 24%;gap:6%;align-items:center;border-bottom:1px solid var(--hair);padding:26px 0 32px}
+#main .leadbox{max-width:none;padding-top:26px}
 #main .leadbox h1{font-size:clamp(34px,3.65vw,50px);letter-spacing:-.041em;line-height:1.13;margin:11px 0 15px;text-wrap:balance;color:var(--inked)}
-#main .leadbox p{font-size:clamp(17px,1.45vw,19px);color:#3b5157;line-height:1.58}
-.product-shot{display:flex;justify-content:center;align-items:center}
-.product-shot img{width:100%;max-width:232px;height:auto;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply;border-radius:12px;transition:transform .25s}
+.product-shot{display:block;overflow:hidden;border-radius:6px}
+.product-shot img{transition:transform .25s}
 .product-shot:hover img{transform:scale(1.025)}
 .field-grid{display:grid;grid-template-columns:70% 24%;gap:6%;margin-top:32px;align-items:start}
 #main .copy{min-width:0;color:#31474d}
@@ -160,17 +159,14 @@
  .field-grid{display:block;margin-top:23px}
  .field-grid aside{display:none}
  #main .field{max-width:780px}
- #main .leadbox{grid-template-columns:minmax(0,1fr) 20%;gap:3%}
 }
 @media(max-width:740px){
  #main .entries{grid-template-columns:1fr}
  #main a.entry{grid-template-columns:100px 1fr;gap:18px}
  #main .library,#main .field{width:92%;padding-top:20px}
  #main .entry h2{font-size:18px}
- #main .leadbox{display:block;padding:20px 0 21px}
- #main .leadbox p{font-size:16px}
+ #main .leadbox{padding-top:20px}
  #main .leadbox h1{font-size:clamp(29px,6.6vw,36px)}
- .product-shot{display:none}
  #main .field{font-size:16px}
  #main .lab{padding:16px}
  #main .lab h2{font-size:21px}
@@ -226,7 +222,6 @@
 @media(prefers-reduced-motion:reduce){#main *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 #main .up-right{display:inline-block;width:.85em;height:.85em;vertical-align:-.02em}
 #main .jump,#main .refnote{display:none}
-#main .product-shot img{aspect-ratio:4/3}
 @media(max-width:960px){
  #main .refnote{display:block;margin:4px 0;color:#496466;font-size:13px}
  #main .field .jump{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;align-items:center;margin:8px 0}
