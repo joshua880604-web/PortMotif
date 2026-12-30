@@ -5,7 +5,7 @@
   if (el('find')) {
     const cards = many('.entry'), tabs = many('[data-filter]'), input = el('find');
     const fold = str => str.toLowerCase().replace(/[^a-z0-9]+/g,'');
-    const anchors = ['all','new','usb-c','power','screens','cases','tablets'];
+    const anchors = ['all','new','usb-c','power','screens','cases','tablets','mounts'];
     const filter = () => {
       const i = Math.max(0,anchors.indexOf(location.hash.slice(1)));
       const tokens = input.value.trim().split(/\s+/).map(fold);

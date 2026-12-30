@@ -1047,6 +1047,18 @@ Specify the destination market and required reports. We check the model number a
 
 Two USB-C ports let buyers specify a laptop and phone bundle with separate cables. The 65W figure is the total rating.
 
+#### How should I test a dual USB-C charger when a second device connects?
+
+- **C1 first** — Start the laptop task you expect in service. Record its negotiated input before adding the phone.
+- **Add C2** — Record the new power on both ports and any time without charging. Check whether the laptop stays above its minimum requirement.
+- **Reverse the order** — Start with the phone, then add the laptop. Request a second run with the cables swapped between sockets.
+
+**Will a spare 5 W on C1 move to C2?**
+
+Only if the controller supports that allocation. A fixed two-port profile can leave power unused. Ask for the simultaneous output row and the result of a loaded sample test.
+
+- [Check two targets against the power split](https://portmotif.com/guides/does-using-both-charger-ports-slow-charging/)
+
 #### Which 65W GaN charger fits a service team?
 
 Choose the dual-port USB-C charger when a technician must replace a damaged lead without replacing the adapter. Specify spare 5A laptop cables separately. For a shared travel case where loose cables often go missing, compare the retractable CH-002 and measure its reach. Use the two-device power check to screen both options.
@@ -1095,6 +1107,18 @@ Specify the destination market and required reports. We check the model number a
 ### [CH-006 · 100W Multiport GaN Charger](https://portmotif.com/phone-chargers/100w-multiport-gan-charger/)
 
 Two USB-C ports and one USB-A port accommodate both current and older cables. Use this configuration for mixed-device charging kits.
+
+#### Which output rows should a multiport USB-C charger quote include?
+
+- **C1 + C2** — List each device and its minimum profile. Ask whether the two USB-C ports can exchange roles without changing the split.
+- **C1 + A and C2 + A** — Request both rows. A shared circuit may reduce the output on just one USB-C socket when USB-A is occupied.
+- **C1 + C2 + A** — Check the three settled outputs at once. Disconnect and reconnect the accessory and record any interruption to the other devices.
+
+**Can I use a two-port calculation for the three-port setup?**
+
+Use it only for the specified pair with the third port empty. For all three devices, request a separate allocation table and verify it on the actual sample.
+
+- [Compare two-port combinations](https://portmotif.com/guides/does-using-both-charger-ports-slow-charging/)
 
 - **Total rating** — 100W
 - **Ports** — 2 × USB-C, 1 × USB-A
@@ -1370,6 +1394,18 @@ Specify the destination market and required reports. We check the model number a
 ### [CB-006 · Retractable USB-C to USB-C Cable](https://portmotif.com/usb-c-cables/retractable-usb-c-cable/)
 
 A retractable cable for travel kits where loose cable length is a concern. The reference lists a 1 m cable with USB-C plugs at both ends. Reference configuration. Tell us the working length and target wattage. We need a matching model specification and reel test record before confirming private label supply.
+
+#### How should a retractable charging cable be tested?
+
+- **At the first stop** — With the cable disconnected, measure exposed length on each side. Check whether both plugs can reach without pulling on the device.
+- **At full usable reach** — Run the agreed charging profile, then transfer a known file between compatible hosts and devices. Record the data mode separately.
+- **After cycling** — Repeat the same checks on the same ports. Reject intermittent contact, cracked insulation or a plug that retracts against the connector body.
+
+**Can I choose a one-sided reel for a fixed display?**
+
+Specify the fixed end, exit direction and required travel. Request a mechanism drawing for confirmation before treating this two-plug reference as a one-sided reel.
+
+- [Check working reach and reel type](https://portmotif.com/guides/how-do-retractable-charging-cables-work/)
 
 - **Connectors** — USB-C to USB-C
 - **Length** — 1 m
@@ -1993,6 +2029,464 @@ Specify the destination market and required reports. We check the model number a
 ### [Product selection guides](https://portmotif.com/guides/)
 
 Compare specifications, check samples and prepare a production order by model.
+
+### [Does Charging Your Phone in Your Car Drain the Battery?](https://portmotif.com/guides/does-charging-phone-in-car-drain-battery/)
+
+Yes, if the outlet stays powered after you park. A socket that switches off stops feeding the charger. While a conventional car is running, its charging system normally supplies the load. If you do not know when your outlet shuts down, unplug the adapter before leaving the car.
+
+#### Which outlet do you have?
+
+| Observation | Possible explanation | Next check |
+| --- | --- | --- |
+| Phone stops immediately | The outlet may switch with the ignition. | Check the outlet description in the manual. A full phone can also stop drawing power. |
+| Phone charges briefly | A timer or delayed accessory circuit may still be active. | Check the specified delay. Opening a door can change the power state. |
+| Adapter stays lit | The outlet still supplies at least a small load. | Disconnect the adapter for long stops. An LED cannot tell you how many watts it draws. |
+| Car struggles to start | Battery condition, temperature or another load may matter. | Have the starting and charging systems tested. A phone charger alone is not a diagnosis. |
+
+#### How much does one charging session use?
+
+An average 6 W at the socket for two hours uses 12 Wh. Divide by 12 V for roughly 1 Ah drawn from a nominal 12 V supply. If the same socket cuts out after 30 minutes, the estimate falls to 3 Wh, or 0.25 Ah.
+
+Use the time the outlet actually supplies power. The wattage printed on an adapter is a maximum output. The phone will often draw less as it fills, and the adapter itself can draw a small amount after you unplug the phone.
+
+#### Can I leave a USB charger plugged in overnight?
+
+Unplug it if you are unsure. One Ford manual specifies up to 75 minutes of power after switch-off. Another warns against leaving devices connected overnight. Check the exact model year and socket, including the rear cargo outlet.
+
+Accessory mode can keep screens, fans and other vehicle systems awake. The estimate above excludes those loads. Hybrids and EVs may manage their low-voltage batteries differently. Follow the vehicle manual and never idle an engine in an enclosed space.
+
+#### A handover check for fleet vehicles
+
+For each model year, record the outlet location, key position and shutoff rule. At a safe parking spot, check the same adapter and phone at handover. If teams leave vehicles parked over a weekend, include an unplugging instruction on the kit card.
+
+[CC-001 · 20W dual-port car charger](https://portmotif.com/car-chargers/dual-port-usb-car-charger/)
+
+#### Common questions
+
+**Does an empty adapter draw power?**
+
+It can. Its electronics may draw standby current while the outlet is live. Ask for the no-load input current at the vehicle voltage.
+
+**Can I divide battery capacity by phone wattage to get safe parking time?**
+
+No. A starter battery needs reserve to crank the engine. Capacity, charge state and temperature vary.
+
+**What if the phone stops charging every time I turn off the car?**
+
+That may be normal switched power. Check whether it resumes in the vehicle’s specified accessory state before replacing the cable.
+
+#### Technical references
+
+- [Ford owner’s manual · 12 V outlet precautions](https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G1775553&buildtype=web&countryCode=USA&div=f&languageCode=en&moidRef=G1405356&userMarket=usa&vFilteringEnabled=False&variantid=9835)
+- [Ford owner’s manual · Example of a timed accessory socket](https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G1723995&buildtype=web&countryCode=USA&div=f&languageCode=en&moidRef=G1405356&userMarket=gbr&vFilteringEnabled=False&variantid=7143)
+
+### [Why Won’t My Phone Charge in My Car?](https://portmotif.com/guides/why-wont-my-phone-charge-in-my-car/)
+
+Park safely and check for a heat, moisture or damage warning first. If everything looks normal, test the phone and cable on a known working charger. Then try the vehicle outlet in the power mode specified by the manual. Change one part at a time so the first successful test tells you what to check next.
+
+#### Isolate the fault
+
+| Test | What to observe | What to do |
+| --- | --- | --- |
+| Known working wall supply | Same phone and detachable cable | If they fail here, change just the cable, then check the phone with a second compatible supply. |
+| Vehicle USB port | Check the manual for a charging-capable port and its power mode. | Try a second designated port with the same phone and cable. |
+| 12 V accessory socket | Try a compatible adapter known to work in another approved socket. | If both fail here, have the circuit inspected. Never probe the socket with a metal tool. |
+| Integrated charging lead | A separate cable works on a spare output. | Record the failed output and stop using the suspect lead. Check the unit as an assembly. |
+
+#### Why does connecting to the car stereo change the result?
+
+A USB port for the infotainment system may supply limited power. A phone can connect for audio while gaining little charge. Conversely, a charge-only connection can fill the battery without carrying CarPlay or Android Auto data. Check each function separately.
+
+If a plug will not seat, switch off and disconnect power. Check the case opening and look for debris or damage. Follow the phone maker’s cleaning instructions. Do not force a plug, scrape the contacts or bypass a liquid warning.
+
+#### What if it cuts out on bumps?
+
+Do not try to recreate the fault while moving. When parked, look for a plug held at an angle by a case, a cable pulled tight by the console lid or a loose adapter. Replace damaged parts. A loose vehicle socket needs service.
+
+If more than one working adapter fails, check the vehicle manual for the correct fuse and service procedure. Never bypass a fuse or fit one with a higher rating.
+
+#### Separate cable faults from adapter faults
+
+For a return investigation, label the suspect unit and record the vehicle, socket, phone and cable revision. Compare it with a known working sample under the same conditions. Mark each output separately, including any built-in lead.
+
+[CC-002 · Retractable USB-C car charger](https://portmotif.com/car-chargers/retractable-usb-c-car-charger/)
+
+#### Common questions
+
+**Why does the rear USB port work but the front one does not?**
+
+They may use different circuits or have different functions. Check the manual for each location.
+
+**Should I buy a higher-wattage charger first?**
+
+Verify that the outlet supplies power and the phone charges elsewhere first. Extra wattage cannot repair a failed connection.
+
+**What if the charging symbol is visible?**
+
+Check the charge limit, battery temperature and gain over a fixed interval with the screen off. A slow connection needs a different test.
+
+#### Technical references
+
+- [Apple · Troubleshooting wired charging](https://support.apple.com/en-us/108805)
+- [Ford owner’s manual · 12 V outlet precautions](https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G1775553&buildtype=web&countryCode=USA&div=f&languageCode=en&moidRef=G1405356&userMarket=usa&vFilteringEnabled=False&variantid=9835)
+- [Apple · Temperature limits for iPhone and iPad](https://support.apple.com/en-us/118431)
+
+### [Why Does My Phone Charge So Slowly in My Car?](https://portmotif.com/guides/why-does-my-phone-charge-so-slowly-in-my-car/)
+
+The phone may be using much of the power it receives. Navigation, a bright screen and heat can reduce battery gain. A built-in USB port or a shared adapter can also limit input. Compare one cool phone on two compatible sources with the same cable and the screen off.
+
+#### What limits battery gain?
+
+| Clue | Possible limit | Parked comparison |
+| --- | --- | --- |
+| Faster on a wall charger | The vehicle port may offer less power or a different protocol. | Check the USB output label. Try a compatible PD adapter in an approved accessory socket. |
+| Slower with a passenger | A second device changes the available split. | Keep the same port and cable. Compare one device with both connected. |
+| Stops in direct sun | Thermal protection may reduce or pause charging. | Move out of sunlight and let the phone return to normal temperature. |
+| Only slow near full | The phone may taper charging or hold at a configured limit. | Compare again at a moderate battery level with the same settings. |
+
+#### Is a 12 V charger faster than the built-in USB port?
+
+It depends on the USB output each one offers. A 5 V, 1 A outlet can supply up to 5 W. A dedicated adapter offering 9 V at 2 A can supply up to 18 W on that profile, provided the phone and cable support it. The 12 V marking identifies the adapter input.
+
+Some newer vehicles already provide high-power USB-C. Read the manual before adding hardware. Keep any separate data connection in mind if your dashboard relies on wired projection.
+
+#### Why does the battery percentage fall while plugged in?
+
+The display, navigation and cellular radio consume energy while the phone charges. If consumption exceeds usable input, the battery supplies the difference. In heat, the phone may reduce input even further.
+
+Two points gained in 15 minutes and seven points gained in 15 minutes differ by five percentage points. A phone gauge is rounded, and the rate changes as the battery fills. Use repeated runs to spot a pattern. A USB power meter is needed for electrical measurements.
+
+#### Specify the busiest passenger setup
+
+Name the device on each port. Record the output offered with the driver’s phone alone and again after connecting other devices. Note any interruption and the time to recover. Request the per-port allocation for the exact adapter revision.
+
+[CC-003 · 3-port USB-C car charger](https://portmotif.com/car-chargers/3-port-usb-c-car-charger/)
+
+#### Common questions
+
+**Will a 100W charger force 100W into my phone?**
+
+No. A compatible USB PD phone requests a supported power profile. The rating is an available maximum under specified conditions.
+
+**Can a different cable help?**
+
+Yes, if the first one is damaged or limits the supported current. Compare a known working cable of the right rating on the same port.
+
+**Does a low gain prove the charger is defective?**
+
+No. Check screen activity, starting level, heat and the source profile. Repeat the test before drawing a conclusion.
+
+#### Technical references
+
+- [Apple · iPhone charging speeds and shared power](https://support.apple.com/en-us/120619)
+- [Apple · Temperature limits for iPhone and iPad](https://support.apple.com/en-us/118431)
+- [USB-IF · USB Power Delivery](https://www.usb.org/usb-charger-pd)
+
+### [Where Should You Put a Phone Holder in Your Car?](https://portmotif.com/guides/where-to-place-phone-holder-in-car/)
+
+Start with a stable dashboard or console position that leaves the road, instruments, controls and airbag paths clear. A vent can work if its blades support the mount. Check local rules before using the windshield. Set the route while safely parked.
+
+#### Compare four positions
+
+| Location | Reason to try it | Reason to move it |
+| --- | --- | --- |
+| Dashboard | A short glance can cover the route and instruments. | The phone crosses the road view, sits on an airbag cover or lifts off the textured surface. |
+| Center console | A rigid base may keep the windshield clear. | The screen sits too low, covers a control or the cable crosses the shifter. |
+| Air vent | The mount can be removable and close to the driver. | A fin deflects, the heater warms the phone or the mount blocks defrost airflow. |
+| Windshield | A suction base may seat well on clean glass. | Local restrictions, camera sensors or a blocked sightline rule it out. |
+
+#### Where is it legal to mount a phone in the US?
+
+Rules vary by state, vehicle and driver. California Vehicle Code § 23123.5 refers to specific GPS placement rules for windshield mounts. It also describes dashboard or center-console mounting that preserves the road view and limits hand operation under that provision to a single swipe or tap.
+
+Minnesota’s Department of Public Safety directs drivers who use a windshield mount to place it at the bottom of the windshield. Check the current rules for each state on your route. A permitted mounting point does not give you permission to text or browse.
+
+#### How do I check the position before sticking anything down?
+
+Park, set the seat and wheel, then ask a helper to hold a cardboard outline the size of your cased phone at the proposed location. Look ahead and check the full instrument cluster, mirrors and hazard switch. Compare the outline against the airbag zones in the vehicle manual.
+
+Repeat in landscape orientation with the charging plug attached. Keep slack away from pedals, steering and moving parts. If the map requires a long look down, change position or use voice guidance. Pull over safely before changing the setup.
+
+#### Create a fit record for each dashboard
+
+Take a seated-view photo while parked. Record model year, trim, driver position, case width, cable exit and any blocked functions. Confirm clearance for the tallest and shortest drivers before specifying one holder for a fleet.
+
+[PS-003 · Car air vent phone holder](https://portmotif.com/phone-stands/car-air-vent-phone-holder/)
+
+#### Common questions
+
+**Is the middle of the windshield a good default?**
+
+No. It can obscure the road or interfere with sensors. Check the applicable placement rules first.
+
+**Should the phone be on the left or right?**
+
+That depends on the driving position and dashboard. Reject any location that blocks a mirror or requires reaching through the wheel.
+
+**What if the vent is round?**
+
+Check for a fixed support and a mount designed for that geometry. A rotating center may move with the phone.
+
+#### Technical references
+
+- [California Vehicle Code § 23123.5 · Mounting and operation](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=23123.5)
+- [Minnesota Department of Public Safety · Hands-free driving](https://dps.mn.gov/divisions/ots/safe-driving-information-and-laws/driver-and-passenger-safety/hands-free-cell-phone-driving)
+- [NHTSA · Avoiding distracted driving](https://www.nhtsa.gov/campaign/distracted-driving)
+
+### [Do Magnetic Phone Holders Work With a Case?](https://portmotif.com/guides/do-magnetic-phone-holders-work-with-a-case/)
+
+Yes, if the holder and case use compatible attachment systems and sit flush. A matching magnetic ring can align with a ring mount. A conventional magnet may require a separate plate. A case that stays attached can still interfere with the camera or wireless charging.
+
+#### Match the holder to the case
+
+| Setup | Check first | Failure to watch for |
+| --- | --- | --- |
+| Ring mount and ring case | Match the ring location and diameter to the holder. | The camera surround touches first, leaving a gap on the opposite edge. |
+| Plate-based mount | Use the plate and placement specified for that holder. | A loose plate can shift. Metal over a charging coil can interfere with wireless power. |
+| Thick protective case | Compare the fully assembled case with the mount’s supported thickness. | The extra gap can weaken retention. A raised kickstand can tilt the phone. |
+| Mechanical clamp | Measure width across the case and depth at the jaws. | Pads press the power button or contact only the curved edges. |
+
+#### Do MagSafe cases work with car mounts?
+
+A compatible ring mount is the starting point. A MagSafe-style case does not guarantee fit on an older rectangular plate holder. A mechanical vent clip can hold the same phone by its edges if the jaws clear the controls.
+
+For a powered mount, check the charging standard separately. Remove wallet attachments and cards. Do not add a metal plate over the charging area to improve grip.
+
+#### How can I spot a poor fit without driving?
+
+Work over a padded surface with the phone supported. Attach it in portrait orientation, check the gap at the camera corner and turn the holder to landscape. If the case slides, the ring lifts or the joint droops, stop and identify which interface moved.
+
+Then test focus on the same nearby object with the phone off and on the mount. Some powerful magnets close to an iPhone camera can interfere with stabilization or autofocus. Remove the accessory if focus changes.
+
+#### Separate three claims on the sample sheet
+
+Record retention, camera operation and charge continuity in separate columns for each phone and case. Test the heaviest configuration on a secured fixture. A pass on one phone cannot establish compatibility across a model family.
+
+[PC-003 · Clear magnetic iPhone case](https://portmotif.com/phone-cases/clear-magnetic-iphone-case/)
+
+#### Common questions
+
+**Will magnets work through silicone?**
+
+Sometimes. Thickness, distance and any built-in ring matter more than the material name alone. Test the finished part.
+
+**Can I stick any ring on the back?**
+
+Use the ring approved for the mounting system and case surface. Check position and adhesion before relying on it.
+
+**Can I use a magnetic holder without wireless charging?**
+
+Yes. A passive mount provides attachment only. Check cable clearance if you plan to charge through the phone port.
+
+#### Technical references
+
+- [Apple · Magnetic accessories and camera stabilization](https://support.apple.com/en-us/102434)
+- [Apple · Wireless charging and cases](https://support.apple.com/en-us/108377)
+- [Apple · MagSafe charger setup](https://support.apple.com/en-us/105047)
+
+### [How Do Retractable Charging Cables Work?](https://portmotif.com/guides/how-do-retractable-charging-cables-work/)
+
+In a typical spring-loaded reel, pulling the cable rotates a spool and stores energy in a spring. A stop holds the selected length. Releasing it lets the spring rewind the cable. Some reels need both ends pulled together. Built-in charger leads usually extend from one side.
+
+#### Identify the mechanism
+
+| Design | How to extend it | What to verify |
+| --- | --- | --- |
+| Two loose plugs | On a dual-pull model, take one plug in each hand and pull evenly. | Check how far each side extends and where the housing rests. |
+| Lead built into a charger | Steady the housing and follow the indicated pull direction. | The reel must reach the device without lifting the charger out of its socket. |
+| Click-stop reel | Move gently to a locking point, then ease off. | Use the specified release motion. Some reels need a short extra pull. |
+| Button release | Hold the plug while pressing the release. | Guide the lead back. Keep fingers clear and prevent the connector snapping into the housing. |
+
+#### Why does the cable stop short or fail to rewind?
+
+Unplug both ends. Check for a twist at the exit, a kink or a stop that has not released. Align the lead and use the manufacturer’s release motion once. Stop if it binds, makes a grinding noise or shows exposed material. Leave the spring housing closed.
+
+A reel that returns cleanly can still have an intermittent conductor. Repeated disconnects at a particular extension are grounds to take the cable out of service.
+
+#### Does a retractable USB-C cable support fast charging and data?
+
+The reel controls storage. The conductors, connectors and any required electronic marking determine electrical capability. Check the rated current, voltage and data mode separately. A cable can support high charging power while transferring files at USB 2.0 speeds.
+
+For a desk with 72 cm of cable routing and 10 cm of slack, you need at least 82 cm of usable span. Even a 90 cm stop can fail if a dual-pull reel has to sit in a narrow cable opening.
+
+#### Define a repeatable reel trial
+
+Agree on the extension length, cycle count, pull direction and return speed. Measure usable reach and check the lock at each stop. Repeat the same charging and file-transfer tests before and after cycling. Request the observations for the sample revision you plan to order.
+
+[CB-006 · Retractable USB-C cable](https://portmotif.com/usb-c-cables/retractable-usb-c-cable/)
+
+#### Common questions
+
+**Can I pull just one end?**
+
+Only if the mechanism is designed for it. On a dual-pull reel, uneven traction can jam or strain the cable.
+
+**Does the printed length include the housing?**
+
+Measurement conventions vary. Ask for a drawing that marks the two reference points, the housing position and each stable stop.
+
+**Is the charging cable inside a car adapter replaceable?**
+
+Check the model’s service instructions. An integrated lead may require replacing the complete adapter.
+
+#### Technical references
+
+- [UGREEN · Example of a dual-pull USB-C reel](https://www.ugreen.com/en-ae/products/ae-65904?from=nav_product)
+- [Reelcraft · How the spring and latch work in a larger reel](https://www.reelcraft.com/why-your-hose-reel-wont-lock-or-retract)
+- [USB-IF · USB Power Delivery](https://www.usb.org/usb-charger-pd)
+
+### [Does Using Both Ports on a USB-C Charger Slow It Down?](https://portmotif.com/guides/does-using-both-charger-ports-slow-charging/)
+
+It can. A second device may lower the power available on the first port. Both devices can still charge at their usual rates if each port supplies the requested profile and enough watts. Look up the row for the exact combination of occupied ports.
+
+#### Read the output table
+
+| Label or test | What it tells you | What to verify |
+| --- | --- | --- |
+| C1 alone | The top profile on C1 when other ports are free. | Confirm voltage and current with the intended cable and laptop. |
+| C1 + C2 | Power available to each port when both are used. | Read the order carefully. Swapping plugs can change the result. |
+| C1 + C2 + A | A third connection may change the USB-C split again. | Request the specific three-port row, including any shared group limit. |
+| Connection sequence | A device may briefly renegotiate when another is attached. | Connect in both orders. Record interruptions and the settled profile on each port. |
+
+#### Does a dual USB-C charger always divide power equally?
+
+No. Apple documents two examples on its 35W dual USB-C adapter. A Mac laptop and iPhone can each receive up to 17.5 W. A Mac laptop or iPhone paired with an Apple Watch or AirPods can receive up to 27.5 W on the larger device and 7.5 W on the accessory.
+
+That behavior belongs to the specified adapter. For any other model, ask for its own combination table. If a supplier gives you only a maximum wattage, you cannot infer the split.
+
+#### Why can a 65W charger fall short with two devices?
+
+Consider an illustrative 45 W + 20 W split. A laptop targeting 40 W and phone targeting 25 W add up to 65 W, yet the phone is 5 W short. Spare capacity on the first port may be unavailable to the second.
+
+Compare the actual voltage and current profiles as well. A phone that needs PPS for its top rate may draw less on a port offering fixed profiles only. The same device can taper as it fills or warms up.
+
+#### Test the second connection
+
+First log a laptop on C1. Add the phone on C2, wait for the readings to settle and repeat in reverse order. Capture the minimum acceptable input for each device, any brief drop and whether both recover. On a three-port sample, repeat with USB-A in use.
+
+[CH-005 · 65W dual USB-C GaN charger](https://portmotif.com/phone-chargers/65w-dual-usb-c-gan-charger/)
+
+#### Common questions
+
+**Does leaving an unused cable plugged in matter?**
+
+It depends on charger and cable design. Unplug unused cables for the baseline test. Apple recommends this for its dual-port adapter if a device is charging slowly.
+
+**Will a phone always take its maximum wattage?**
+
+No. Charging level, temperature, cable and negotiated profile all matter.
+
+**Can a phone make a laptop discharge?**
+
+A busy laptop may draw more than its reduced input and use its own battery for the difference. Check the laptop’s minimum adapter requirement.
+
+#### Technical references
+
+- [Apple · Power allocation on the 35W dual USB-C adapter](https://support.apple.com/en-us/111805)
+- [USB-IF · USB Power Delivery](https://www.usb.org/usb-charger-pd)
+- [Apple · iPhone charging speeds and shared power](https://support.apple.com/en-us/120619)
+
+### [How Do You Install a Phone Holder in a Car Air Vent?](https://portmotif.com/guides/how-to-install-a-car-vent-phone-holder/)
+
+Park first. Choose a supported, undamaged vent clear of controls and airbags. Fit the clip or hook as its instructions show, brace the base, then secure the phone in its case. If a blade bends or the head drops, remove the holder and choose another support.
+
+#### Where is the movement?
+
+| Moving part | Common cause | Action while parked |
+| --- | --- | --- |
+| Vent blade tilts | The phone creates leverage that the blade cannot resist. | Support the phone, remove the holder and select another location. |
+| Clip slides forward | The fin is tapered, too thin or too shallow. | Check the grip range. Never pack the gap with a loose shim. |
+| Holder head drops | The joint moves while the base stays still. | Unload it, adjust the joint by hand as directed, then repeat the test. |
+| Phone slides in jaws | Case edges do not sit fully against the pads. | Measure the case at the grip points. Check for raised buttons or a wallet. |
+
+#### How do I know whether to use a clip or hook?
+
+A padded spring clip grips the faces of a compatible blade. Open the jaws as directed, slide them onto the specified part of the fin and release. Never force the clip over a thick trim edge.
+
+An adjustable rear hook reaches behind a blade. Loosen it, align it with the gap, seat it behind the blade and take up slack gently. Stop if the fin starts to flex. Some models also need several level fins for bracing.
+
+#### How do I remove the holder safely?
+
+Remove the phone and support the mount body. Release a spring clip using its tabs or back off a hook until its tip clears the rear of the blade. Withdraw along the installation path. Pulling sideways on a captured hook can break the fin.
+
+Check that the louvers still move freely. If the vehicle relies on this outlet for visibility or the phone gets hot in heater airflow, use a different position.
+
+#### Approve a specific vent and case combination
+
+For PS-003, request a drawing of the vent interface as well as the side clamps that hold the phone. Compare blade spacing, depth and thickness on a representative trim. Test with the widest and heaviest cased phone on a secured fixture.
+
+[PS-003 · Car air vent phone holder](https://portmotif.com/phone-stands/car-air-vent-phone-holder/)
+
+#### Common questions
+
+**Will it fit round vents?**
+
+Only if the mount maker lists that shape and the assembly stays fixed under load. A rotating turbine vent can turn with the phone.
+
+**Can I tighten it with pliers?**
+
+Follow the specified installation method. Extra force can crack a plastic louver. Remove an incompatible mount.
+
+**Can the charging cable hang down?**
+
+Route it clear of controls, steering and pedals. Check both screen orientations for tension and interference.
+
+#### Technical references
+
+- [Belkin · WIC012 vent hook installation](https://www.belkin.com/support-article?articleNum=337577)
+- [Quad Lock · Model-specific vent suitability and installation](https://support.quadlockcase.com/hc/en-us/articles/5319837788175)
+- [NHTSA · Avoiding distracted driving](https://www.nhtsa.gov/campaign/distracted-driving)
+
+### [How Do You Fold an iPad Cover Into a Stand?](https://portmotif.com/guides/how-to-fold-an-ipad-cover-into-a-stand/)
+
+For a three-panel cover, open it fully and fold the front flap behind the iPad along the two existing seams. Bring the free edge back to form a triangle. Rest one face of the triangle on a firm desk behind the screen. Support the iPad until the fold holds.
+
+#### Which way should it stand?
+
+| Cover | How to position it | Common mistake |
+| --- | --- | --- |
+| Tri-fold for viewing | Place the triangle behind the tablet with the screen’s lower long edge on the desk. | A narrow unsupported edge rolls under the load. |
+| Tri-fold for typing | On models that support it, lower the screen so the triangle lifts the far edge. | The support under the near edge tips the screen away from you. |
+| Origami cover | Use the designated diagonal folds and locking points for your model. | Forcing a three-panel triangle can damage diagonal seams. |
+| Rear kickstand | Open the support on the shell to a permitted angle. | Bending a plain front flap will not create a stand. |
+
+#### Why does my iPad cover keep falling flat?
+
+First test it on a clean, rigid table. A bed or soft lap lets the base spread. Check that the free edge is seated at its intended contact point and that the fold rests on a broad face. Some covers use magnets, others use slots.
+
+If it worked before, look for a stretched hinge, separated layer or a shell that no longer holds the corners. Remove extra accessories for the comparison. Do not force a damaged fold to carry the tablet.
+
+#### How can I tell whether my case supports portrait mode?
+
+Check the maker’s diagrams for a vertical orientation. Many simple three-panel covers are designed around a long edge in landscape. If the short edge has no support, use a dedicated portrait stand.
+
+Two models can share a screen size and still put the hinge, camera or controls in different places. Confirm the iPad model number on the back or in Settings under General and About before ordering a replacement.
+
+#### A classroom desk test
+
+For a school sample, specify the exact shell and crease layout. Have users set up the viewing position, type on screen and return the cover to flat. Record slips, accidental sleep events, camera clearance and cable access. Confirm the fold on the supplied model before printing instructions.
+
+[TA-001 · PU folio case for iPad](https://portmotif.com/tablet-accessories/ipad-pu-folio-case/)
+
+#### Common questions
+
+**Does every folio turn into a stand?**
+
+No. A book-style cover with a single flexible hinge may only protect the display. Check for designed folds, slots or a rear support.
+
+**Which side of the cover faces outward?**
+
+The seam pattern and magnetic contact differ by design. Match the illustrated contact point for your cover and stop if the material resists.
+
+**Will a detached keyboard change the angle?**
+
+A keyboard can use a separate groove or prop. Follow the case instructions for keyboard-on and keyboard-off positions.
+
+#### Technical references
+
+- [Apple · Viewing and typing positions on a Smart Folio](https://support.apple.com/en-us/122274)
+- [MOFT · Folding styles and stand positions](https://www.moft.com/blogs/news/how-to-fold-an-ipad-cover)
+- [Case Noir · Stand setup by cover design](https://casenoir.com/pages/how-to-use-ipad-case-as-a-stand)
 
 ### [Is Wireless Charging Bad for Your Battery?](https://portmotif.com/guides/is-wireless-charging-bad-for-battery/)
 
@@ -3320,6 +3814,18 @@ Use the phone case catalog to start a three-model quote. Enter the quantity for 
 
 A magnetic phone case contains magnets or an insert that helps an accessory attach. The right design depends on whether the buyer needs a mount, wallet, stand or wireless charger.
 
+#### Do magnets damage phones?
+
+Ordinary magnetic attachment alone does not establish that a phone is damaged. Distinguish a temporary change in focus from lasting damage. On some iPhones a strong magnetic field near the rear camera can disturb lens positioning. Remove the mount and case, retake the same photo and seek service if the issue persists.
+
+#### Are magnetic car mounts bad for your phone?
+
+Check the location of the magnet relative to the camera, then test for slip and heating separately. A phone can stay attached while the camera struggles to focus. If a charging warning appears, disconnect power and let the phone cool. A change in battery percentage alone cannot identify a magnet as the cause.
+
+[Check a case and holder together](https://portmotif.com/guides/do-magnetic-phone-holders-work-with-a-case/)
+
+[Apple · Magnetic accessories and camera stabilization](https://support.apple.com/en-us/102434)
+
 #### How do you check a magnetic phone stand for slip?
 
 Try the same phone on the same desk in portrait and landscape. Mark the starting angle on a reference photo, then repeat a short touch sequence at the top of the screen. Record whether the entire stand slides, the hinge folds or the ring rotates on the case.
@@ -3619,6 +4125,18 @@ Temperature depends on enclosure size, airflow, load and circuit design. Request
 ### [What Is a MagSafe Case?](https://portmotif.com/guides/what-is-a-magsafe-case/)
 
 A MagSafe case uses a ring of magnets to align compatible chargers and accessories with an iPhone. Correct alignment helps a charging puck sit over the phone’s wireless charging coil.
+
+#### Do MagSafe cases work with car mounts?
+
+A matching ring mount can hold a compatible case if the contact surfaces meet evenly. A plate-based holder may need a different attachment. Compare the holder head with the camera surround before ordering and test both portrait and landscape while parked.
+
+#### Do magnetic phone holders affect wireless charging?
+
+They can. A metal plate, wallet or raised grip can increase the gap or interfere with the charging field. Remove it and test the same phone on the same powered mount, first without the case and then with it. A passive magnetic holder provides no wireless power on its own.
+
+[Check a case and holder together](https://portmotif.com/guides/do-magnetic-phone-holders-work-with-a-case/)
+
+[Apple · Wireless charging and cases](https://support.apple.com/en-us/108377)
 
 #### What the magnetic ring does
 
@@ -4077,6 +4595,19 @@ Magnet count omits layout, spacing, material and the gap through the case. Ask b
 Do not rely on a removable magnetic grip to prevent drops at height. Where retention is mandatory, specify an independently rated tether and an approved attachment point for that use.
 
 - [Car Air Vent Phone Holder](https://portmotif.com/phone-stands/car-air-vent-phone-holder/) — A mechanical phone holder with padded grips and a rotating joint. Check the vent blade profile and the width of the phone in its case before ordering for a fleet. PS-003. Placement: Car vent. Support: Side clamps. Materials: Steel, aluminum alloy, ABS and silicone. Adjustment: 360-degree ball joint, reference design. Vent interface: Verify blade spacing, thickness and orientation. Clamp range: Request minimum and maximum usable widths. Request clamp dimensions, compatible vent profiles and vibration test conditions for the chosen mount.
+
+#### What should a fleet send for an air vent phone mount trial?
+
+- **Vent side** — Send a side view with blade depth, gap and thickness. Identify curved or rotating blades separately.
+- **Phone side** — Measure the width and depth with the case installed. Mark the buttons and charging plug on a photo.
+- **Loaded check** — With the vehicle parked, check portrait and landscape. Record separately whether the vent, joint or phone moves.
+
+**Will a clip for horizontal vents fit a vertical blade?**
+
+Only if the attachment is designed for that orientation and can support the loaded assembly. A rotating cradle does not establish vent compatibility.
+
+- [See clip and hook installation](https://portmotif.com/guides/how-to-install-a-car-vent-phone-holder/)
+- [Compare mounting positions](https://portmotif.com/guides/where-to-place-phone-holder-in-car/)
 
 #### Checking a vent phone holder across fleet vehicles
 
