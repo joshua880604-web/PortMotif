@@ -79,6 +79,14 @@ All products require production. PortMotif holds no finished inventory for immed
 ## Buying guides
 
 - [Product selection guides](https://portmotif.com/guides/)
+- [Which USB-C Cable Do You Need for 60W, 100W or 240W Charging?](https://portmotif.com/guides/60w-vs-100w-vs-240w-usb-c-cables/)
+- [Are Braided Charging Cables Better Than Regular Cables?](https://portmotif.com/guides/are-braided-charging-cables-better/)
+- [Do You Need a 3A or 5A USB-C Cable?](https://portmotif.com/guides/3a-vs-5a-usb-c-cables/)
+- [How Can You Tell If a USB-C Cable Supports Fast Charging?](https://portmotif.com/guides/how-to-identify-a-fast-charging-usb-c-cable/)
+- [How Do You Test a USB-C Cable for Power and Data Speed?](https://portmotif.com/guides/how-to-test-a-usb-c-cable/)
+- [Why Is My Phone Charging Slowly and How Can I Fix It?](https://portmotif.com/guides/why-is-my-phone-charging-slowly/)
+- [How Long Do USB-C Cables Last and Why Do They Break?](https://portmotif.com/guides/how-long-do-usb-c-cables-last/)
+- [What Does “Slow Charger” Mean on iPhone?](https://portmotif.com/guides/what-does-slow-charger-mean-on-iphone/)
 - [How Do You Apply a Screen Protector Without Bubbles?](https://portmotif.com/guides/how-to-apply-screen-protector-without-bubbles/)
 - [What Screen Protectors Fit the iPhone 16e?](https://portmotif.com/guides/what-screen-protectors-fit-iphone-16e/)
 - [What Screen Protector Fits the iPhone 17e?](https://portmotif.com/guides/what-screen-protector-fits-iphone-17e/)
