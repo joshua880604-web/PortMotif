@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="t"><title id="t">USB-C host cable running from a laptop to a dock with two connected displays</title>
+<defs>
+<linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#eceeee"/><stop offset=".5" stop-color="#bbcdd0"/><stop offset="1" stop-color="#a4b6ba"/></linearGradient>
+<linearGradient id="sea" x2=".7" y2="1"><stop stop-color="#18414d"/><stop offset="1" stop-color="#25988e"/></linearGradient>
+<g id="screen"><path d="M63 76h20v26h-20zM48 101h50v5H48z" fill="url(#metal)"/><rect width="146" height="89" rx="5" fill="#243e48"/><path d="M5 5h136v74H5z" fill="url(#sea)"/><path d="M5 52Q45 8 75 44T141 23v56H5" fill="#8ad0bc" opacity=".38"/><path d="M5 65Q35 36 73 58T141 46v33H5" fill="#b0e2d3" opacity=".36"/></g>
+</defs>
+<rect width="420" height="420" rx="12" fill="#edf4f4"/>
+<g stroke="#728f95" stroke-width="4" fill="none"><path d="M155 123v60q0 12 12 12h70q12 0 12 12v29M315 130v107"/></g>
+<use href="#screen" x="42" y="46"/><use href="#screen" x="232" y="46"/>
+<g transform="translate(28,226)"><use href="#screen" /><rect x="6" y="78" width="135" height="30" fill="#edf4f4"/><path d="M0 84h146l16 26H-16z" fill="url(#metal)"/><path d="M12 88h122l7 11H5zM57 101h32l2 6H55z" fill="#566e76"/><path d="M-16 110h178l-4 5H-12z" fill="#738e94"/></g>
+<rect x="220" y="224" width="164" height="53" rx="10" fill="url(#metal)"/><rect x="220" y="261" width="164" height="28" rx="8" fill="#274951"/>
+<path stroke="#f0a44b" stroke-width="6" fill="none" d="M173 302h20q11 0 11-12v-3q0-12 10-12h26"/>
+<path d="M172 302h14M225 275h16" stroke="#14353b" stroke-width="11"/><path d="M260 275h14m8 0h14m10 0h14" stroke="#091f26" stroke-width="6"/><circle cx="365" cy="275" r="3" fill="#a5edcd"/>
+<path d="M208 305l22 35h106" fill="none" stroke="#bb6e2a" stroke-width="2"/><circle cx="208" cy="305" r="4" fill="#bb6e2a"/><text x="226" y="365" font-family="Arial,sans-serif" font-weight="700" font-size="17" fill="#24434b">USB-C host link</text>
+</svg>

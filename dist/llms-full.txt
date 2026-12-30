@@ -1994,6 +1994,464 @@ Specify the destination market and required reports. We check the model number a
 
 Compare specifications, check samples and prepare a production order by model.
 
+### [Is Wireless Charging Bad for Your Battery?](https://portmotif.com/guides/is-wireless-charging-bad-for-battery/)
+
+Wireless charging can add heat. Repeated or prolonged heat can speed up battery aging, but a warm phone during one charge tells you little about its remaining life. If your phone regularly pauses charging or feels unusually hot, stop the session, let it cool and check alignment, the case and the power supply.
+
+#### What does the phone’s behavior tell you?
+
+| Observation | Possible explanation | What to do |
+| --- | --- | --- |
+| Mild warmth with steady charging | Some energy is lost as heat in the charger and phone. | Keep the pad uncovered on a hard, ventilated surface. |
+| Charging pauses with a temperature alert | The phone is restricting charging to manage temperature. | Remove it from the charger, stop demanding apps and let it cool away from sunlight. |
+| The phone stops near 80% | A charge limit, optimized charging or heat may be involved. | Read the on-screen message and check the battery settings. |
+| The phone repeatedly reconnects in its case | The camera lip, a stand or the rear panel may lift it off the pad. | After cooling, repeat with the bare phone centered on the pad. |
+
+#### Does wireless charging reduce battery life over time?
+
+A lithium-ion cell ages with time and use. Temperature and time spent at high charge both matter. A phone sitting in sunlight, running navigation and charging through a thick case has several heat sources. Switching the charger alone can leave the largest source untouched.
+
+Apple advises avoiding ambient temperatures above 35°C (95°F) for its devices. That is surrounding air temperature. A surface thermometer reading of 35°C on the back of a phone has a different meaning. Follow the device maker’s warnings and operating limits.
+
+#### How can you separate pad heat from phone use?
+
+Start with a cool phone at a repeatable charge level, such as 30%. Put it on the same desk with the screen off and keep the power adapter, cable and background activity constant. Record the room temperature and the temperature at an accessible spot on the phone after 10 and 20 minutes. Never sandwich a metal probe between the coils.
+
+Repeat after the phone returns to the starting conditions. Change one factor, such as the case. Compare temperature rise along with battery percentage gained and any pauses. A cooler run that delivered almost no charge would be a poor result.
+
+#### When should you switch to a cable?
+
+For a short top-up during a video call or navigation, try a compatible cable if the pad repeatedly cuts back. Wired charging also generates heat. If both setups trigger warnings under normal conditions, stop testing and have the phone and power accessories checked.
+
+#### Compare two case designs on the same pad
+
+For a desk rollout, use the WC-002 with its fixed USB-C lead. Its stated ceiling is 15 W on compatible devices. Test the bare phone first, then each case with the same phone and supply. Log the time to a chosen charge level, temperature alerts and interruptions. Ask for repeat runs before approving a case and charger bundle.
+
+[WC-002 · Magnetic wireless charger](https://portmotif.com/wireless-chargers/magnetic-wireless-charger/)
+
+#### Common questions
+
+**Can I leave a phone on a wireless pad overnight?**
+
+Use a compatible charger on a firm, unobstructed surface and follow the phone maker’s guidance. Keep bedding off the phone and enable optimized charging if available. Investigate repeated heat warnings before using the setup unattended.
+
+**Does a magnetic charger keep the phone cooler?**
+
+Magnetic alignment can reduce positioning errors. Temperature still depends on power, spacing, ambient conditions and phone activity. Compare the actual combinations.
+
+**Can I calculate battery health loss from the temperature rise?**
+
+No. A short surface reading cannot establish cell temperature history, charge cycles or long-term capacity loss. That requires a controlled aging study.
+
+#### Technical references
+
+- [Apple · Temperature-related charging holds](https://support.apple.com/guide/iphone/understand-thermally-limited-charging-iph3006fbee4/ios)
+- [Apple · Battery life and ambient temperature](https://www.apple.com/batteries/maximizing-performance)
+- [Apple · MagSafe charging behavior](https://support.apple.com/en-us/105047)
+- [Wireless Power Consortium · Introduction to Qi (PDF)](https://www.wirelesspowerconsortium.com/media/cd4ljryt/qi-v13-introduction.pdf)
+
+### [Why Do Clear Phone Cases Turn Yellow?](https://portmotif.com/guides/why-do-clear-phone-cases-turn-yellow/)
+
+Clear cases can yellow when light and oxygen change the polymer, especially in some aromatic TPU formulations. Heat can speed up that change. Dye, sunscreen and oils can also discolor the surface. A gentle cleaning test can reveal a removable stain. Cleaning cannot reverse yellowing that has developed inside the plastic.
+
+#### Where did the color change first?
+
+| Pattern | What to investigate | Useful comparison |
+| --- | --- | --- |
+| Blue or brown patch on one corner | Pocket dye, cosmetics or a surface deposit | Wipe a small area as the maker recommends. Compare with an untreated area. |
+| Amber tint throughout the flexible rim | Change in the resin, additives or finish | Compare equal-thickness points against a retained sample. |
+| Clear back with a darker bumper | The two parts may use different polymers. | Measure the back and the rim separately. |
+| Tint only near a printed logo | Ink, adhesive or coating interaction | Request printed and unprinted parts from the same lot. |
+
+#### Can a yellow case turn clear again?
+
+Take the phone out. Start with a soft, slightly damp cloth if the maker allows it. Let the case dry completely before refitting. A patch that lightens points to removable residue. A persistent tint can also be absorbed dye, so a wipe alone cannot identify the chemistry.
+
+Avoid household bleach, abrasive pastes and solvent experiments. They can cloud a clear finish or damage printed areas. Replace a brittle or loose case even if its color is acceptable.
+
+#### Does every clear TPU case turn yellow?
+
+Formulation matters. Aromatic TPU can form light-absorbing structures during UV exposure. Suppliers also offer aliphatic grades with improved color stability. Ask which grade and stabilizers are used in the production part. A clear polycarbonate back can age differently from a soft rim.
+
+To slow visible change, keep the case out of prolonged direct sunlight and hot parked cars. Remove transferred dye promptly using a care method approved for that finish.
+
+#### How long should an anti-yellowing case last?
+
+A claim in months needs a defined use environment and evidence. Lab exposure hours alone cannot establish a calendar lifetime. Ask for the light source, dose or irradiance, temperature, humidity, duration, sample geometry and retained control.
+
+Agree on the calculation method for yellowness index (YI). Subtract the starting value from the exposed reading. A shift from 1.2 to 4.8 is +3.6 YI units. An overall color difference such as ΔE measures a different change. Do not apply a ΔE limit to ΔYI.
+
+#### Approve the rim and back independently
+
+Use a PC-002 clear TPU sample as a starting point. Keep one matched shell in dark storage and mark the same measurement locations on the exposed shells. Photograph them on a neutral backing under fixed lighting. If a curved rim cannot be measured reliably, agree on representative flat specimens and add a visual check on finished parts.
+
+[PC-002 · Clear TPU iPhone case](https://portmotif.com/phone-cases/clear-tpu-iphone-case/)
+
+#### Common questions
+
+**Is silicone the same as TPU?**
+
+They are different materials. A listing that says “soft clear case” does not identify either one. Ask for the component material and the finish before comparing test reports.
+
+**Can a tinted clear case hide yellowing?**
+
+A tint can change what the eye notices. Keep an unexposed control of the same tint and record the initial color before comparing results.
+
+**What should a buyer ask a clear case manufacturer for?**
+
+Request the resin grade, production thickness, coating and print details, exposure protocol and before-and-after values by measurement location. Include the sample count and the rule for rejecting a lot.
+
+#### Technical references
+
+- [Covestro · Optical properties of TPU](https://solutions.covestro.com/en/highlights/articles/theme/product-technology/optical-properties)
+- [ISO 4582:2025 · Evaluating changes after exposure](https://www.iso.org/standard/85972.html)
+- [Lubrizol · An example of a color-stable TPU grade (PDF)](https://media.lubrizol.com/-/media/Project/Lubrizol-Corporation/Lubrizol/Master-Site/Engineered-Polymers/Documents/Literature/ESTANE-D91T86-Color-Stable-TPU-Solution-Data-Sheet.pdf)
+
+### [What Is Palm Rejection and How Does It Work?](https://portmotif.com/guides/what-is-palm-rejection/)
+
+Palm rejection lets you rest your hand on a touchscreen while writing with a stylus. The tablet and app use signals such as pen input, contact area and timing to decide which touches to ignore. The result depends on the exact tablet, pen and app. Test all three together before ordering a classroom set.
+
+#### Which part of the setup controls palm rejection?
+
+| Component | Check first | What to record |
+| --- | --- | --- |
+| Tablet | Find the exact model number and operating system version. | Match the model to the pen maker’s compatibility list. |
+| Stylus | Confirm power, charge and connection steps for this pen. | Does the pen write cleanly with the hand lifted? |
+| App | Look for pen-only drawing and palm settings. | Does the same stroke fail in a second app? |
+| Screen and tip | Inspect the tip, protector edges and surface. | Repeat at the center and each corner with the same grip. |
+
+#### How do I turn on palm rejection on an iPad?
+
+Start in the writing app. In Goodnotes, open a document, open the More menu and choose Stylus & Palm Rejection where available. Select the writing posture closest to your hand position, then adjust sensitivity one step at a time. Goodnotes says Apple Pencil and Logitech Crayon generally need no extra configuration.
+
+A pen-only drawing setting can prevent fingers from drawing while still allowing gestures. Available controls vary by app and pen. If touch gestures move the page, check the app’s navigation settings separately.
+
+#### Will a capacitive stylus work with palm rejection?
+
+A basic passive capacitive tip often looks like a finger to the screen. A compatible active pen can provide a distinct input signal. A rechargeable pen still needs support from the particular tablet. Check pressure, tilt and pairing requirements separately.
+
+In the pad above, a mouse draws in All inputs mode. In Pen only mode the browser must identify a pen. Even a perfect result here cannot predict what a different note-taking app will do.
+
+#### Why do stray lines or missing strokes appear?
+
+Try a short line with your hand raised and repeat with your hand resting first. If only the second line fails, compare posture and sensitivity. If both fail, check charge, tip fit, device compatibility and the screen surface first. Try a different app before changing hardware.
+
+Test the screen protector used in class. A textured surface can change friction and the way a student holds the tip. Compare identical devices with and without the film where possible.
+
+#### Run a five-minute classroom writing test
+
+Use a compatible iPad with the TA-003, a USB-C rechargeable pen designed for tilt and palm rejection without Bluetooth pairing on supported models. Ask a left-handed writer and a right-handed writer to draw ten short lines, write along the edge and scroll between pages. Count stray marks, skipped starts and unintended page moves separately in each teaching app.
+
+[TA-003 · USB-C active stylus for iPad](https://portmotif.com/tablet-accessories/ipad-usb-c-active-stylus/)
+
+#### Common questions
+
+**Is palm rejection the same as pressure sensitivity?**
+
+No. Palm rejection filters unwanted contact. Pressure sensitivity changes a stroke with applied force. Verify each capability separately on the intended app.
+
+**Does a pen need Bluetooth for palm rejection?**
+
+Some supported pens work without pairing. Others require a connection or specific app settings. Follow the instructions for the exact pen and tablet.
+
+**What should schools test before buying stylus pens in bulk?**
+
+Sample every iPad generation in the fleet. Record the app version, screen film, tip, charging routine and failure counts. Approve a combination that teachers can reproduce after restarting the device.
+
+#### Technical references
+
+- [Goodnotes · Configuring palm rejection](https://support.goodnotes.com/hc/en-us/articles/7353727026959-Configure-palm-rejection-for-comfortable-writing)
+- [Apple · Matching Apple Pencil to iPad models](https://support.apple.com/en-us/108937)
+- [Goodnotes · Investigating stray lines](https://support.goodnotes.com/hc/en-us/articles/360001872735-Why-do-random-lines-appear-while-writing-with-Apple-Pencil)
+
+### [Which USB-C Cable Do You Need for a Docking Station?](https://portmotif.com/guides/usb-c-cable-for-docking-station/)
+
+Start with the cable specified by the dock maker for the laptop connection. For native DisplayPort video, use a full-featured USB-C cable and a host port that supports the required video mode. For a Thunderbolt or USB4 dock, match its connection requirements. Check charging power separately. A 100 W charging cable can leave both monitors blank.
+
+#### Which connection is carrying the display signal?
+
+| Dock design | Host and cable requirement | If the screen stays blank |
+| --- | --- | --- |
+| USB-C with DisplayPort Alt Mode | A video-capable host port and a full-featured cable suitable for the required link rate. | Check the laptop port diagram and the monitor input. Start with one screen. |
+| USB4 or Thunderbolt | Match the dock’s specified standard, speed and supported cable length. Verify host support. | Try the supplied cable in the correct host port and check device authorization. |
+| USB graphics such as DisplayLink | A supported USB data link, operating system and graphics driver. | Check the driver and permissions, then test the dock’s USB devices. |
+| Dock with a fixed host cable | Inspect the manufacturer’s service or replacement options. | Ask about repair before adding an extension. |
+
+#### How can a dock charge a laptop without sending video?
+
+Power negotiation and high-speed signaling use different connections. A USB 2.0 charging cable can support substantial power and basic peripherals while lacking the high-speed pairs needed for native DisplayPort video. A working mouse and a charging icon prove only part of the connection.
+
+Find the port marked Host, Computer or with a laptop symbol. A dock’s separate power input can also look like USB-C. Photograph the port labels at both ends before ordering a replacement.
+
+#### What cable do I need for dual monitors?
+
+Write the target as two complete display modes, for example two 3840 × 2160 displays at 60 Hz in extended desktop mode. Verify the host’s external-display limit, operating system, dock output combination and downstream monitor cables. Mirroring two screens is a different requirement.
+
+For DisplayPort Alt Mode, sharing lanes with high-speed USB data can reduce display bandwidth. Check the manufacturer’s table for that exact setup. A higher wattage or a faster cable cannot add a missing display engine.
+
+#### How do I isolate a faulty upstream cable?
+
+Run the original cable first if it is undamaged. Confirm one monitor, then the second, then a data transfer while both are active. Swap only the laptop-to-dock cable and repeat after sleep and wake. If the failure follows the replacement, compare its protocol, length and active or passive design.
+
+For a locking connector, confirm screw spacing, thread, plug outline and clearance against a drawing. A secure fit still needs the same electrical checks.
+
+#### Qualify the upstream link before a rollout
+
+Use the actual laptop, operating system, dock firmware and monitor pair. Record negotiated charging power under load, sustained transfer rate and recovery after reconnecting. The CB-002 and CB-004 catalog cables list USB 2.0 data. Keep them for suitable charging applications. Send the dock specification separately for a feasibility review before requesting a sample.
+
+[Custom charging cable options](https://portmotif.com/usb-c-cables/custom-charging-cables/)
+
+#### Common questions
+
+**Can I use any USB-C cable for a docking station?**
+
+No. Some carry only limited data and power. Use the supplied host cable or a replacement that meets every upstream requirement in the dock manual.
+
+**Will a 10 Gbps, 100 W cable run two 4K monitors?**
+
+Those two ratings do not establish video support. Check the display protocol, available bandwidth, compression support if required, refresh rate and the computer’s supported monitor count.
+
+**Can I replace a short cable with a longer active one?**
+
+Only if that design supports the protocols and power you need over the finished length. Check direction markings and fallback modes. Test sleep, wake and reconnection on the intended computers.
+
+#### Technical references
+
+- [Plugable · Choosing a dock host cable](https://kb.plugable.com/en_US/docking-stations/choosing-the-right-usb-type-c-cable-for-your-docking-station)
+- [VESA · DisplayPort over USB-C](https://www.displayport.org/faq)
+- [USB-IF · Cable and connector requirements](https://www.usb.org/cable_connector)
+
+### [What Is an E-Marker Chip and How Do You Check a USB-C Cable?](https://portmotif.com/guides/what-is-an-e-marker-chip/)
+
+An E-Marker is a chip inside a USB-C cable assembly that reports the cable’s identity and capabilities during USB Power Delivery communication. Use a tester that can read cable identity to check the current rating, voltage capability and data fields. Verify the finished cable under load as a separate step.
+
+#### What does the E-Marker reading actually prove?
+
+| Question | Evidence to request | What remains open |
+| --- | --- | --- |
+| Can the cable carry 5 A? | A cable identity record that declares 5 A. | Check voltage drop and connector temperature at the intended current. |
+| Can it support 140 W or 240 W? | Explicit Extended Power Range support and the correct voltage and current ratings. | Both endpoints must negotiate the intended EPR profile. |
+| Can it drive a monitor? | Cable construction, speed and supported modes, plus host and display requirements. | Run the target display mode and a data test. |
+| Is it certified? | Appropriate certification evidence for the exact cable assembly. | A chip readout by itself cannot establish certification. |
+
+#### Do all USB-C cables have an E-Marker?
+
+No. A basic passive USB 2.0 Type-C to Type-C cable rated for up to 3 A can be unmarked. Cables designed for more than 3 A must be electronically marked. Some cables also need electronic marking for their data capabilities or active electronics.
+
+At 20 V, a 3 A limit corresponds to 60 W. A 100 W contract at 20 V requires 5 A. A 5 A standard-range cable can support that current while remaining unsuitable for a 28 V or 48 V EPR contract.
+
+#### How do I check a USB-C cable with an E-Marker tester?
+
+Choose a reader that explicitly supports cable discovery and the PD revision you need. Follow its connection diagram, select cable identity or Discover Identity, then save the current, voltage, EPR and speed fields alongside the sample number. Some readers abbreviate or omit fields.
+
+Verify an unreadable result using a known marked reference and a compatible reader. A basic inline meter may show volts and amps without reading any cable identity data. Hold a high-power sample for review if the required marking cannot be confirmed.
+
+#### Why does a 100 W cable deliver only 45 W?
+
+The charger advertises profiles, the device requests power and the cable sets a limit. A laptop can request less as its battery fills. A multiport charger may also redistribute power. Log the negotiated contract and measured draw separately before blaming the cable.
+
+#### Match each chip record to a physical sample
+
+For a CB-002 order, confirm the 20 V, 5 A requirement and USB 2.0 data specification. Request the identity readout for each length, then ask a qualified lab to record voltage at each end and connector temperature under the agreed load. Keep the original sample IDs with the measurements.
+
+[CB-002 · 100 W braided USB-C cable](https://portmotif.com/usb-c-cables/100w-braided-usb-c-cable/)
+
+#### Common questions
+
+**Does an E-Marker make charging faster?**
+
+The chip lets compatible equipment identify a cable’s limits. It cannot increase the power available from the source or force a device to accept more.
+
+**Does a 240 W cable transfer data faster than a 60 W cable?**
+
+Power and data ratings are separate. Both cables can use USB 2.0 data. Ask for a speed rating and test it with capable devices.
+
+**Can a wattage logo replace a chip check?**
+
+A printed rating helps identify a cable. For incoming inspection, match the exact part and length to its documentation, read the marker where required and verify a sample under load.
+
+#### Technical references
+
+- [USB-IF · Power Delivery and Extended Power Range](https://www.usb.org/usb-charger-pd)
+- [Texas Instruments · Engineering guide to USB Type-C (PDF)](https://www.ti.com/lit/eb/slyy228/slyy228.pdf)
+- [USB-IF · Cable and connector requirements](https://www.usb.org/cable_connector)
+- [Infineon · Electronically marked cable assemblies](https://community.infineon.com/t5/Knowledge-Base-Articles/USB-Type-C-Cables-and-EMCA-FAQs/ta-p/679222?nobounce)
+
+### [How Long Can a USB-C Cable Be?](https://portmotif.com/guides/how-long-can-a-usb-c-cable-be/)
+
+USB-C has no single maximum length for every use. For a passive USB-C to USB-C connection, typical design references are under 4 m for USB 2.0, up to 2 m at 5 Gbps and up to 1 m at 10 Gbps. For charging, check voltage drop at the expected current. For displays and faster links, verify the exact cable at its finished length.
+
+#### How does data speed change usable length?
+
+| Passive C-to-C use | Planning reference | What to verify on the delivered cable |
+| --- | --- | --- |
+| USB 2.0, 480 Mbps | Under 4 m | Device detection, sustained transfer and loaded voltage |
+| USB 3.2 Gen 1, 5 Gbps | Up to 2 m | Negotiated link speed and repeat transfers |
+| USB 3.2 Gen 2, 10 Gbps | Up to 1 m | Signal performance with the actual host and peripheral |
+| USB4, Thunderbolt or display | Use the specific cable and equipment specifications | Certified link rate where applicable, required display modes and active cable compatibility |
+
+#### Why is a short high-speed cable sometimes necessary?
+
+The first three distances follow Infineon’s passive Type-C design examples. Treat them as starting points. Signal loss depends on conductor construction, connectors and frequency. A cable can still charge a device after the data connection has dropped to a slower mode.
+
+Check negotiated speed in the host’s system information. Copy a known large file between devices that can sustain the target speed, then repeat with a short reference cable. Storage speed and protocol overhead can limit the transfer too.
+
+#### Does cable length affect charging speed?
+
+A longer path adds resistance when the conductor stays the same. For matching supply and return paths, loop resistance equals twice the one-way length times resistance per meter, plus total contact resistance. Voltage drop is current times loop resistance. Power lost in that resistance equals current squared times resistance.
+
+With two meters, 30 mΩ/m per path and 20 mΩ of contacts, the loop is 140 mΩ. At 3 A the drop is 0.42 V and loss is 1.26 W. A nominal 5 V source would leave 4.58 V at the load in this fixed-current example. Actual devices can change current as voltage falls.
+
+#### How can I extend a USB-C connection?
+
+First consider relocating the charger or dock. For longer data runs, choose an active or optical assembly explicitly rated for the required mode. Confirm direction, auxiliary power, charging support and backwards compatibility. Avoid assuming that chained extensions will preserve power or video.
+
+For a display, qualify the final resolution, refresh rate and color settings. A short sample cannot validate the longer assembly’s signal path.
+
+#### Compare the 1 m and 2 m versions
+
+Ask for CB-003 samples in both lengths. This design lists USB 2.0 data and up to 20 V at 3 A. Use the same source, controlled load and measurement points. Record voltage at both ends at steady load and verify data separately. Agree on acceptance limits for each finished length before production.
+
+[CB-003 · 60 W braided USB-C cable](https://portmotif.com/usb-c-cables/60w-braided-usb-c-cable/)
+
+#### Common questions
+
+**Can a 2 m cable charge at 100 W?**
+
+Yes, if the finished cable supports 5 A at 20 V, has the required electronic marking and is used with compatible equipment. Length alone cannot determine the rating.
+
+**How do I measure resistance if I only have voltage readings?**
+
+Under a stable known load, subtract the far-end voltage from the source-end voltage, then divide by current in amps. That gives total loop resistance in ohms between those measurement points. Do not add the same contacts twice.
+
+**Will a longer cable cause video flicker?**
+
+It can if the link is marginal. Compare with a known working short cable at the same display settings. Check the host and dock capabilities before replacing the cable.
+
+#### Technical references
+
+- [Infineon · Passive Type-C cable length examples](https://community.infineon.com/t5/Knowledge-Base-Articles/Maximum-length-of-the-cable-for-applications-in-USB-Type-C/ta-p/250571)
+- [Adafruit · USB-C cable length and application](https://learn.adafruit.com/understanding-usb-type-c-cable-types-pitfalls-and-more/cable-lengths)
+- [Infineon · Electronically marked cable assemblies](https://community.infineon.com/t5/Knowledge-Base-Articles/USB-Type-C-Cables-and-EMCA-FAQs/ta-p/679222?nobounce)
+- [USB-IF · Cable and connector requirements](https://www.usb.org/cable_connector)
+
+### [Why Is My Wireless Charger Not Working?](https://portmotif.com/guides/why-is-my-wireless-charger-not-working/)
+
+First check for heat, damage or moisture. Stop if anything looks unsafe. For a cool, undamaged setup, confirm that the phone supports wireless charging, remove the case and accessories, and center the phone on a powered pad. If charging still fails, test the input adapter, cable and a second compatible phone one at a time.
+
+#### Why does the charging icon come and go?
+
+| Symptom | First check | Next step |
+| --- | --- | --- |
+| No icon | Confirm the exact phone model has a wireless receiver. Disconnect any wired charging lead from the phone. | Check the pad’s input requirements and try a known working compatible wall supply. |
+| Repeated start and stop | Watch for vibration moving the phone or a camera bump holding it off the pad. | Center the bare phone, then try a different compatible cable if the input lead is detachable. |
+| Steady icon, little progress | Screen activity, weak input or shared power may reduce the gain. | Test one device at a moderate charge level with its screen off. |
+| Temperature warning | Stop the session and remove the phone if safe. | Let it cool naturally. Seek service if warnings recur or there is damage. |
+
+#### Does wireless charging work through a case?
+
+Many cases work, but there is no dependable thickness limit across all phones and pads. A raised camera rim, misplaced magnetic ring or stand can create a larger gap than the back panel suggests. Remove wallets, cards, grips and loose metal objects from the charging area.
+
+If the bare phone charges reliably, refit only the case. Then add each approved accessory separately. Note the first change that recreates the fault.
+
+#### How do I test the pad, charger and phone separately?
+
+Keep the outlet, pad and phone fixed. Replace just the input adapter with a compatible known working unit. Restore the original setup before trying a different detachable cable. A pad with a fixed lead needs a complete unit swap.
+
+If two compatible phones fail on one pad but work on a reference pad with suitable power, the original pad or its input path deserves inspection. If only one phone fails across both pads, check its settings, software and service guidance.
+
+#### Why is my wireless charger slow even with a powerful adapter?
+
+Check the voltage and current profiles the pad accepts. A high total wattage on an adapter may be shared across ports or available only at a voltage the pad cannot request. The phone also controls how much power it accepts as the battery warms or fills.
+
+For an iPhone, look for a charge limit or temperature message. For supported Galaxy phones, check the wireless fast charging setting. Record the exact message before changing any settings.
+
+#### Reproduce an intermittent failure on a desk
+
+For the WC-001, check the Micro-USB lead and supported input options of 5 V at 1 A or 2 A, or 9 V at 2 A with compatible equipment. The listed output is up to 10 W depending on the device. Compare a bare-phone run and a case-on run from the same initial level. Record the time of each interruption and which part you changed.
+
+[WC-001 · Slim wireless charging pad](https://portmotif.com/wireless-chargers/slim-wireless-charging-pad/)
+
+#### Common questions
+
+**Why does the pad blink when I put my phone on it?**
+
+Indicator patterns are model specific. Check the manual, clear foreign objects and check alignment. A flashing light alone cannot identify a failed coil.
+
+**Why did my phone stop at 80%?**
+
+Check for a charge limit, an optimized schedule or a temperature hold. Read the phone’s message before attributing the pause to the pad.
+
+**Can I test the charger with a coin or metal ring?**
+
+No. Keep metal objects away from the charging area. Use a supported phone or have a qualified lab test the charger with the correct equipment.
+
+#### Technical references
+
+- [Apple · Charging an iPhone wirelessly](https://support.apple.com/en-us/108377)
+- [Samsung · Wireless charging troubleshooting](https://www.samsung.com/us/support/troubleshoot/TSG10013508)
+- [Apple · Temperature-related charging holds](https://support.apple.com/guide/iphone/understand-thermally-limited-charging-iph3006fbee4/ios)
+
+### [Wired vs. Wireless Charging: Which Should You Choose?](https://portmotif.com/guides/wired-vs-wireless-charging/)
+
+Choose a compatible wired charger for a fast top-up or when energy use matters most. A wireless pad is convenient for frequent, short drop-offs at a desk. For a shared station, check phone and case fit, available input power and how long each user stays. Compare both setups on the same phone over the same charge interval.
+
+#### Which charging method fits the job?
+
+| Where it will be used | Start with | Check before buying |
+| --- | --- | --- |
+| Airport or meeting break | Wired USB-C fast charging | Supported power profiles, cable rating and battery gain in the available time |
+| Assigned desk | A pad or magnetic stand for a compatible phone | Case fit, one-handed placement and interruptions during notifications |
+| Hotel room | A simple wireless pad with a wired option | Guest device mix, clear placement cues and adapter availability |
+| Multi-device bedside setup | A station matched to the phone, watch and earbuds | Watch compatibility and output with all positions occupied |
+
+#### How efficient is wireless charging compared with wired charging?
+
+Efficiency equals useful energy delivered divided by input energy, multiplied by 100. A wall meter includes adapter losses. A meter at the pad input excludes them. Measuring just the transmitter and receiver coils gives another result. Use the same boundaries for both paths.
+
+For example, delivering 10 Wh with 12 Wh at the wall gives 83.3% efficiency. Using 15 Wh for the same 10 Wh gives 66.7%. That second setup draws 3 Wh more, or 25% more input energy. These illustrative readings cannot predict a particular phone’s efficiency.
+
+#### Why is wireless charging often slower?
+
+Wireless power adds conversion stages. Coil spacing, alignment and thermal limits can affect the sustained rate. Wired charging also depends on the adapter, cable and phone. A weak USB port can lose to a well-matched wireless charger.
+
+For a field comparison, start the same phone at 30% and time the climb to 70% in a similar room with the screen off. Allow cooling between runs. Record elapsed time and wall Wh. Without a separate measurement of energy delivered, report wall energy per session and leave absolute efficiency open.
+
+#### Can I use wired and wireless charging at the same time?
+
+Apple says an iPhone connected to both a MagSafe Charger and power through its wired port charges through the connector. Do not add the rated wattages. Other devices may choose a different path. Check the manufacturer’s instructions before planning a dual-source setup.
+
+#### Which option is better for battery health?
+
+Watch for repeated warmth and charging holds under the way people actually use the device. On a shared desk, a poorly aligned pad may keep reconnecting. In a car, the phone may be in direct sun even when plugged in. Track heat separately from time and energy use.
+
+#### Test one station as guests will use it
+
+For a WC-004 folding station, list the exact phone, watch and earbud case. Its USB-C input options include 5 V at 2 A, 9 V at 2 A and 12 V at 2 A. Verify the selected adapter, then compare phone-only and all-device runs. Ask a first-time user to position each device without coaching. Record failed starts and whether the expected top-up fits the stay.
+
+[WC-004 · 3-in-1 wireless charging station](https://portmotif.com/wireless-chargers/3-in-1-wireless-charging-station/)
+
+#### Common questions
+
+**Are two 15 W chargers equally fast?**
+
+No. Peak labels do not tell you how long that rate is sustained or how much reaches the battery. Compare elapsed time under matching conditions.
+
+**Can I estimate annual energy use for a hotel?**
+
+Multiply measured wall Wh per session by sessions per day and operating days, then divide by 1,000 for kWh. Add idle energy separately for hours when the station is plugged in but unused.
+
+**What should I specify for a custom wireless charging station?**
+
+Provide device models, simultaneous charging needs, power supply, mounting location, logo area and expected session time. Ask for a sample with the final surface finish and adapter.
+
+#### Technical references
+
+- [EPC · Measuring wireless power efficiency](https://epc-co.com/epc/markets/consumer-electronics/wireless-power/how-efficiency-of-wireless-power-systems-is-measured)
+- [iFixit · Alignment and wireless charging losses](https://www.ifixit.com/News/94409/wireless-charging-trading-efficiency-for-convenience)
+- [Wireless Power Consortium · Introduction to Qi (PDF)](https://www.wirelesspowerconsortium.com/media/cd4ljryt/qi-v13-introduction.pdf)
+- [Apple · MagSafe charging behavior](https://support.apple.com/en-us/105047)
+
 ### [How to Charge a Laptop in a Car With USB-C](https://portmotif.com/guides/how-to-charge-a-laptop-in-a-car/)
 
 First check that your laptop accepts USB Power Delivery through the port you plan to use. Match its required voltage and wattage to a single output on the car charger. Then check whether the vehicle socket can supply enough power after conversion losses.

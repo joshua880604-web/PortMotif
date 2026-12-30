@@ -79,6 +79,14 @@ All products require production. PortMotif holds no finished inventory for immed
 ## Buying guides
 
 - [Product selection guides](https://portmotif.com/guides/)
+- [Is Wireless Charging Bad for Your Battery?](https://portmotif.com/guides/is-wireless-charging-bad-for-battery/)
+- [Why Do Clear Phone Cases Turn Yellow?](https://portmotif.com/guides/why-do-clear-phone-cases-turn-yellow/)
+- [What Is Palm Rejection and How Does It Work?](https://portmotif.com/guides/what-is-palm-rejection/)
+- [Which USB-C Cable Do You Need for a Docking Station?](https://portmotif.com/guides/usb-c-cable-for-docking-station/)
+- [What Is an E-Marker Chip and How Do You Check a USB-C Cable?](https://portmotif.com/guides/what-is-an-e-marker-chip/)
+- [How Long Can a USB-C Cable Be?](https://portmotif.com/guides/how-long-can-a-usb-c-cable-be/)
+- [Why Is My Wireless Charger Not Working?](https://portmotif.com/guides/why-is-my-wireless-charger-not-working/)
+- [Wired vs. Wireless Charging: Which Should You Choose?](https://portmotif.com/guides/wired-vs-wireless-charging/)
 - [How to Charge a Laptop in a Car With USB-C](https://portmotif.com/guides/how-to-charge-a-laptop-in-a-car/)
 - [USB-C Cable Wiring Diagram for Charging and Data](https://portmotif.com/guides/usb-c-cable-wiring-diagram/)
 - [USB-C Pinout Diagram for Plugs and Receptacles](https://portmotif.com/guides/usb-c-pinout/)
