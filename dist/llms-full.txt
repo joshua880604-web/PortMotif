@@ -2030,6 +2030,383 @@ Specify the destination market and required reports. We check the model number a
 
 Compare specifications, check samples and prepare a production order by model.
 
+### [How Do You Apply a Screen Protector Without Bubbles?](https://portmotif.com/guides/how-to-apply-screen-protector-without-bubbles/)
+
+Remove the case, clean the display and lift the last specks of dust just before peeling the liner. Align the glass before letting it touch down. Let the adhesive spread, then gently move any clear air pockets toward the nearest free edge. If you see a fixed speck inside a bubble, stop pressing and check for dust.
+
+#### How do you put on tempered glass without bubbles?
+
+| Step | With a tray | Without a tray |
+| --- | --- | --- |
+| 1 · Prepare | On a flat, well-lit table, check that the empty frame sits level on the bare phone. | With the backing still on, line up the earpiece and compare the left and right margins. |
+| 2 · Clean | With clean, dry hands, use the kit wipe and cloth, then the dust sticker. Check again under a low light. | Use the same cleaning sequence. Keep fingers, sleeves and the edge of the cloth off the cleaned screen. |
+| 3 · Place | Follow the numbered tabs. Some trays hold the liner until you pull it out. Press only where the kit indicates. | Hold the edges. Peel the backing when ready and lower the aligned glass in one controlled motion. Let the contact area expand. |
+| 4 · Finish | Wait as directed before removing the tray and top film. Inspect the perimeter before refitting the case. | If the kit allows, guide clear air to the edge with the supplied soft tool. Avoid pressing hard on a stubborn spot. |
+
+#### Why does a bubble stay in the same spot?
+
+Look across the screen with the display off. An air pocket may change shape and travel with a light sweep. A tiny fiber props the adhesive away from the display, so the ring around it often returns. Repeated pressure can damage the glass.
+
+If the maker permits repositioning, follow its dust-removal procedure. If the adhesive has picked up lint or the glass cannot be lifted safely, use a fresh piece. Avoid blades, heat and liquid edge fillers.
+
+#### What if a corner lifts only after the case goes on?
+
+Remove the case carefully and look along the affected edge. A case lip that pushes inward can raise the same corner every time. Compare that side with the opposite one. A noticeably narrower gap points to alignment or clearance. Try a compatible case before opening another kit.
+
+#### Compare two installation kits
+
+Give each installer a fresh sample from each kit. Record dust, trapped air, alignment and lift after the case goes on separately. Count installations that need a second sheet. That cost can change which kit makes sense for a repair counter.
+
+[SP-001 · Clear tempered glass screen protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/)
+
+#### Common questions
+
+**Will bubbles disappear overnight?**
+
+Some small air pockets may settle within the time specified by the maker. A trapped fiber or a case pressing on the glass will usually need attention.
+
+**Can I reuse a protector after taking it off?**
+
+Only if its instructions allow reapplication and the adhesive remains clean. Many dry-apply glass kits are single use.
+
+**Can I install in a steamy bathroom?**
+
+Use a dry room away from drafts and visible dust. Condensation can interfere with adhesion. A clean table and angled light make particles easier to spot.
+
+#### Technical references
+
+- [Belkin · ScreenForce installation steps](https://www.belkin.com/support-article?articleNum=338320)
+- [Spigen · Installation tips and product videos](https://support.spigen.com/portal/en/kb/articles/how-do-i-install-my-spigen-screen-protector-and-what-are-some-tips)
+- [ZAGG · Identifying and removing air bubbles](https://eu.zagg.com/learn/how-to-get-rid-of-screen-protector-bubbles)
+
+### [What Screen Protectors Fit the iPhone 16e?](https://portmotif.com/guides/what-screen-protectors-fit-iphone-16e/)
+
+Choose a protector that lists iPhone 16e. Some iPhone 13, 13 Pro and 14 protectors also fit. Belkin lists all three and the 16e under OVA069zz. If your pack only says “6.1-inch iPhone,” find its part number before opening it.
+
+#### Does iPhone 13 or 14 glass fit the iPhone 16e?
+
+| What the pack says | What you know | What to do |
+| --- | --- | --- |
+| iPhone 13, 13 Pro or 14 | Belkin OVA069zz covers these models and 16e. | Match the printed part number to the manufacturer’s current list. Keep the liner on. |
+| iPhone 14 Pro | The Pro suffix changes the front layout. This model is absent from the example above. | Look up the exact variant. A listing for the regular 14 is insufficient. |
+| iPhone 16 | Both the 16 and 16e have a nominal 6.1-inch screen. The regular 16 uses Dynamic Island. | Choose a version that explicitly includes 16e. Check the top of the glass and the tray. |
+| iPhone 16e | This identifies the correct phone. A case can still affect edge clearance. | Compare your case opening with the outline shown for this glass. |
+
+#### Where should I look on a sealed box?
+
+Find the product code near the barcode. Check it against the manufacturer’s page, including the finish and pack size. An older carton can predate the 16e even when the manufacturer later adds that model. Take a photo of both the code and the compatibility list before ordering a full carton.
+
+#### Does the protector need a notch cutout?
+
+Some kits leave the sensor area exposed. Others place optically clear glass over part of it. Check where the opaque print ends, where sound exits and whether the supplied guide centers the glass on the 16e.
+
+Apple lists the 16e body at 146.7 × 71.5 mm and the regular 16 at 147.6 × 71.6 mm. Those figures explain why a frame can sit differently. They do not specify the size of the adhesive.
+
+#### What changes for a privacy version?
+
+A privacy filter can affect light transmission. Check its own part number and the treatment above the front camera. Belkin identifies its privacy version separately as OVA081zz.
+
+#### Sort mixed stock before relabeling
+
+Separate cartons by product code, finish and tray revision. For each group, check a sample on a 16e with the intended case. Photograph the top opening and both lower corners, and keep the maker’s listing with the stock record.
+
+[SP-001 · Clear tempered glass screen protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/)
+
+#### Common questions
+
+**Does an iPhone 13 Pro Max protector fit?**
+
+The 13 Pro Max is a different size. The 13 Pro entry on the example list does not extend to Pro Max.
+
+**How can I confirm I own a 16e?**
+
+Open Settings, then General, then About. Read Model Name. If the phone is unavailable, use the model number with Apple’s identification page below.
+
+**Can I use the same phone case as an iPhone 14?**
+
+A shared protector tells you nothing about the rear camera opening or button placement. Check the case separately.
+
+#### Technical references
+
+- [Apple · Identify your iPhone model](https://support.apple.com/en-us/108044)
+- [Belkin · OVA069zz compatibility list](https://www.belkin.com/p/temperedglass-treated-screen-protector-for-iphone-17e-%2F-iphone-16e-%2F-iphone-14-%2F-iphone-13-%2F-iphone-13-pro/OVA069zz.html)
+- [Apple · iPhone 16e technical specifications](https://support.apple.com/en-us/122208)
+- [Apple · iPhone 16 technical specifications](https://support.apple.com/en-us/121029)
+- [Belkin · OVA081zz privacy glass model list](https://www.belkin.com/p/temperedglass-privacy-treated-screen-protector-iphone-16e-%2F-iphone-14-%2F-iphone-13-%2F-iphone-13-pro/OVA081zz.html)
+
+### [What Screen Protector Fits the iPhone 17e?](https://portmotif.com/guides/what-screen-protector-fits-iphone-17e/)
+
+Some unused iPhone 16e protectors fit the iPhone 17e. Spigen lists the 17e and 16e for AGL03386, a kit with an alignment tray. Belkin also lists both phones for OVA069zz. Check the code on your own kit and leave the backing on until you confirm the fit.
+
+#### Will a 16e screen protector fit a 17e?
+
+| Check | What supports reuse | What should stop you |
+| --- | --- | --- |
+| Phone | Settings → General → About shows iPhone 17e. | The name says iPhone 17 or 17 Pro. Those models have a different front. |
+| Glass | The selected part number lists 17e. The finish and sensor treatment match the item you have. | Only another color, finish or pack on the same shopping page mentions the 17e. |
+| Applicator | The guide is part of the listed 17e kit or has its own matching model code. | A loose tray catches a button or needs pressure to sit flat. |
+| Case | The installed glass stays seated as the case goes on. | A corner rises as soon as the rim snaps over the phone. |
+
+#### Why do so many 16e and 17e kits overlap?
+
+Apple lists both phones at 146.7 mm tall and 71.5 mm wide, with a 6.1-inch display. That makes a common front design plausible. The two manufacturer listings confirm which kits share a fit. Neither body measurement tells you where a printed border begins.
+
+#### What if the kit predates the 17e?
+
+Check the current support page for the code under the barcode. A sealed spare from a two-pack is a good candidate. If the code is missing, photograph the box, label and tray and ask the maker to confirm the revision. Keep the spare sheet sealed while you check.
+
+#### What should I test after installation?
+
+Compare the front camera in the same light before and after installation. Check Face ID, the earpiece on a call and swipes near both bottom corners. If something changes, check for a misplaced border or leftover top film before fitting the case. Repeat with the case in place.
+
+#### Decide whether one retail pack can cover both phones
+
+Use fresh kits from the same batch on a 16e and a 17e. Record the glass code, tray mold marking, instructions and case on each run. If only the trays differ, keep separate packing instructions even when the glass is shared.
+
+[SP-001 · Clear tempered glass screen protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/)
+
+#### Common questions
+
+**Can I move installed glass from the 16e to the 17e?**
+
+Use a fresh sheet. Removing installed glass can damage the adhesive, introduce dust or chip an edge.
+
+**Is an iPhone 17 protector the same as a 17e protector?**
+
+No. The base 17 has a 6.3-inch display. A pack labeled only for iPhone 17 is the wrong starting point for a 17e.
+
+**Does “sensor protection” mean there is a cutout?**
+
+It can mean the glass covers the sensors. Look at the diagram for that product to see which areas remain open and which stay transparent.
+
+#### Technical references
+
+- [Spigen · AGL03386 sensor protection kit and alignment tray](https://www.spigen.com/products/iphone-17e-series-ez-fit-glas-tr-sensor-protected)
+- [Belkin · OVA069zz compatibility list](https://www.belkin.com/p/temperedglass-treated-screen-protector-for-iphone-17e-%2F-iphone-16e-%2F-iphone-14-%2F-iphone-13-%2F-iphone-13-pro/OVA069zz.html)
+- [Apple · iPhone 16e technical specifications](https://support.apple.com/en-us/122208)
+- [Apple · iPhone 17e technical specifications](https://support.apple.com/en-us/126470)
+- [Apple · iPhone 17 technical specifications](https://support.apple.com/en-us/125089)
+
+### [What Screen Protectors Fit the iPhone 17?](https://portmotif.com/guides/what-screen-protectors-fit-iphone-17/)
+
+For the regular iPhone 17, choose glass labeled iPhone 17. Some iPhone 16 Pro protectors also work. Belkin OVA159fq lists both models. A standard iPhone 16 protector is sized for a smaller display. If the product page has a model selector, confirm the selected item before checkout.
+
+#### Will an iPhone 16 Pro protector fit iPhone 17?
+
+| Model on pack | Apple body, H × W | Decision for a regular 17 |
+| --- | --- | --- |
+| iPhone 17 | 149.6 × 71.5 mm | Use the regular 17 variant. Check for room inside the case. |
+| iPhone 16 Pro | 149.6 × 71.5 mm | A candidate. Belkin OVA159fq and PGA PG-25AGL16CL explicitly include both. |
+| iPhone 16 | 147.6 × 71.6 mm | Choose new glass for the regular 17. The regular 16 has a 6.1-inch display. |
+| iPhone 17 Pro | 150.0 × 71.9 mm | Use only a design that lists both models. PGA offers one such design. |
+
+#### How do I read a listing with several phone names?
+
+Pick the regular iPhone 17 in the model menu. Now check the code near the price and the variant shown in the basket. If selecting “16 Pro” changes the part number, the heading at the top of the page may describe a family of products.
+
+For example, a buyer might find OVA159fq by searching for 16 Pro. The product page specifically pairs it with iPhone 17. Keep that code with the order so a later substitution is easy to spot.
+
+#### Why can the glass match when the applicator does not?
+
+At 7.95 mm deep, the regular iPhone 17 differs from the 8.25 mm iPhone 16 Pro. A tray that registers against the back or sides may position the phone differently. Check the kit listing before using a separate installation fixture.
+
+#### Should the protector reach the outermost edge?
+
+A small, even margin can give a case room to seat. Check that the glass covers the intended display area and the case leaves the edges alone. A line of uncovered pixels on one side and a tight case lip on the other suggests the glass is off center.
+
+#### Specify a regular 17 order
+
+Write “iPhone 17, base model” on the sample request. Ask for the glass outline and tray reference as separate items. Compare one sample with the planned retail case and keep a photo of the fitted front for receiving inspection.
+
+[SP-001 · Clear tempered glass screen protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/)
+
+#### Common questions
+
+**Is iPhone 17 the same size as iPhone 16 Pro?**
+
+They have the same published height and width and the same nominal screen diagonal. Their depths differ. A shared front protector does not establish case compatibility.
+
+**Will 17e glass work on a 17?**
+
+The 17e uses a smaller 6.1-inch display. Select the regular 17 version for a 6.3-inch base 17.
+
+**Can I order privacy glass using a clear glass code?**
+
+Find the privacy version’s own compatibility list. The sensor window and printed mask can differ from the clear version.
+
+#### Technical references
+
+- [Apple · iPhone 17 technical specifications](https://support.apple.com/en-us/125089)
+- [Apple · iPhone 16 Pro technical specifications](https://support.apple.com/en-us/121031)
+- [Apple · iPhone 16 technical specifications](https://support.apple.com/en-us/121029)
+- [Apple · iPhone 17 Pro technical specifications](https://support.apple.com/en-us/125090)
+- [Belkin · OVA159fq for iPhone 17 and 16 Pro](https://www.belkin.com/p/temperedglass-screen-protector-for-iphone-17-%2F-iphone-16-pro/OVA159fq.html)
+- [PGA · PG-25AGL16CL compatible models (Japanese)](https://www.pg-a.co.jp/product-all/pg-25gl/a-gl/jan_4573540902043)
+
+### [Do Screen Protectors Prevent Cracks?](https://portmotif.com/guides/do-screen-protectors-protect-from-cracks/)
+
+A screen protector can reduce damage from some impacts, but the display can still crack. The protector itself can break when a hard point hits the face or a chip weakens an edge. A broken protector alone cannot tell you what would have happened to an unprotected phone.
+
+#### What can you tell from the damage?
+
+| What you see | Possible explanation | Next step |
+| --- | --- | --- |
+| A fine line, normal image | The line could be in either layer. A working display can still have cracked cover glass. | Avoid pressing the line. Have the layers checked before applying a replacement. |
+| Loose glass or a raised shard | A fractured edge can cut fingers. | Stop using the device and arrange safe removal or repair. Keep it away from children. |
+| Black areas, colored lines or lost touch | The display or touch system may also be damaged. | Stop using the device and seek service. A new protector cannot repair these faults. |
+| Repeat cracks at one corner | The glass edge may contact the case or have a chip from handling. | Have the fit checked on an intact sample. Record the case type and location of each failure. |
+
+#### Why do screen protectors crack without a drop?
+
+A nick at an edge can concentrate stress. A hard object in a bag or pressure against a raised corner can start a fracture there. Seeing a crack later rarely identifies the exact cause. If it keeps happening in the same place, look for contact with a case rim or an exposed corner before ordering another pack.
+
+#### How much protection does a screen protector provide?
+
+The answer depends on what hits the screen and how the phone is supported. In a 2026 study, Schade and colleagues used thin glass as a stand-in for a display and dropped punches with different tip sizes. The tested glass protectors performed better against sharp impacts. TPU gave comparable protection against blunt impacts in that setup.
+
+A real phone can land on a frame corner, twist or strike a second surface. The study cannot predict whether your phone will survive a particular fall. It also gives no drop rating for a specific retail product.
+
+#### Does 9H mean drop-proof?
+
+A pencil hardness result describes how a surface behaves under a specified scratch test. For impact performance, look for a test that reports damage to the protected layer as well as to the protector.
+
+#### Ask for a test report you can compare
+
+Request the substrate, fixture, impactor mass and tip shape, drop height, sample count and untreated control. Ask the lab to report protector breakage separately from damage underneath. Compare products only under the same conditions.
+
+[SP-001 · Clear tempered glass screen protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/)
+
+#### Common questions
+
+**Should a good screen protector crack on purpose?**
+
+Breaking is one possible outcome. It does not prove protection or failure. A useful test records what happened underneath.
+
+**Can a protector keep an existing display crack from spreading?**
+
+An adhesive sheet cannot restore damaged cover glass. Have the phone assessed before using it or fitting new glass.
+
+**Can I put another layer over broken glass?**
+
+No. Stacking can hide loose fragments and interfere with touch. Arrange safe removal and check the display first.
+
+#### Technical references
+
+- [Schade et al. · Impact testing of screen protectors for mobile devices (2026)](https://doi.org/10.1111/ijag.70018)
+- [OtterBox · Why glass protectors can crack](https://www.otterbox.com/blogs/explore-otterbox/why-do-screen-protectors-crack-so-easily)
+- [Samsung · Signs of a damaged display](https://www.samsung.com/uk/support/mobile-devices/my-device-is-shattered-and-there-is-a-crack-on-my-screen)
+
+### [What Screen Protectors Fit the iPhone 17 Pro?](https://portmotif.com/guides/what-screen-protectors-fit-iphone-17-pro/)
+
+Choose glass that names iPhone 17 Pro. Some regular iPhone 17 protectors also fit the Pro. PGA lists both on PG-25AGL16CL. Belkin offers OVA220fq for the 17 Pro, while its OVA159fq page pairs the regular 17 with the 16 Pro. Check the exact code before relying on a shared size.
+
+#### Will iPhone 17 glass fit the 17 Pro?
+
+| Part number | What the maker lists | Action for a 17 Pro |
+| --- | --- | --- |
+| PGA PG-25AGL16CL | 17, 17 Pro and 16 Pro | A documented shared design. Confirm the exact tray and case combination. |
+| Belkin OVA220fq | 17 Pro | A direct 17 Pro option. Check the selected kit in your market. |
+| Belkin OVA159fq | 17 and 16 Pro | The regular 17 listing provides no confirmation for the 17 Pro. Choose a listed Pro version. |
+
+#### Why can two 6.3-inch phones need different glass?
+
+Apple lists the regular 17 at 149.6 × 71.5 mm and the 17 Pro at 150.0 × 71.9 mm. The Pro body is 0.4 mm wider. A glass maker can leave a margin that accommodates both models, while another design follows the edge of a single phone more closely. Never add 0.4 mm to a glass drawing based on the phone body alone.
+
+#### How do I check a black border?
+
+Display a light, full-screen image with a fine frame just inside the active area. Look straight down and compare all four sides before and after fitting the glass. An opaque strip can hide a row of pixels even when the glass clears the case. Photograph any missing line and the position of the speaker opening.
+
+#### How much side clearance is left?
+
+Subtract the glass width from the case opening and divide by two. For an illustrative 70 mm opening and 69 mm glass, that gives 0.5 mm on each side when centered. A 0.2 mm shift leaves 0.3 mm on the tighter side. Corners, rim flex and production variation still require a physical check.
+
+#### Approve the glass and case together
+
+Ask for a front drawing with the clear viewing area, outside edge and corner radii. Use the tightest case you intend to sell. Check the white image, run a swipe from each side and inspect all four corners after removing and refitting the case.
+
+[SP-001 · Clear tempered glass screen protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/)
+
+#### Common questions
+
+**Can I use a 16 Pro protector on a 17 Pro?**
+
+Only when the same part lists the 17 Pro, as in the PGA example. Several designs for 16 Pro are paired with the regular 17 instead.
+
+**Does positive clearance guarantee fit?**
+
+No. This calculation only covers two straight edges at one height. Check corners, the top opening and the smallest actual gap.
+
+**Will a 17 Pro Max protector fit the 17 Pro?**
+
+No. The Pro Max is the larger model. Look for the full model name without Max.
+
+#### Technical references
+
+- [PGA · PG-25AGL16CL compatible models (Japanese)](https://www.pg-a.co.jp/product-all/pg-25gl/a-gl/jan_4573540902043)
+- [Belkin · OVA220fq for iPhone 17 Pro](https://www.belkin.com/p/temperedglass-screen-protector-for-iphone-17-pro/OVA220fq.html)
+- [Belkin · OVA159fq for iPhone 17 and 16 Pro](https://www.belkin.com/p/temperedglass-screen-protector-for-iphone-17-%2F-iphone-16-pro/OVA159fq.html)
+- [Apple · iPhone 17 Pro technical specifications](https://support.apple.com/en-us/125090)
+- [Apple · iPhone 17 technical specifications](https://support.apple.com/en-us/125089)
+
+### [Do iPhone 16 Screen Protectors Fit the iPhone 17 Series?](https://portmotif.com/guides/iphone-16-vs-17-screen-protector-compatibility/)
+
+Regular iPhone 16 glass is too short for the regular iPhone 17. Some 16 Pro protectors fit the 17 or 17 Pro, and some 17 Pro Max kits also fit the 16 Pro Max. Match the exact pair in the manufacturer’s compatibility list before you open a spare pack.
+
+#### Which iPhone 16 and 17 protectors can be shared?
+
+| Pack → phone | Display sizes | Compatibility evidence |
+| --- | --- | --- |
+| 16 → 17 | 6.1 → 6.3 in | Replace. A regular 16 protector leaves the taller display short of coverage. |
+| 16 Pro → 17 | 6.3 → 6.3 in | Belkin OVA159fq lists this pair. Check the pack code before reuse. |
+| 16 Pro → 17 Pro | 6.3 → 6.3 in | PGA PG-25AGL16CL lists both. A pack that lists only 16 Pro and regular 17 is insufficient. |
+| 17 Pro Max → 16 Pro Max | 6.9 → 6.9 in | LISEN offers a two-pack listing both models. Verify the exact product in either direction. |
+| 16e → 17e | 6.1 → 6.1 in | Spigen AGL03386 lists both. Keep the e models separate from regular 16 and 17 stock. |
+
+#### Do iPhone 16 Pro screen protectors fit the 17 Pro?
+
+Some do. One practical way to sort a mixed box is to look for the two complete model names on the same specification sheet. The words “17” and “Pro” may appear in a title because the product fits iPhone 17 and iPhone 16 Pro. Read each model as a unit before you assign a shelf label.
+
+#### Does a 17 Pro Max screen protector fit a 16 Pro Max?
+
+Only selected designs cover both. Apple gives the 17 Pro Max body as 163.4 × 78.0 mm and the 16 Pro Max as 163.0 × 77.6 mm. A close-fitting 17 Pro Max cut could meet the case on the smaller phone. Check the listed LISEN example below, then compare the actual pack and frame in hand.
+
+#### How do I sort spare kits without opening them?
+
+Keep one line per part number and revision. Record the complete phone names, finish, tray code and the source of the match. If a vendor changes the tray, hold the new batch separately until the installation is checked. Used adhesive sheets should stay out of this inventory.
+
+#### Turn a compatibility chart into a sample plan
+
+For each proposed shared part, request a fresh kit for each phone. Record the installed edge gaps, sensor check, case model and any tray interference. Keep photos and a signed sample for each approved pairing before combining inventory.
+
+[SP-001 · Clear tempered glass screen protector](https://portmotif.com/screen-protectors/clear-tempered-glass-screen-protector/)
+
+#### Common questions
+
+**Can the same part work in both directions?**
+
+A product explicitly listing both phones can be chosen for either one. Confirm that the unused item in your box is that same product and revision.
+
+**What about the iPhone 16 Plus?**
+
+The table covers the pairs shown. Keep Plus stock separate and check the model-specific list. Do not group it with Pro Max.
+
+**Can a shared glass kit mean that a case fits too?**
+
+No. The case wraps the sides and back. Check the camera, buttons and depth separately.
+
+#### Technical references
+
+- [Apple · iPhone 16 technical specifications](https://support.apple.com/en-us/121029)
+- [Apple · iPhone 17 technical specifications](https://support.apple.com/en-us/125089)
+- [Apple · iPhone 16 Pro technical specifications](https://support.apple.com/en-us/121031)
+- [Apple · iPhone 17 Pro technical specifications](https://support.apple.com/en-us/125090)
+- [Apple · iPhone 16 Pro Max technical specifications](https://support.apple.com/en-us/121032)
+- [Apple · iPhone 17 Pro Max technical specifications](https://support.apple.com/en-us/125091)
+- [Belkin · OVA159fq for iPhone 17 and 16 Pro](https://www.belkin.com/p/temperedglass-screen-protector-for-iphone-17-%2F-iphone-16-pro/OVA159fq.html)
+- [PGA · PG-25AGL16CL compatible models (Japanese)](https://www.pg-a.co.jp/product-all/pg-25gl/a-gl/jan_4573540902043)
+- [LISEN · Two-pack for iPhone 17 Pro Max and 16 Pro Max](https://lisen.com/products/lisen-2-pack-for-iphone-17-pro-max-iphone-16-pro-max-screen-protector)
+- [Spigen · AGL03386 sensor protection kit and alignment tray](https://www.spigen.com/products/iphone-17e-series-ez-fit-glas-tr-sensor-protected)
+
 ### [Does Charging Your Phone in Your Car Drain the Battery?](https://portmotif.com/guides/does-charging-phone-in-car-drain-battery/)
 
 Yes, if the outlet stays powered after you park. A socket that switches off stops feeding the charger. While a conventional car is running, its charging system normally supplies the load. If you do not know when your outlet shuts down, unplug the adapter before leaving the car.

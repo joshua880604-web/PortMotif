@@ -1,0 +1,45 @@
+#main .field .lab .controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:15px;align-items:end}
+#main .field .lab .controls input:invalid{border-color:#a4370d}
+#main .field .lab .controls :focus-visible,#main .field #paper:focus-visible{outline:3px solid #479893;outline-offset:3px}
+#main .field #result[data-warning]{background:#fff0dd;color:#713608}
+#main .field .strip{font-size:14px;font-weight:700;color:#33575b;display:grid;gap:5px;margin-top:11px;font-variant-numeric:tabular-nums}
+#main .field .strip span{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+#main .field .strip i{height:10px;background:#e8efef;border-radius:3px;overflow:hidden;display:block}
+#main .field .strip b{display:block;background:#13766f;height:100%;border-radius:3px}
+#main .field .strip+.strip b{background:#cf823d}
+#main .field .pathway{display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:710;color:#1e595e;text-align:center;line-height:1.3}
+#main .field .pathway span{padding:12px 6px;background:#ebf4f3;border-radius:5px;flex:1;overflow-wrap:anywhere}
+#main .field .pathway span:nth-child(3){background:#15464c;color:white}
+#main .field .prose p+p{margin-top:15px}
+#main .field .copy a:focus-visible{outline:2px solid currentColor}
+#main .field .controls label:only-child{max-width:360px}
+@media(max-width:640px){
+ #main .field .copy table,#main .field .copy tbody,#main .field .copy tr,#main .field .copy th,#main .field .copy td{display:block;width:100%;border:0}
+ #main .field .copy thead{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%)}
+ #main .field .copy table{margin-top:16px;font-size:16px}
+ #main .field .copy tr{margin-bottom:14px;border:1px solid #d6e4e4;border-radius:7px;overflow:hidden}
+ #main .field .copy tbody th{color:white;background:#174850}
+ #main .field .copy tbody td,#main .field .copy tbody th{padding:11px 15px}
+ #main .field .copy tbody td:last-child{padding:2px 15px 16px}
+ #main .field .copy td:before{content:attr(data-head);display:block;color:#26605c;font-weight:740;font-size:13px;margin-bottom:3px}
+ #main .field .pathway{gap:4px;font-size:12px}
+ #main .field .pathway span{padding:11px 4px}
+}
+#main .field .lab .controls label[hidden]{display:none}
+#main .field .road-art{margin:0 0 30px}
+#main .field .road-art figcaption{font-weight:750;color:#285d61;font-size:15px;margin-bottom:14px}
+#main .field .road-art>div{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+#main .field .road-art svg{display:block;width:100%;background:#ebf4f3;border-radius:8px;margin-bottom:12px}
+#main .field .road-art strong{display:block;font-size:17px;color:#113d42}
+#main .field .road-art p{margin:3px 0 0;font-size:15px;line-height:1.5}
+#main .field .lab select{padding-right:4px}
+#main .field .road-art + .lab{margin-top:24px}
+#main .field .lab input[type=number]{font-variant-numeric:tabular-nums}
+@media(max-width:700px){
+#main .field .road-art>div{grid-template-columns:1fr;gap:15px}
+#main .field .road-art>div>div{display:grid;grid-template-columns:38% 1fr;column-gap:14px}
+#main .field .road-art svg{grid-row:span 2;align-self:center;margin:0}
+#main .field .road-art strong{align-self:end;line-height:1.3}
+#main .field .road-art p{font-size:14px}
+}
+@media(max-width:380px){#main .field .lab .controls{grid-template-columns:100%}}
