@@ -79,6 +79,16 @@ All products require production. PortMotif holds no finished inventory for immed
 ## Buying guides
 
 - [Product selection guides](https://portmotif.com/guides/)
+- [How to Charge a Laptop in a Car With USB-C](https://portmotif.com/guides/how-to-charge-a-laptop-in-a-car/)
+- [USB-C Cable Wiring Diagram for Charging and Data](https://portmotif.com/guides/usb-c-cable-wiring-diagram/)
+- [USB-C Pinout Diagram for Plugs and Receptacles](https://portmotif.com/guides/usb-c-pinout/)
+- [2-Way vs. 4-Way Privacy Screen Protectors](https://portmotif.com/guides/2-way-vs-4-way-privacy-screen-protectors/)
+- [Matte vs. Clear Screen Protectors for Reading and Writing](https://portmotif.com/guides/matte-vs-clear-screen-protectors/)
+- [How Do Privacy Screen Protectors Work?](https://portmotif.com/guides/how-privacy-screen-protectors-work/)
+- [What Does 9H Mean on a Screen Protector?](https://portmotif.com/guides/9h-screen-protector-hardness/)
+- [Qi2 vs. MagSafe: Which Charger Fits Your Phone and Case?](https://portmotif.com/guides/qi2-vs-magsafe/)
+- [Qi vs. Qi2: Should You Upgrade Your Wireless Charger?](https://portmotif.com/guides/qi-vs-qi2/)
+- [How Does Wireless Charging Work?](https://portmotif.com/guides/how-wireless-charging-works/)
 - [How to Specify Phone Cases for Production](https://portmotif.com/guides/phone-case-production-specifications/)
 - [How to Choose iPad Cases for Schools](https://portmotif.com/guides/choose-ipad-cases-for-schools/)
 - [How to Choose USB-C Wall Chargers for Your Brand](https://portmotif.com/guides/choose-usb-c-wall-chargers/)
