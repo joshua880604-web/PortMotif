@@ -24,19 +24,28 @@
     b.addEventListener('click',action);
     return b;
   }
-  const projectKeys = ['application','revision','stage','target','annual','budget','certs'];
+  const projectKeys = ['application','revision','stage','target','annual','budget','certs',...(en && form.querySelector('.co-quote') ? ['cableUse','cableDevices','cableMark','cableQuote'] : [])];
   const field = k => f.namedItem(k);
+  const cableKeys = projectKeys.filter(k=>k.startsWith('cable'));
+  const cableBox = form.querySelector('.co-quote');
+  const cableRows = () => items().some(x=>x.sku.startsWith('CB-') || (x.sku==='CUSTOM' && /cable/i.test(x.variant)));
+  if (cableBox && window.pmBrief.take && !restore) {
+    for (const k of ['cableUse','cableDevices','cableMark','application','budget','target']) {
+      if (params.has(k)) field(k).value=params.get(k).slice(0,140);
+    }
+    if(params.get('project')==='branded-cables' && !field('cableMark').value) field('cableMark').value=({shell:'Connector or reel',band:'Cable band',pack:'Packaging only'})[params.get('branding')]||'';
+  }
   function items() {
     return [...lines.children].map(row=>{
       const get = sel => row.querySelector(sel).value;
       return {sku:get('select'),qty:get('[name=quantity],[name=qty]'),
-        variant:get('[name=variant],[name=spec]'),pack:get('[name=casepack]')};
+        variant:get('[name=variant],[name=spec]'),pack:get('[name=casepack]'),...(en ? {program:row.querySelector('[name=orderMode]')?.value || ''} : {})};
     });
   }
 
   // Keep the same field meanings in each locale, including the selected project stage.
   window.pmProjectText = () => [
-    ...projectKeys.filter(k=>field(k).value.trim()).map(k=>t[k]+': '+field(k).value.trim()),
+    ...projectKeys.filter(k=>(!cableKeys.includes(k)||cableRows()) && field(k).value.trim()).map(k=>t[k]+': '+field(k).value.trim()),
     ...(f.written.checked?[t.written]:[])
   ];
   const market = field(en?'market':'country');
@@ -126,6 +135,12 @@
   function renderCounts() {
     const data=items().filter(x=>x.sku||x.qty||x.variant);
     const total=data.reduce((n,x)=>n+(Number(x.qty)||0),0);
+    const visible=cableBox && cableRows();
+    if(cableBox) {
+      if(cableBox.hidden && visible && !restore)technical.open=true;
+      cableBox.hidden=!visible;
+      form.querySelector('.co-rfq-note').hidden=!visible;
+    }
     count.textContent=t.lines+' · '+data.length;
     quantity.textContent=t.units+' · '+total.toLocaleString(lang);
     if (current!==2) return;
@@ -133,6 +148,7 @@
       const li=create('li');
       const title=x.sku==='CUSTOM'?t.other:x.sku;
       li.append(create('strong','',title+' × '+Number(x.qty).toLocaleString(lang)));
+      if (en && window.pmMOQ && x.sku.startsWith('CB-')) li.append(create('span','',window.pmMOQ.summary(x.sku,x.qty,x.program)));
       if (x.variant) li.append(create('span','',x.variant));
       if (x.pack) li.append(create('span','',t.pack+' · '+x.pack));
       return li;
@@ -207,7 +223,7 @@
     toggle.checked=restore.review;
     for (const k of projectKeys) {
       if(k==='stage')field(k).selectedIndex=restore.project[k];
-      else field(k).value=restore.project[k];
+      else field(k).value=restore.project[k]||'';
     }
     for(const k of ['interest','estimate','note'])brief[k].value=restore.quick[k];
     technical.open=restore.open;

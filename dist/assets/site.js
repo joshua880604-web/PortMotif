@@ -43,7 +43,7 @@ if (form) {
     });
   }
 
-  function addLine(sku, variant = "", quantity, packaging = "", after = null, batch = false) {
+  function addLine(sku, variant = "", quantity, packaging = "", after = null, batch = false, program = "") {
     const fragment = template.content.cloneNode(true);
     const row = fragment.firstElementChild;
     const select = row.querySelector("select");
@@ -59,7 +59,7 @@ if (form) {
     duplicate.addEventListener("click", () => {
       if (!select.value) return;
       // Keep the specification and packing editable. Never double the unit count.
-      const copy = addLine(select.value, notes.value, null, pack.value, row).closest(".quote-line");
+      const copy = addLine(select.value, notes.value, null, pack.value, row, false, row.querySelector("[name=orderMode]").value).closest(".quote-line");
       copy.querySelector('[name="variant"]').select();
       copy.querySelector('[name="variant"]').dispatchEvent(new Event("input", {bubbles:true}));
     });
@@ -86,6 +86,7 @@ if (form) {
       checkSpec();
     }
     updateVariant();
+    window.pmMOQ.bind(row, program);
     notes.addEventListener("input", () => variantsBySku.set(select.value, notes.value));
     select.addEventListener("change", updateVariant);
     row.querySelector(".remove-line").addEventListener("click", () => {
@@ -137,7 +138,7 @@ if (form) {
         "both": "Logo on charger and packaging"
     },
     "branded-cables": {
-        "shell": "Logo on connector housing",
+        "shell": "Logo on connector or reel", "none": "No branding",
         "band": "Logo on cable tie or band",
         "pack": "Branded packaging only"
     }
@@ -498,9 +499,10 @@ if (form) {
   const configured = projectForms.includes(project) && !useExample && params.get('configure') === '1';
   const field = key => (params.get(key) || '').replace(/[\u0000-\u001f\u007f]+/g,' ').trim().slice(0,60);
   const projectPack = configured && project === 'branded-cables'
-    ? new Map([['sleeve','Printed paper sleeve'],['carton','Individual retail box'],['bulk','Bulk packing']]).get(params.get('wrap')) : '';
+    ? new Map([['sleeve','Printed paper sleeve'],['carton','Branded retail box'],['bulk','Bulk packing']]).get(params.get('wrap')) : '';
   const brief = [];
-  if (configured && project === 'branded-cables' && field('braid')) brief.push('Requested braid color: ' + field('braid'));
+  if(window.pmBrief.take && params.get('cableNotes')) brief.push(params.get('cableNotes').slice(0,1700));
+  if (configured && project === 'branded-cables' && field('braid')) brief.push('Requested cable color: ' + field('braid'));
   if (configured && project === 'iphone-project' && field('device')) brief.push('Target devices: ' + field('device'));
   if (configured && params.get('sample') === '1') brief.push('Please quote sample costs and timing before the production order.');
   if (paired && params.get('buyerSpec') && variants[products.indexOf(pair)]) {
@@ -518,6 +520,9 @@ if (form) {
       if (sku.startsWith('CB-') && (length === '1' || length === '2' || (sku === 'CB-004' && length === '1.5'))) {
         spec = length + ' m';
       }
+      if (['CB-001','CB-002'].includes(sku) && field('length-'+sku)) {
+        spec = field('length-'+sku);
+      }
       const acceptsModel = (project === 'education' && sku.startsWith('TA-')) ||
         (project === 'private-label' && sku.startsWith('PC-'));
       if (acceptsModel && field('model-' + sku)) {
@@ -533,18 +538,26 @@ if (form) {
 
   const shipment = params.has("freight") ? shipmentEstimate(params) : null;
   if (!notesField.value) {
-    notesField.value = [shipment && shipment.note, order && order.note, projectNotes.get(project), selected && "Branding preference: " + selected, useExample && example.note, ...customFields, ...extras, ...brief]
+    notesField.value = [shipment && shipment.note, order && order.note, (project==='branded-cables' && ['none','pack'].includes(choice) ? 'Please confirm minimums by length and color, sample charges and packaging options for cables without a logo on the product.' : projectNotes.get(project)), selected && "Branding preference: " + selected, useExample && example.note, ...customFields, ...extras, ...brief]
       .filter(Boolean).join("\n");
   }
   products.slice(0, validProducts.size).forEach((sku, index) => {
-    if (validProducts.has(sku)) addLine(...requestedLine(sku, index));
+    if (!validProducts.has(sku)) return;
+    if (window.pmBrief.take && params.get("source")==="moq") {
+      const n = params.getAll("moqUnits")[index];
+      addLine(sku, variants[index]?.slice(0,180), /^[1-9][0-9]{0,8}$/.test(n) ? n : "", "", null, false, params.getAll("moqMode")[index]);
+    } else {
+      const branded = configured && project==='branded-cables';
+      const type = branded ? window.pmMOQ.mode(['shell','band'].includes(choice)?'logo':(['pack','none'].includes(choice)?'standard':''),params.get('wrap')==='carton'?'print':'') : (fromDetail || (paired && sku===pair)) ? window.pmMOQ.mode(params.get("decoration"),packCode) : "";
+      addLine(...requestedLine(sku, index),null,false,type);
+    }
   });
   if (order) {
     for (const [sku, variant] of order.items) addLine(sku, variant, order.count);
   }
   if (companion) addLine(companion[0], companion[1], quantity);
   if (restore) {
-    for (const x of restore.items) addLine(x.sku,x.variant,x.qty,x.pack,null,true);
+    for (const x of restore.items) addLine(x.sku,x.variant,x.qty,x.pack,null,true,x.program);
     syncRows();
     notesField.value = restore.notes;
   }
@@ -552,7 +565,7 @@ if (form) {
   const initialNotes = notesField.value;
   const selectionKey = () => Array.from(lines.children, row =>
     [row.querySelector("select").value, row.querySelector('[name="quantity"]').value,
-     row.querySelector('[name="variant"]').value, row.querySelector('[name="casepack"]').value]);
+     row.querySelector('[name="variant"]').value, row.querySelector('[name="casepack"]').value, row.querySelector('[name=orderMode]').value]);
   const startingLines = JSON.stringify(selectionKey());
   function updateProductionTarget() {
     // Only replace the generated line. Preserve any additional buyer instructions.
@@ -608,8 +621,8 @@ if (form) {
     const added = get("added-rows");
     const names = new Map(Array.from(options, option => [option.value, option.textContent]));
     const format = n => n.toLocaleString("en-US");
-    const key = ([sku, , variant, pack]) =>
-      JSON.stringify([sku, variant, pack].map(value => value.trim().replace(/\s+/g, " ").toLowerCase()));
+    const key = ([sku, , variant, pack, program = ""]) =>
+      JSON.stringify([sku, variant, pack, program].map(value => value.trim().replace(/\s+/g, " ").toLowerCase()));
     let checked;
     let example = false;
 
@@ -620,7 +633,7 @@ if (form) {
       const heading = document.createElement("strong");
       heading.textContent = (index + 1) + ". " + (sku ? names.get(sku) : "Choose a model");
       info.append(heading);
-      for (const text of [variant.trim(), pack.trim() && "Pack · " + pack.trim()]) {
+      for (const text of [editRow && window.pmMOQ.line(editRow), variant.trim(), pack.trim() && "Pack · " + pack.trim()]) {
         if (!text) continue;
         const line = document.createElement("span");
         line.textContent = text;
@@ -810,8 +823,9 @@ if (form) {
   function projectDetails(data) {
     return [["application","Application"],["revision","Part or drawing revision"],
       ["stage","Project stage"],["target","Target delivery date"],
-      ["annual","Estimated annual volume (units)"],["budget","Target unit price"],
-      ["certs","Required certifications or reports"]]
+      ["annual","Estimated annual volume (units)"],["budget","Target budget (unit or total)"],
+      ["certs","Required certifications or reports"],
+      ...(form.querySelector('.co-quote:not([hidden])') ? [["cableUse","Cable project"],["cableDevices","Adapter and device ports"],["cableMark","Logo location"],["cableQuote","Price breakdown"]] : [])]
       .filter(([key]) => data.get(key)?.trim())
       .map(([key, label]) => label + ": " + data.get(key).trim());
   }
@@ -825,7 +839,7 @@ if (form) {
       const quantity = row.querySelector('input[name="quantity"]').valueAsNumber;
       const variant = row.querySelector('[name="variant"]').value.trim();
       const packaging = row.querySelector('[name="casepack"]').value.trim();
-      return `- ${product} × ${quantity}${variant ? " — " + variant : ""}` + (packaging ? "\n  Packaging requested: " + packaging : "");
+      return `- ${product} × ${quantity}${variant ? " — " + variant : ""}` + (window.pmMOQ.line(row) ? "\n  " + window.pmMOQ.line(row) : "") + (packaging ? "\n  Packaging requested: " + packaging : "");
     });
     draft.value = [
       "Request for quotation - made-to-order production",
@@ -891,7 +905,7 @@ if (form) {
       const variant = row.querySelector('[name="variant"]').value.trim();
       const packing = row.querySelector('[name="casepack"]').value.trim();
       for (const value of [row.querySelector("select").selectedOptions[0].textContent,
-        [variant, packing && "Pack: " + packing].filter(Boolean).join("\n") || "To confirm",
+        [window.pmMOQ.line(row), variant, packing && "Pack: " + packing].filter(Boolean).join("\n") || "To confirm",
         row.querySelector('[name="quantity"]').valueAsNumber]) {
         const cell = document.createElement("td");
         cell.textContent = value;
@@ -938,7 +952,7 @@ if (form) {
       sku:row.querySelector('select').value,
       qty:row.querySelector('[name="quantity"]').value,
       variant:row.querySelector('[name="variant"]').value,
-      pack:row.querySelector('[name="casepack"]').value
+      pack:row.querySelector('[name="casepack"]').value, program:row.querySelector('[name=orderMode]').value
     });
     function refresh(){
       const data=store.read();
@@ -947,8 +961,8 @@ if (form) {
       listText.textContent=n ? 'Saved in this tab · '+data.items.map(x=>x.sku+(x.qty?' × '+x.qty:'')).join(' · ') : 'Planning a mixed order?';
       save.textContent=n?'Update saved list':'Save list in this tab';
     }
-    const blank=x=>!x.qty&&!x.variant&&!x.pack;
-    const equal=(a,b)=>a.sku===b.sku && a.qty===b.qty && a.variant===b.variant && a.pack===b.pack;
+    const blank=x=>!x.qty&&!x.variant&&!x.pack&&!x.program;
+    const equal=(a,b)=>a.sku===b.sku && a.qty===b.qty && a.variant===b.variant && a.pack===b.pack && (a.program||"")===(b.program||"");
     function includeSaved(){
       const data=store.read();
       if(!data.items.length)return;
@@ -971,7 +985,7 @@ if (form) {
           const value=rowValues(row);
           if(!value.sku&&blank(value))row.remove();
         }
-        pending.forEach(x=>addLine(x.sku,x.variant,x.qty,x.pack));
+        pending.forEach(x=>addLine(x.sku,x.variant,x.qty,x.pack,null,false,x.program));
       }
       const existing=notesField.value;
       const notes=data.notes && !('\n'+existing+'\n').includes('\n'+data.notes+'\n');

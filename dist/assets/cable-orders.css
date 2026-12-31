@@ -1,0 +1,78 @@
+/* English cable purchasing and quote tools. */
+#main [hidden]{display:none!important}
+#main .co-kicker{display:block;font-size:12px;line-height:1.45;letter-spacing:.09em;text-transform:uppercase;color:#146b65;margin:0 0 6px;font-weight:780}
+.co-intro a,#main .co-links a,#main .co-price,#main .co-print a,.co-routes a,.co-quote a{color:#125b62;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#8eb4b1;text-underline-offset:4px}
+.co-intro a{display:inline-block;margin-top:14px}
+#main .co-links{display:flex;align-items:center;gap:10px 30px;flex-wrap:wrap;border-top:1px solid #cfdddd;padding:19px 0;margin:18px 0 24px;font-size:15px;line-height:1.6}
+.pf-body .co-print{margin:0 0 28px;border-left:3px solid #287976;padding-left:20px}
+#main .co-print h2{margin:0 0 10px}
+#main .co-print p{margin:8px 0 12px}
+#main .co-price{font-size:.92rem;line-height:1.5}
+#main .co-routes{display:grid;grid-template-columns:1.25fr 1fr;align-items:start;gap:6%;padding:32px 0;margin:34px 0 10px;border-top:1px solid #cededd}
+#main .co-routes h2,#main .co-routes h3,.co-quote h3{margin:0 0 10px;font-size:1.28rem;letter-spacing:-.024em}
+.co-routes p,.co-matrix p,.co-quote p{line-height:1.64;font-size:1rem;color:#344e53;margin:8px 0}
+#main .co-matrix{margin:48px 0;padding-top:26px;border-top:1px solid #ccd9d9;scroll-margin-top:100px}
+#main .co-matrix h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:-.035em;line-height:1.25;margin:0 0 14px}
+#main .co-matrix p{max-width:85ch}
+.co-table{overflow:auto;scrollbar-width:thin;margin:20px 0}
+#main .co-table table{border-collapse:collapse;width:100%;background:white;border-radius:6px;overflow:hidden;margin:0;line-height:1.55;text-align:left;font-size:15px}
+#main .co-table :is(th,td){padding:13px 15px;border-bottom:1px solid #d4dfdf;vertical-align:top}
+#main .co-table thead th{background:#174850;color:white;font-size:14px}
+#main .co-table tbody th{color:#153e44}
+#main #configure .co-limit{font-weight:720;color:#15655f;font-size:.92rem;margin:10px 0 0}
+#main #configure .co-feedback{margin:0 16px 16px;color:#155551;font-size:.86rem;line-height:1.5;font-weight:650}
+#main #configure .co-feedback[data-kind="review"]{color:#884714}
+.co-brief{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;padding:18px 0}
+#configure{scroll-margin-top:115px}
+#main .co-quote{margin-top:18px;padding:16px 0 0;border-top:1px solid #d4dfdf}
+#main .co-quote p,.co-rfq-note{font-size:14px;line-height:1.5;color:#415e64}
+#main .co-quote .two-grid{row-gap:13px}
+#main .co-tool{background:#fff;border:1px solid #c9dada;border-radius:10px;padding:clamp(16px,2.1vw,28px)}
+#main .co-tool h2{margin:0 0 10px}
+#main .co-tool form{padding:0;border:0;box-shadow:none;background:none;display:block;margin:0}
+#main .co-tool p{font-size:15px;line-height:1.6;margin:0 0 16px}
+#main .co-tool .co-hint{font-size:13px;color:#4f676c;margin:14px 0 0}
+#main .co-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:0 0 16px}
+#main .co-tool label,#main .co-brief label{display:flex;flex-direction:column;align-items:stretch;min-width:0;gap:6px;font-size:14px;font-weight:680;line-height:1.45;margin:0;color:#23454a}
+#main :is(.co-tool,.co-brief) :is(input:not([type=checkbox]),select){display:block;min-width:0;width:100%;margin:0;color:#183c41;background-color:#fff;min-height:45px;border:1px solid #a7bfc1;border-radius:5px;font:inherit;font-size:16px;font-weight:530;padding:10px}
+#main .co-tool :focus-visible,#main .co-brief :focus-visible{outline:3px solid #78bdb1;outline-offset:2px}
+#main .co-tool input:user-invalid{border-color:#ad4c1c;background:#fff8ee}
+#main .co-tool :is(.co-toggle,.co-checks label){flex-direction:row;align-items:flex-start;gap:11px;cursor:pointer}
+#main .co-tool input[type=checkbox]{width:18px;height:18px;flex:none;margin:1px 0;accent-color:#136561}
+#main .co-tool .co-other{border:0;border-top:1px solid #c9dada;padding:12px 0 0;margin:20px 0 0;min-inline-size:0}
+#main .co-other legend{font-weight:740;padding-right:12px;font-size:16px}
+#main .co-small,#main .co-actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:16px}
+#main .co-tool :is(.co-small button,.co-reset,[data-copy]){color:#15585c;text-decoration:underline;text-underline-offset:4px;background:none;border:0;padding:4px 0;min-height:32px;font-size:14px;font-weight:700}
+#main .co-result{margin-top:17px;border-radius:7px;background:#eef6f4;padding:18px 20px;color:#204149;font-size:15px;line-height:1.52;overflow-wrap:anywhere}
+#main .co-result strong{font-size:clamp(18px,1.8vw,23px);line-height:1.32;letter-spacing:-.025em;color:#113f43;display:block;margin-bottom:6px;font-variant-numeric:tabular-nums}
+#main .co-over{color:#256763;font-size:12px;font-weight:780;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+#main .co-over:not(:first-child),#main .co-difference{margin-top:14px;padding-top:14px;border-top:1px solid #bdd2d2}
+.co-ok,.co-low,.co-difference{font-weight:720;margin:7px 0}
+.co-ok{color:#136058}.co-low{color:#874616}.co-why{font-size:14px;white-space:pre-line}
+#main .co-tool button[type=submit]{background:#13585e;color:white;font-size:15px;font-weight:720;border-radius:6px;border:0;padding:13px 20px;transition:background .2s,transform .2s}
+#main .co-tool button[type=submit]:hover{background:#0a4447;transform:translateY(-1px)}
+#main .co-checks label{padding:13px 0;border-top:1px solid #d0dfde}
+#main .co-checks label span{font-weight:480}
+#main .co-checks label strong{display:block;font-size:16px;margin-bottom:4px}
+@media(max-width:1000px){.co-brief{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){#main .co-routes{grid-template-columns:1fr;gap:22px}#main .co-table table{font-size:14px}#main .co-table :is(th,td){padding:11px 10px}}
+@media(max-width:640px){
+#main .co-pair,.co-brief{grid-template-columns:minmax(0,1fr);gap:12px}
+#main .co-table table,#main .co-table tbody,#main .co-table tr,#main .co-table tbody th{display:block;width:100%!important}
+#main .co-table thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+#main .co-table tbody th{background:#174850;color:white}
+#main .co-table tbody th a{color:white}
+#main .co-table tbody td{display:grid;grid-template-columns:33% 1fr;gap:12px;overflow-wrap:anywhere}
+#main .co-table td:before{content:attr(data-label);font-weight:720;color:#21555b}
+#main .co-matrix td:before{content:'Standard'}#main .co-matrix td:nth-of-type(2):before{content:'Logo'}#main .co-matrix td:nth-of-type(3):before{content:'Printed box'}#main .co-matrix td:nth-of-type(4):before{content:'OEM/ODM'}
+#main .co-small,#main .co-actions{gap:9px 17px}
+#main .co-actions button[type=submit]{width:100%}
+#main .co-result{padding:16px}
+#main .co-links{gap:13px;flex-direction:column;align-items:flex-start}
+}
+#main #configure .model:not(:has(input[name=sku]:checked)){border-color:#d5dfdf;box-shadow:none}
+#main #configure .model:has(input[name=sku]:checked){border-color:#165a60;box-shadow:0 0 0 1px #165a60}
+#main #configure .model .line-fields label:has(:checked){background:transparent}
+#main #configure .model .line-fields input[name^="length-"]{width:100%;min-width:0}
+#main .co-why{overflow-wrap:anywhere}
+#main .co-quote .two-grid label:last-child{grid-column:1 / -1}

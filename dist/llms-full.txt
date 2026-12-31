@@ -420,6 +420,8 @@ List the destination market, plug, model, unit count, and target output. For a b
 
 ### [Custom USB-C Cables](https://portmotif.com/usb-c-cables/)
 
+[Check minimum quantities by cable version](https://portmotif.com/usb-c-cables/#tool). Split quantities by model, length and color. Confirm printed boxes by artwork and size.
+
 Compare braided and retractable USB-C cables by connector, length, charging power and data rate. Specify quantities for each version in one request.
 
 #### Sample checks by model
@@ -640,7 +642,9 @@ Use one artwork file as a starting point. Request a separate placement proof for
 
 Identify your destination market and required documents. Check that the test report covers the exact adapter and plug. Confirm any labeling or authorization requirements before adding a compliance mark or changing a brand name.
 
-### [Custom Charging Cables](https://portmotif.com/usb-c-cables/custom-charging-cables/)
+### [Custom Charging Cables with Your Logo](https://portmotif.com/usb-c-cables/custom-charging-cables/)
+
+For a product logo, plan on 500 units per braided cable version or 300 per retractable version. Printed boxes start at 1,000 or 500 respectively. [Compare two bulk order costs](https://portmotif.com/guides/custom-charging-cables-bulk-cost/#tool).
 
 For branded charging cables, start with the USB port on your customer’s adapter. Choose a cable and logo location, then add length, color and quantity to your request.
 
@@ -1163,6 +1167,8 @@ Specify the destination market and required reports. We check the model number a
 
 ### [CB-001 · Braided USB-C to USB-C Cable](https://portmotif.com/usb-c-cables/braided-usb-c-cable/)
 
+Starting quantities per version by connector pair, length and color — 300 standard units, 500 logo units and 1,000 printed boxes per artwork and size. OEM/ODM — 3,000 units. Subject to final quotation.
+
 A USB-C to USB-C charging cable with a braided jacket for accessory assortments and charger bundles. Use CB-001 to request the length, color, and power rating you need. Reference configuration. Specify voltage, current, length and data speed. We confirm the rating for that exact cable before it appears on a retail pack.
 
 - **Connectors** — USB-C to USB-C
@@ -1199,6 +1205,8 @@ Include the cable length, color, charging power and data rate you need.
 CB-002 lists up to 100W (20V/5A) and USB 2.0 data transfer up to 480 Mbps. Check the rating of your selected CB-001 configuration separately.
 
 ### [CB-002 · 100W Braided USB-C Cable](https://portmotif.com/usb-c-cables/100w-braided-usb-c-cable/)
+
+Starting quantities per version by connector pair, length and color — 300 standard units, 500 logo units and 1,000 printed boxes per artwork and size. OEM/ODM — 3,000 units. Subject to final quotation.
 
 A braided USB-C to USB-C charge and sync cable. It supports charging up to 100W (20V/5A) with compatible equipment and USB 2.0 data up to 480 Mbps.
 
@@ -1248,6 +1256,8 @@ Yes. The catalog specification lists USB 2.0 data transfer up to 480 Mbps in add
 The power rating and transfer speed describe separate capabilities. CB-002 is listed at up to 100W for charging and up to 480 Mbps for data.
 
 ### [CB-003 · 60W Braided USB-C to USB-C Cable](https://portmotif.com/usb-c-cables/60w-braided-usb-c-cable/)
+
+Starting quantities per version by connector pair, length and color — 300 standard units, 500 logo units and 1,000 printed boxes per artwork and size. OEM/ODM — 3,000 units. Subject to final quotation.
 
 A 3A braided cable for USB-C phone and tablet bundles. Choose a 1 m pack-in cable or a 2 m desk cable and specify the quantities separately.
 
@@ -1303,6 +1313,8 @@ Specify the destination market and required reports. We check the model number a
 
 ### [CB-004 · 240W Braided USB-C Cable](https://portmotif.com/usb-c-cables/240w-braided-usb-c-cable/)
 
+Starting quantities per version by connector pair, length and color — 300 standard units, 500 logo units and 1,000 printed boxes per artwork and size. OEM/ODM — 3,000 units. Subject to final quotation.
+
 This high-power cable pairs a braided jacket with metal connector shells. Reaching 240W requires compatible USB Power Delivery Extended Power Range equipment.
 
 - **Charging** — Up to 240W, 5A
@@ -1348,6 +1360,8 @@ Specify the destination market and required reports. We check the model number a
 
 ### [CB-005 · Braided USB-A to USB-C Cable](https://portmotif.com/usb-c-cables/braided-usb-a-to-usb-c-cable/)
 
+Starting quantities per version by connector pair, length and color — 300 standard units, 500 logo units and 1,000 printed boxes per artwork and size. OEM/ODM — 3,000 units. Subject to final quotation.
+
 Use this cable where the power source has a rectangular USB-A port and the device has a USB-C socket. It also supports USB 2.0 file transfer.
 
 - **Connectors** — USB-A to USB-C
@@ -1392,6 +1406,8 @@ Use CB-005 and list quantities by variant, logo position and packaging. PortMoti
 Specify the destination market and required reports. We check the model number and document scope before confirming coverage.
 
 ### [CB-006 · Retractable USB-C to USB-C Cable](https://portmotif.com/usb-c-cables/retractable-usb-c-cable/)
+
+Starting quantities per version by reel design, length and color — 100 standard units, 300 logo units and 500 printed boxes per artwork and size. OEM/ODM — 2,000 units. Subject to final quotation.
 
 A retractable cable for travel kits where loose cable length is a concern. The reference lists a 1 m cable with USB-C plugs at both ends. Reference configuration. Tell us the working length and target wattage. We need a matching model specification and reel test record before confirming private label supply.
 
@@ -2029,6 +2045,136 @@ Specify the destination market and required reports. We check the model number a
 ### [Product selection guides](https://portmotif.com/guides/)
 
 Compare specifications, check samples and prepare a production order by model.
+
+### [How Much Do Custom Charging Cables Cost in Bulk?](https://portmotif.com/guides/custom-charging-cables-bulk-cost/)
+
+Add the cable and packing costs, then add setup, samples, freight and any other charges once. Divide the total by the number of cables delivered. In the worked example below, 500 cables cost $1,950 in total, or $3.90 each. Your quote depends on the specification.
+
+[Bulk order cost calculator](https://portmotif.com/guides/custom-charging-cables-bulk-cost/#tool)
+
+What does a 500-piece order cost?
+
+Suppose a supplier quotes $3.20 per cable including a single logo, $0.30 for each sleeve, a $50 setup charge, $25 for samples and $125 for freight. These are fictional inputs to show the math. PortMotif prices each project separately.
+
+Cost 500 units 1,000 units
+
+Cables 500 × $3.20 = $1,600 1,000 × $2.95 = $2,950
+
+Sleeves 500 × $0.30 = $150 1,000 × $0.25 = $250
+
+Setup and samples $50 + $25 $50 + $25
+
+Freight $125 $175
+
+Total $1,950 $3,450
+
+Per cable $3.90 $3.45
+
+The higher quantity saves $0.45 per cable but commits another $1,500. If you only hand out 500 at an event, buying 1,000 consumes $6.90 of this event’s budget per recipient. Consider a second run if the logo, dates or connector mix will change.
+
+Which costs are already in the price?
+
+Start with the supplier’s subtotal for the exact quantity. Divide the merchandise line by the number of cables. If that line includes printing, enter the resulting unit price once. Enter a setup fee only when it appears outside that line.
+
+A quote for two logo positions may carry two setup charges. Ask whether a second color or repeat order needs another setup. Deduct any confirmed sample credit from the sample cost. Include duties and other known charges in the last field if they are outside your quoted price.
+
+Use the same currency, delivery address, transport terms and tax treatment in both columns. An EXW factory price leaves transport and import costs for the buyer to arrange. Ask for those amounts before comparing it with a delivered offer.
+
+What changes when the order is split?
+
+Price each length and color separately. A 1 m and a 2 m cable can have different copper costs, package sizes and minimums. Ask whether the two versions can share artwork. Allocate a shared charge once across the order.
+
+If a printer requires 1,000 boxes for 500 cables, ask for the full box invoice. For example, $200 for the entire print run adds $0.40 to each of 500 shipped cables if the first run pays the whole bill. Confirm who stores the unused boxes. Test separate cable and packaging minimums .
+
+Should I add a setup fee to a quoted total? Only add an amount the supplier has excluded. If a quote already includes setup, use zero for that fee or request a merchandise-only price.
+
+Can I use a sample price as my bulk unit cost? Ask for a production quote at your actual quantity. A sample may include separate handling, courier and artwork charges.
+
+Does a lower price per cable mean I should buy more? Compare the extra cash required with likely demand before the artwork or hardware changes. Count how many units you expect to use.
+
+### [What Are the Best Promotional Charging Cables for Trade Shows?](https://portmotif.com/guides/promotional-charging-cables-for-trade-shows/)
+
+For a USB-C audience, a 1 m braided cable is a practical starting point. Choose a retractable model when storage matters. For visitors with USB-A adapters, plan a separate USB-A to USB-C version. Confirm how many guests can use each before approving artwork.
+
+[Trade show cable planner](https://portmotif.com/guides/promotional-charging-cables-for-trade-shows/#tool)
+
+Which cable fits your visitors?
+
+Ask two questions at registration or check the equipment list. What port is on the charger? What port is on the device? A USB-C phone owner may still keep a USB-A adapter in the car. Show a picture of each plug on the pickup sign.
+
+Setting Cable to review Check first
+
+Conference bags CB-003 · 60W USB-C to USB-C Check for USB-C adapters and choose 1 m or 2 m.
+
+Existing USB-A ports CB-005 · USB-A to USB-C Confirm a USB-C device end and the required current.
+
+Travel kits CB-006 · retractable USB-C Verify reach, reel action and actual rated power.
+
+Laptop workshops CB-002 · up to 100W Check charger output, device input and cable identification.
+
+For a mixed-device audience, ask how many people use another device connector. Set those requests aside before using the planner. A separate adapter or multi-tip design needs its own compatibility review.
+
+Can 500 giveaways share one logo minimum?
+
+Imagine 400 visitors with a USB-C source and 100 with a USB-A source. The 60W and USB-A braided versions each have a 500-piece logo reference. A shared logo leaves shortfalls of 100 and 400 units respectively.
+
+A different plan uses 400 retractable USB-C cables and 100 USB-A cables. The retractable version clears its 300-unit logo reference. Ask about a trial for the USB-A version and confirm the reel’s power first. If everyone needs a known 60W connection, keep the 60W model in the request.
+
+Estimate booth quantities before comparing the cost of each version .
+
+Where should the logo and event date go?
+
+Put a reusable brand mark on the connector or reel if the printable area allows it. A removable band can carry a venue or date. Request a proof at actual size and hold a sample at normal viewing distance. Check that the connector type stays visible after packing.
+
+Work backward from the venue’s receiving cutoff. Reserve time for incoming checks, transport, any customs clearance, production and sample approval. Ask which date starts the production clock. Give the carrier the event name, booth number and receiving instructions.
+
+Can one cable serve every visitor? Only if the charger ports and device ports match. Confirm what guests carry and identify any other device connectors before placing the order.
+
+Which cable should go in an employee welcome kit? Match the issued charger and device. For laptops, verify wattage and any docking requirements. For travel, check whether the reel reaches the intended outlet.
+
+Can I start with a trial for 50 guests? Request a review of the exact version and deadline. Compare a standard cable in branded packaging with direct logo printing before committing.
+
+### [How Do You Choose an OEM USB Cable Manufacturer?](https://portmotif.com/guides/choose-oem-usb-cable-manufacturer/)
+
+Give each manufacturer the same drawing, use case and order quantity. Ask for sample measurements and test records tied to that exact assembly. Approve power, data, mechanical fit and artwork before comparing total costs and releasing the order.
+
+[Supplier readiness checklist](https://portmotif.com/guides/choose-oem-usb-cable-manufacturer/#tool)
+
+What belongs in a comparable RFQ?
+
+Give each candidate the same one-page specification and ask them to mark exceptions. Separate the base cable, logo operation, packaging, tooling, test work and freight. Ask where the cable is assembled, where it is marked and who performs the final inspection.
+
+Decision Ask for Why it matters
+
+Interface Two connector drawings and device clearance A molded plug can foul a recessed port.
+
+Power Voltage and current at the intended profile A 20V, 3A cable cannot meet a 20V, 5A requirement.
+
+Data Actual link rate and host test A 100W label gives no data speed guarantee.
+
+Quality A lot code and inspection record for that build The sample can be traced to production.
+
+Request an explanation of any custom tooling charge, ownership rights and replacement policy. A stock cable with your artwork can use a simpler review than a new molded assembly.
+
+How do you compare two samples?
+
+Take a laptop that needs 20V at 5A and USB 2.0 sync. Ask both suppliers for a sample at the same finished length and for the electronic marker record. Confirm the intended power profile with compatible equipment, then test data with the same host and file set.
+
+For a dock requiring a faster link or a monitor, change the specification before testing. Check the exact display mode, speed and host. The 100W CB-002 reference lists USB 2.0, so a successful charging test cannot qualify a video connection.
+
+Have the lab record test conditions and the drawing revision. If a supplier claims USB-IF certification, ask for the applicable product entry and check it against the USB-IF product database .
+
+What needs approval before production?
+
+Keep an approved sample with photos, connector dimensions, cable marking and package artwork. Record acceptable tolerances and the inspection plan. Agree in writing which substitutions need another sample, including changes to conductor construction, the marker chip or connector housing.
+
+Ask for a pilot report and traceable production lot before releasing a larger order. At PortMotif, the planning reference for a redesign is 3,000 units for a braided version and 2,000 for a retractable version. The supplier should confirm the actual minimum after reviewing the design. Specify your custom assembly .
+
+What if a supplier only gives a wattage? Request rated voltage, current, test length and the supported charging profile. Ask separately about data rate, shielding and video requirements.
+
+Do I need new tooling for a logo? An existing housing may take a printed mark without a new mold. A different connector shape may require tooling. Ask for separate decoration and tooling charges.
+
+What if the supplier changes a component? Require advance notice, an updated part list and the affected test results. Agree which substitutions require a new sample and buyer approval.
 
 ### [What Are the Best Trade Show Giveaways People Will Use?](https://portmotif.com/guides/best-trade-show-giveaways/)
 
@@ -5358,7 +5504,9 @@ Mark the print area on the case drawing and request a decorated sample. Check th
 
 Confirm shell dimensions and cutouts first. A shared ring position alone cannot establish fit.
 
-### [How to Specify Custom Charging Cables](https://portmotif.com/guides/order-custom-charging-cables/)
+### [How to Order Custom Charging Cables With a Logo](https://portmotif.com/guides/order-custom-charging-cables/)
+
+[Check each cable length separately](https://portmotif.com/usb-c-cables/#tool).
 
 Specify both connectors, split quantities by length and review logo placement. Use the downloadable checklist to record sample results.
 
