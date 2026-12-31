@@ -2030,6 +2030,623 @@ Specify the destination market and required reports. We check the model number a
 
 Compare specifications, check samples and prepare a production order by model.
 
+### [What Are the Best Trade Show Giveaways People Will Use?](https://portmotif.com/guides/best-trade-show-giveaways/)
+
+For a mixed audience, start with a compact folding stand. It works with many phones and needs no power. For a known USB-C audience, consider a short cable or a retractable one. Reserve kits for booked meetings where you know the recipient’s devices and can explain what is inside.
+
+#### Which giveaway fits each visitor?
+
+| Visitor | Item to sample | Reason to reject it |
+| --- | --- | --- |
+| Conference attendee | Flat folding stand | A cased phone tips when tapped or the plug cannot clear the base. |
+| USB-C laptop user | Short braided cable | The buyer expects monitor support from a charging cable. |
+| Field salesperson | Retractable cable | The lead stops short of the intended port or the reel catches. |
+| Desk-based client | Wireless pad with the required cable | The receiver needs a power supply you have not included. |
+| Booked project lead | A matched adapter and cable kit | The plug region or required charging profile is unknown. |
+
+#### What makes a giveaway worth carrying home?
+
+Picture the first few minutes after a session. Someone wants to prop up a schedule, charge a phone or clear a tangle of cables. A stand can solve the first problem immediately. A USB-C cable needs a compatible source at one end and a compatible device at the other.
+
+Ask three colleagues to use a sample without a demonstration. Watch where they hesitate. A fold that looks like a hinge but opens the wrong way is a useful finding before you buy hundreds.
+
+#### How can a small order feel personal?
+
+Try an insert that solves a problem specific to the show. A stand for a training event could carry a short setup diagram and the schedule link. Check that the phone leaves the instructions visible. Keep the logo away from moving surfaces and the rubber contact points.
+
+For a multilingual show, test the pictogram with someone who did not write the instructions. Use a readable web address alongside any QR code.
+
+#### When should you give away a more expensive kit?
+
+Separate open stock from named appointments. If a visitor has agreed to test a charging accessory with a particular device, write the model on a removable card and reserve the correct set. Check the recipient’s gift policy before offering a higher-value item.
+
+Compare delivered cost per accepted gift. In a hypothetical run, $900 divided by 300 accepted gifts is $3 each. If 100 go home with staff, the same spend reaches 200 visitors at $4.50 each. Count handoffs separately from purchase quantity.
+
+#### Run the conference bag test
+
+Pack a PS-001 sample with the actual badge, notebook and insert. Walk a normal route, then inspect the print for marks. Try opening it at a narrow table and charging a cased phone in portrait orientation.
+
+[PS-001 · Foldable desk phone stand](https://portmotif.com/phone-stands/foldable-desk-phone-stand/)
+
+#### Common questions
+
+**What is a good giveaway under $5?**
+
+Ask for a delivered price on a simple stand or cable. Include print setup, packing and freight before judging whether the item fits a $5 ceiling.
+
+**Should everyone get the same item?**
+
+One universal item keeps a busy queue moving. Reserve a smaller, separate stock for planned demos with known requirements.
+
+**Where should a logo go?**
+
+Ask for a proof at actual size with the product open and closed. Check what a phone hides during use.
+
+**Are charging cables universal?**
+
+No. Both ends, the charging rating and any data requirements have to match. Label what the cable supports on the pack.
+
+#### References and product details
+
+- [PortMotif · Conference giveaway options](https://portmotif.com/promotional-phone-accessories/)
+- [PS-001 · Foldable desk phone stand](https://portmotif.com/phone-stands/foldable-desk-phone-stand/)
+- [CB-006 · Retractable USB-C cable](https://portmotif.com/usb-c-cables/retractable-usb-c-cable/)
+
+### [How Many Giveaways Should You Order for a Trade Show?](https://portmotif.com/guides/how-many-giveaways-to-order-for-a-trade-show/)
+
+Multiply daily walk-up visitors by show days and the share who will receive a gift. Add a reserve to those units, round up and then add separately booked gifts. Count each person once. For three days with 120 walk-ups a day, a 50% handout rate, 10% spares and 12 appointments, order 210 gifts.
+
+#### How does the calculation work?
+
+| Step | Worked example | Result |
+| --- | --- | --- |
+| Reach at your booth | 120 unique walk-ups × 3 days | 360 visitors |
+| Expected handouts | 360 × 50% | 180 gifts |
+| With spares | 180 × 1.10, rounded up | 198 standard gifts |
+| Total units | 198 standard + 12 reserved | 210 gifts |
+| Estimated spend | 198 × $3 + 12 × $15 + $60 fixed | $834 before tax |
+
+#### How much of the total attendance will you reach?
+
+Use a prior booth headcount, appointment calendar or staffed demo capacity. An organizer’s attendance can include exhibitors, repeat badge scans and people who never enter your hall. If your team recorded 80 conversations and 40 handouts last time, 50% is a useful starting assumption for a similar event.
+
+If the show has uneven days, run the calculator once per day. Add fixed charges only once. Record repeat visitors separately so a three-day pass does not automatically become three gifts.
+
+#### What happens if the estimate is wrong?
+
+Keep the example’s 360 visitors, 10% spare stock and 12 appointments. At a 30% handout rate you need 119 standard items and 12 kits. At 70% you need 278 standard items and 12 kits. Use the lower case for dated designs that cannot be reused. Check whether extra unbranded stock is available for a busy final day.
+
+The calculator rounds standard stock up once after applying the buffer. The quoted pack size can change the purchase. For example, 198 units in cartons of 25 require eight full cartons, or 200 pieces.
+
+#### How do you keep the last day supplied?
+
+With 180 expected handouts over three equal days, set out 60 each morning. Hold the 18 spares behind the counter and keep the 12 named kits in a separate carton. At lunch, compare the remaining count with actual conversations. Change the handout rule before opening the reserve.
+
+Ask the supplier to show unit prices, print setup, packing, delivery and any duties on separate lines. Compare that landed estimate with your ceiling before releasing artwork.
+
+#### Test one packed carton
+
+Ask for the carton count, packed dimensions and weight for each tier. A CB-006 cable and a boxed desk kit will use different amounts of shelf space. Confirm the venue’s receiving hours and storage fees.
+
+[CB-006 · Retractable USB-C cable](https://portmotif.com/usb-c-cables/retractable-usb-c-cable/)
+
+#### Common questions
+
+**Is 10% extra always enough?**
+
+No. The example uses 10% to show the calculation. Choose a reserve based on prior variation, restocking time and whether leftovers can be reused.
+
+**What if appointments are already in my visitor count?**
+
+Subtract the reserved guests before entering walk-ups, or enter zero reserved kits if everyone receives the same standard gift.
+
+**Do I need one gift per attendee?**
+
+Only if the event promises a gift to every attendee and you are responsible for fulfilling that promise. For a booth, plan from actual interactions.
+
+**Does the estimate include tax and minimum order quantities?**
+
+No. Verify taxes, supplier minimums, carton multiples and any extra setup per design. The calculator includes the fixed amount you enter once.
+
+#### References and product details
+
+- [PortMotif · Conference giveaway options](https://portmotif.com/promotional-phone-accessories/)
+- [CB-006 · Retractable USB-C cable](https://portmotif.com/usb-c-cables/retractable-usb-c-cable/)
+- [PortMotif · Order process and approvals](https://portmotif.com/order-process/)
+
+### [What Should You Include in a New Employee Welcome Kit?](https://portmotif.com/guides/new-employee-welcome-kit/)
+
+Start with a named welcome note, a first-day contact and one tool the new hire can use with their assigned equipment. A folding stand suits mixed phone fleets. Add a cable only after IT confirms the ports. Keep a small pool of unpersonalized items for replacements and late hires.
+
+#### What belongs in each version?
+
+| Recipient | In the kit | Confirm before buying |
+| --- | --- | --- |
+| Every new hire | Personal note, IT contact and setup link | The link works before a company sign-in is issued. |
+| Office team | A small folding stand and desk card | It fits the workstation and the phone with its case. |
+| Remote team | A tested cable and clear unpacking list | The supplied laptop, charger and cable work together. |
+| Travel role | A compact charger for the destination | Local plug, power profile and compliance documents match. |
+| Replacement pool | Unassigned accessories without names | Store by product version and connector, with issue records. |
+
+#### How do you keep a kit useful on day one?
+
+Ask a manager to walk through the first morning. If the new hire needs two hands to set up a laptop while speaking to IT, a stand earns its place. A second charging block may duplicate the one already inside the laptop box.
+
+For employees who work in several regions, standardize the paper insert and stand first. Keep power items on a separate, region-specific line. A USB-C plug alone does not confirm the wattage or display capability a laptop needs.
+
+#### Where can you order employee welcome kit items in bulk?
+
+Use an accessory supplier for a repeatable product with an approved color, logo and fit. Use a kitting or fulfillment partner when you need several vendors’ products packed together or individual deliveries. Ask who will receive the components, verify the count and replace a damaged pack.
+
+Request three figures from each bidder. Compare the one-time artwork charge, the packed cost per kit and the delivery cost per destination. Confirm each service in writing. Individual shipping and storage may require separate arrangements.
+
+#### How do you handle hiring dates that change?
+
+For 48 office hires and 12 remote hires, order 60 personalized inserts only after the roster closes. Four plain spare stands bring the stand count to 64. If just 40 employees have verified USB-C power sources and devices, keep the cable line at 40.
+
+Print names on removable sleeves rather than permanent hardware when start dates change often. Share a version count with the manufacturer. Give delivery addresses only to the approved fulfillment provider through the agreed secure channel.
+
+#### Open one box at a home desk
+
+Give a sealed test pack to someone without the packing list. Check whether the setup link is visible, the connectors fit and the insert makes the IT contact easy to find. Photograph the approved layout for the packer.
+
+[CB-003 · 60W braided USB-C cable](https://portmotif.com/usb-c-cables/60w-braided-usb-c-cable/)
+
+#### Common questions
+
+**What is the difference between a welcome kit and an onboarding kit?**
+
+Teams often use the terms interchangeably. Put the exact contents and owner of each task on the purchase order.
+
+**How much should I spend per hire?**
+
+Start with the delivered budget. Subtract packaging, personalization, freight and setup before choosing the accessory. Compare remote and office costs separately.
+
+**Can I send the same charger worldwide?**
+
+Check plugs, permitted input range, local requirements and import documentation for each destination. A single packaging design cannot resolve those differences.
+
+**Should I personalize every item?**
+
+A named note gives the recipient a personal welcome while standard accessories can be reassigned or replaced.
+
+#### References and product details
+
+- [PortMotif · Corporate gift programs](https://portmotif.com/corporate-tech-gifts/)
+- [PortMotif · Charger and cable kit planning](https://portmotif.com/custom-charging-kits/)
+- [PortMotif · Order process and approvals](https://portmotif.com/order-process/)
+
+### [How Do You Connect a Stylus Pen to an iPad?](https://portmotif.com/guides/how-to-connect-stylus-pen-to-ipad/)
+
+Check the exact iPad and pen models first. For a compatible third-party pen that works without pairing, charge it, switch it on and try the pen tool in Notes. For an Apple Pencil, turn on Bluetooth and use the cable or magnetic connector specified for that generation.
+
+#### How does each type connect?
+
+| Stylus | First action | What you should see |
+| --- | --- | --- |
+| Passive capacitive tip | Choose an app and tool that allow finger drawing. | A basic stroke. There is no battery or pairing prompt. |
+| Active pen without pairing | Charge it, then switch it on as instructed. | A stroke in a supported app, often without a Bluetooth entry. |
+| Third-party app pairing | Open the maker’s specified app and pen settings. | The model appears in the app. Extra buttons may need a separate step. |
+| Apple Pencil USB-C | Slide open the end and connect it to a compatible iPad with a USB-C cable. | Follow the connection prompt, then unplug to write. |
+| Apple Pencil Pro or second generation | Attach to the correct magnetic side connector of a supported iPad. | Confirm the pairing prompt if shown. |
+| Apple Pencil first generation | Use Lightning on supported Lightning iPads, or the required adapter and cable on supported USB-C models. | Tap Pair when prompted. |
+
+#### How do you connect a non-Apple stylus without Bluetooth?
+
+Find the model number under Settings → General → About on the iPad. Tap Model Number to reveal the A-number. Compare it with the pen maker’s list and check whether the pen has more than one operating mode.
+
+The PortMotif TA-003 reference version charges over USB-C and writes without Bluetooth pairing on compatible iPads. Its charge port supplies power. You do not have to keep the cable attached to write. A different active pen may use another protocol.
+
+#### How do you confirm that it is ready?
+
+Open a new note, display the drawing tools and select a visible pen color. Draw one slow diagonal and three short marks, then lift the tip. Confirm the strokes remain when you reopen the note. If a finger draws instead, check whether the current app accepts both pen and touch.
+
+Test the features separately. Successful writing does not establish pressure sensitivity, tilt behavior, shortcut support or palm rejection. For classes, test the actual classroom app before issuing the pen.
+
+#### What if the pairing prompt never appears?
+
+A pen that does not pair will never produce the prompt. For an Apple Pencil that requires it, verify the generation, charge and connection. Remove a bulky cover if it blocks the magnetic connector. Follow Apple’s instructions for reconnecting an existing entry before retrying.
+
+#### Check a mixed iPad deployment
+
+Group tablets by A-number and operating system. Issue one sample to each group and record the first stroke, sleep and wake behavior, and whether a user can resume without help. Record unsupported combinations separately.
+
+[TA-003 · USB-C rechargeable active stylus for iPad](https://portmotif.com/tablet-accessories/ipad-usb-c-active-stylus/)
+
+#### Common questions
+
+**Do all active pens need Bluetooth?**
+
+No. Some use the screen digitizer directly, and some use Bluetooth only for additional features.
+
+**Can I connect any USB-C stylus to any USB-C iPad?**
+
+No. The port type does not establish the pen protocol or supported tablet models.
+
+**Will a magnetically attached pen charge there?**
+
+Only if the tablet and pen both support that charging method. Some magnets provide storage alone.
+
+**Can I use a pen after switching tablets?**
+
+Check the new model. A paired pen may need to be connected again. Test a no-pairing pen on the second supported screen.
+
+#### References and product details
+
+- [Apple · Apple Pencil compatibility](https://support.apple.com/en-us/108937)
+- [Apple · Pairing and reconnecting an Apple Pencil](https://support.apple.com/en-us/108788)
+- [TA-003 · USB-C rechargeable active stylus for iPad](https://portmotif.com/tablet-accessories/ipad-usb-c-active-stylus/)
+
+### [Why Is My Stylus Pen Not Working?](https://portmotif.com/guides/why-is-my-stylus-pen-not-working/)
+
+Try a fresh page with a visible pen tool, then confirm your stylus supports the tablet. Check power, tip condition and the required connection. A repeated gap in one screen area calls for a case-off test. A consistent offset calls for checking app or display mapping before attempting calibration.
+
+#### Eight checks before replacing a pen
+
+| Check | Try this | What it tells you |
+| --- | --- | --- |
+| 1 · Device | Match both model numbers to the support list. | A touch display may lack the digitizer required by an active pen. |
+| 2 · Drawing tool | Open a blank page, choose dark ink and unlock the layer. | A lasso or read-only layer can imitate a failed pen. |
+| 3 · Power | Charge a rechargeable pen as directed. Check a replaceable battery if fitted. | A passive tip needs neither step. |
+| 4 · Nib | Inspect the tip for a crack, flat spot or loose seating. | Replace damaged tips with an approved part before further testing. |
+| 5 · Connection | Repeat the maker’s pairing or mode selection procedure. | A successful Bluetooth connection may cover shortcuts alone. |
+| 6 · Accessories | Remove the cover and nearby magnetic accessories, then draw a grid. | A gap that disappears can indicate accessory interference. |
+| 7 · Software | Compare a second supported app and restart the tablet. | A failure confined to one app points to its settings or version. |
+| 8 · Exchange | Try another known-good compatible pen and repeat the grid. | If both fail in the same area, investigate the screen or digitizer. |
+
+#### How do you test a dead zone?
+
+In a drawing app, make evenly spaced horizontal strokes and cross them with vertical ones. Rotate the tablet and repeat. A gap fixed to the same physical edge is a different clue from a gap that follows a specific part of the document. Photograph the grid before changing the setup.
+
+On some Galaxy devices, magnetic covers can interfere with S Pen recognition. Remove the cover for one comparison. If the gap remains with two supported pens, send the two test images and device details to support.
+
+#### How do you calibrate a stylus pen?
+
+Calibration helps when ink consistently lands away from the tip and the device provides a calibration utility. For a pen display connected to a computer, select the correct display, check orientation and mapping, then follow the manufacturer’s target sequence at your usual writing angle.
+
+Many tablets have no manual screen calibration control for the pen. On iPad, check alignment in Notes and a second app. A stroke smoothing setting changes how ink follows motion. It will not restore a missing connection.
+
+#### When should testing stop?
+
+Stop if the nib exposes a sharp edge, the barrel swells or the pen becomes unusually hot. Do not open a sealed battery pen. For ordinary skipping that follows a single pen across devices, record the exact tip and charge state before requesting a replacement.
+
+#### Create a repeatable return report
+
+Use two supported tablets and two pens. Record all four combinations in the same app with the same case condition. A failure that follows one accessory is easier to reproduce than a report that simply says “not working.”
+
+[TA-003 · USB-C rechargeable active stylus for iPad](https://portmotif.com/tablet-accessories/ipad-usb-c-active-stylus/)
+
+#### Common questions
+
+**Why does a finger work when the pen does not?**
+
+The tablet can detect touch while its active pen system is incompatible, disabled or faulty.
+
+**Why does the pen work only while charging?**
+
+Check the stated charging time and power switch. If it fails immediately after unplugging, stop repeated cycling and contact the supplier.
+
+**Should I replace my screen protector?**
+
+First compare the issue across apps and remove the case. Check the pen maker’s protector guidance before removing an adhered film.
+
+**Can a Bluetooth reset fix stray palm marks?**
+
+Check palm rejection support and the app’s drawing settings first. Some pens do not use Bluetooth at all.
+
+#### References and product details
+
+- [Apple · Pairing and reconnecting an Apple Pencil](https://support.apple.com/en-us/108788)
+- [Samsung · S Pen recognition, cases and tips](https://www.samsung.com/us/support/troubleshoot/TSG10003236/)
+- [Sketchbook · Calibration and mapping for supported tablets](https://help.sketchbook.com/docs/re-calibrating-your-stylus)
+
+### [How Do You Write on a Tablet With a Stylus Pen?](https://portmotif.com/guides/how-to-write-on-a-tablet-with-a-stylus-pen/)
+
+Open a note, choose a pen tool and draw a short line. If the page scrolls, switch from navigation to drawing or allow touch drawing for a passive tip. For editable text, choose a handwriting input feature supported by your tablet and language. Save a short sample and reopen it before taking longer notes.
+
+#### How do you switch from scrolling to writing?
+
+| Task | Start here | Check the result |
+| --- | --- | --- |
+| Handwrite on iPad | Create a note in Notes and open the drawing tools. Select a pen. | If a passive tip pans, check whether finger drawing is enabled. |
+| Write on a Galaxy tablet | Open Samsung Notes on a supported device and choose handwriting mode. | Use the S Pen intended for that tablet. Check the pen toolbar. |
+| Annotate a PDF | Save a working copy. Choose the ink or markup tool and write in the margin. | Reopen the exported copy in another viewer to verify the marks. |
+| Enter editable text | Place the cursor in a text field and use supported handwriting input. | Correct names and numbers before submitting the text. |
+
+#### Set the page up for natural handwriting
+
+Try writing “Meter 18, room 12” twice. First write at the default zoom. Then enlarge the page until your normal letter height feels comfortable. Zoom out to check the spacing. Increasing the pen width makes a line darker but can close the loops in small letters.
+
+Use a low, steady tablet angle and keep the page still. If the app has a zoom window, write in the window while watching how much room is left on the full page. For diagrams, choose a finer line than you use for headings.
+
+#### How do you rest your hand without drawing extra marks?
+
+Try a single stroke with your hand lifted, then repeat with your palm resting. If new marks appear, look for a pen-only drawing option or a writing posture setting. Goodnotes, for example, has app-specific palm rejection controls.
+
+A basic capacitive stylus often looks like a finger to the screen. A pen-only mode can block that tip as well as your palm. If this happens, allow touch drawing and use the app’s writing area or try a supported active pen.
+
+#### How do you turn handwriting into text?
+
+On compatible iPads, Apple Pencil and Scribble can enter text in supported text fields. A handwriting keyboard or conversion feature may provide a similar workflow on another tablet. Drawing ink directly on a page usually keeps it as strokes until you choose a supported conversion command.
+
+For a form, compare the original and converted values side by side. Handwritten serial numbers are particularly easy to misread. Keep the original note until you know the export is complete.
+
+#### Run a classroom writing test
+
+Ask a left-handed and a right-handed writer to copy the same line, mark up one PDF and reopen it. Record the app, tablet model, protector, palm setting and accidental touches before ordering a class set.
+
+[TA-003 · USB-C rechargeable active stylus for iPad](https://portmotif.com/tablet-accessories/ipad-usb-c-active-stylus/)
+
+#### Common questions
+
+**Do I need a special app?**
+
+Start in a built-in note app with drawing tools. Add a dedicated app if you need handwriting search, PDF workflows or shared notebooks.
+
+**Can I write on a tablet with a finger?**
+
+Yes, if the app allows it. A finger is useful for a quick test but can obscure small lettering.
+
+**Why does handwriting look shaky?**
+
+Try a stable support, a larger zoom and a lighter grip. Compare line smoothing in the app before changing hardware.
+
+**Can I keep writing offline?**
+
+Test the app with the network disconnected. Verify the file reopens locally and check when synchronization resumes.
+
+#### References and product details
+
+- [Samsung · Using S Pen on a Galaxy tablet](https://www.samsung.com/us/support/answer/ANS10002017/)
+- [Goodnotes · Configuring palm rejection](https://support.goodnotes.com/hc/en-us/articles/7353727026959-Configure-palm-rejection-for-comfortable-writing)
+- [Apple · Apple Pencil compatibility](https://support.apple.com/en-us/108937)
+
+### [How Do You Clean a Silicone Phone Case?](https://portmotif.com/guides/how-to-clean-a-silicone-phone-case/)
+
+Take the phone out. Lift loose grit with a clean, soft cloth, then wipe the shell with a slightly damp, lint-free cloth. Keep liquid away from seams and absorbent linings. Let the entire case dry before refitting. For ink or dye that stays put, check the maker’s care instructions before using anything stronger.
+
+#### How to clean the case in four steps
+
+| Step | What to do | When to stop |
+| --- | --- | --- |
+| 1 · Remove | Disconnect accessories. Lift the phone out over a clean surface. | If the shell cracks, sheds material or exposes a hard edge, set it aside. |
+| 2 · Lift dust | Use a dry lint-free cloth and pick up particles around the corners. | Do not drag visible grit across a glossy print. |
+| 3 · Wipe | Lightly dampen a fresh cloth with water. Wipe a small area, then inspect it. | Stop if color transfers, the finish becomes tacky or a printed edge lifts. |
+| 4 · Dry | Blot with a dry cloth. Leave the case open at room temperature. | Wait until the inside, edges and camera recess are fully dry before refitting. |
+
+#### Can you wash a case under running water?
+
+Look for a microfiber interior, a stiff support layer, a magnet assembly or a bonded label. Water can reach an adhesive seam even if the outside sheds droplets. A lined case should stay out of a sink. Only rinse an empty one-piece shell if its own care guide permits it.
+
+For Apple silicone cases, Apple specifies a soft, slightly damp, lint-free cloth. Cleaning guidance for a phone’s glass or metal surface does not automatically cover the accessory.
+
+#### How do you remove pen ink or denim stains?
+
+Blot fresh transfer with a clean patch of the damp cloth. Work from the edge of the mark inward to reduce spreading. Check the cloth after each pass. If the shell color or printed graphic starts coming off, stop.
+
+A stain that remains after a gentle wipe may have migrated into the finish. Avoid nail polish remover, bleach, abrasive foam, toothpaste and unapproved solvents. A lighter patch caused by polishing away the original texture can be more visible than the stain.
+
+#### Will cleaning reverse yellowing?
+
+Compare a sheltered edge with the area that faces sunlight. Surface residue may lift, but a color change throughout a polymer may remain. Transparent TPU and an opaque silicone finish can age differently. Identify the material before deciding whether another cleaning pass will help.
+
+If a case feels sticky after drying or a seam is opening, take a photo and ask the manufacturer about replacement. Extra heat from a hair dryer can make damage worse.
+
+#### Approve a care card with the sample
+
+For a lined PC-004 reference case, keep an untouched sample beside a handled one. Agree on a cloth, number of passes and lighting. Check the color, edge adhesion and lining after drying before printing care instructions.
+
+[PC-004 · Liquid silicone case for iPhone 15 Plus](https://portmotif.com/phone-cases/liquid-silicone-iphone-case/)
+
+#### Common questions
+
+**Can I use alcohol wipes?**
+
+Use them only when the maker explicitly permits them for that case and finish. Check the accessory care guide separately from the phone instructions.
+
+**Can a printed logo be cleaned?**
+
+Start with a gentle wipe. If ink transfers or the edge curls, stop and ask for finish-specific advice.
+
+**How do I clean the microfiber inside?**
+
+Gently lift loose lint with a clean dry cloth. Do not saturate the liner. Follow any specific instructions supplied with the case.
+
+**How often should I clean it?**
+
+Remove grit as soon as you notice it. Inspect the inside after dusty use and before reinstalling the case.
+
+#### References and product details
+
+- [Apple · Care instructions for silicone and clear cases](https://support.apple.com/en-us/103258)
+- [PC-004 · Liquid silicone case for iPhone 15 Plus](https://portmotif.com/phone-cases/liquid-silicone-iphone-case/)
+
+### [Are Silicone Phone Cases Good for Protection?](https://portmotif.com/guides/are-silicone-phone-cases-good/)
+
+A well-fitting silicone case is a good everyday choice if you value grip and a soft feel. Look for corners that stay seated, a screen rim and a camera lip that clear flat surfaces. Drop performance depends on the whole case and the fitted phone. A silicone label alone cannot tell you a safe drop height.
+
+#### What does the material actually change?
+
+| Feature | Why it matters | Check on a sample |
+| --- | --- | --- |
+| Outer surface | A grippy surface can make a one-handed hold easier. | Try with dry hands and check whether pocket lint clings. |
+| Corner retention | The phone must stay seated during use. | Press each button and watch for the nearby corner lifting. |
+| Screen and camera rims | A raised edge can keep glass off a clean, flat desk. | Check the installed screen protector and camera rings from the side. |
+| Lining and core | Two soft-touch cases can have different cores and bonded layers. | Ask for a cross-section and look for seams that catch particles. |
+| Port opening | Thick walls can crowd the strain relief. | Insert the widest cable housing you expect to supply. |
+
+#### Is a liquid silicone case better than TPU?
+
+If you want an opaque color and a soft exterior, sample a lined silicone construction. For a clear back or a visible insert, consider transparent TPU. For detailed artwork, a rigid printed panel with a flexible rim may be a better starting point.
+
+Ask the supplier to identify each layer. A silicone skin over a stiff support, a one-piece elastomer and a coated plastic can feel similar at the counter. They can behave differently when a corner is pulled or a logo is rubbed.
+
+#### Does silicone trap heat?
+
+Any additional cover can change the path heat takes out of a phone. Thickness, internal layers, charging alignment and what the phone is doing all matter. The word silicone cannot predict the temperature of a complete device.
+
+If a phone becomes unusually warm during charging, pause and follow the device maker’s guidance. Once cool, compare with the case removed under similar conditions. Record any charging hold or repeated interruption. Stop if abnormal heating returns.
+
+#### What protection evidence should a buyer ask for?
+
+Request the tested phone model, case revision, impact surface, height, orientations, number of samples and pass criteria. A test on a different phone cannot establish the fit of your camera opening. If the risk is repeated drops onto concrete, ask for evidence matching that use before shortlisting the case.
+
+For daily handling, check the case after several installation cycles. A rim that relaxes at a thin button cutout may be easy to miss on a fresh sample.
+
+#### Check the edge with a protector installed
+
+Fit the PC-004 example only to its listed iPhone 15 Plus. Check all four corners and the camera clearance with the intended protector. Record the approved swatch and interior finish separately from any impact claim.
+
+[PC-004 · Liquid silicone case for iPhone 15 Plus](https://portmotif.com/phone-cases/liquid-silicone-iphone-case/)
+
+#### Common questions
+
+**Are silicone cases hard or soft?**
+
+The surface is usually flexible to the touch. A rigid inner support can make the assembled case feel firm.
+
+**Does silicone scratch a phone?**
+
+Trapped grit can mark a finish during movement. Remove debris before fitting the shell and inspect the liner periodically.
+
+**Will a magnetic mount work?**
+
+Verify that the case has a suitable alignment system and test it with the intended mount and phone.
+
+**Can I print the same logo used on a hard case?**
+
+The artwork may transfer, but the adhesion process and printable area need a separate trial on the silicone finish.
+
+#### References and product details
+
+- [PC-004 · Liquid silicone case for iPhone 15 Plus](https://portmotif.com/phone-cases/liquid-silicone-iphone-case/)
+- [Apple · Care instructions for silicone and clear cases](https://support.apple.com/en-us/103258)
+- [Apple · Wireless charging and case fit](https://support.apple.com/en-us/108377)
+
+### [How Are Phone Cases Printed?](https://portmotif.com/guides/how-are-phone-cases-printed/)
+
+Phone cases are usually decorated after the shell has been formed. A rigid polycarbonate back can take a qualified UV print. Sublimation needs a heat-compatible, dye-receptive surface. Flexible silicone needs its own ink and curing trial. Start by identifying the layer the ink will touch, including any clear coat.
+
+#### Which printing process fits the surface?
+
+| Process | How it works | What to test |
+| --- | --- | --- |
+| Direct UV | A printer places ink on a prepared surface and UV light cures it. | Check adhesion, white underbase and clearance around a raised camera ring. |
+| Dye sublimation | Heat transfers dye into a suitable polymer or receptive coating. | Check heat distortion, edge color and alignment on the specified blank. |
+| Pad printing | A shaped pad transfers an ink image to a part. | Check small marks on a curved area with a substrate-compatible ink. |
+| Screen printing | Ink moves through a stencil onto the part. | Check solid colors, registration and whether the printed area will flex. |
+| Silicone decoration | A qualified silicone ink system bonds to a prepared silicone surface. | Confirm preparation, cure and behavior after stretching and cleaning. |
+
+#### How do you print on a silicone phone case?
+
+Start with an unprinted part from the intended material batch. Identify any surface treatment or release residue with the molder. Ask the decorator which ink system is qualified for that exact finish, how the surface will be prepared and how the cure will be verified.
+
+A small one-color mark gives a useful first test. Print a spare sample and keep an untouched control. Inspect after flexing around the nearest corner and after the agreed cleaning routine. A proof on a flat rigid coupon cannot predict cracking on a flexible edge.
+
+#### What should the artwork file include?
+
+Use a separate drawing for each phone model. Mark the camera opening, buttons, corners and nonprintable border. Supply vector logo outlines, a physical color reference and the intended size. For a photo, ask the printer for the effective resolution at finished dimensions.
+
+On a clear back, specify which areas stay transparent and which get white ink beneath the color. Place the proof over the actual phone color. Check fine lettering and the camera boundary at normal viewing distance.
+
+#### How do you approve printed cases in bulk?
+
+Sign off an identified physical sample with the material, finish, print position and artwork revision. Define the rub medium, load, number of cycles and allowed change with the supplier. Record photos before and after testing in consistent light.
+
+Inspect separate designs separately. If two phone sizes use different print fixtures, approve both. A change in coating or shell supplier is a reason to repeat the adhesion check.
+
+#### Compare the same artwork on two samples
+
+The PC-006 reference carries the image on the outer polycarbonate shell with a soft TPU liner. Compare its printed back with a separate silicone proof. Inspect the edges after fitting and removal before agreeing to a material change.
+
+[PC-006 · Printed PC shell with TPU liner](https://portmotif.com/phone-cases/custom-printed-iphone-cases/)
+
+#### Common questions
+
+**Is 3D printing the same as printing a logo?**
+
+3D printing builds the object in layers. Decorating an existing shell adds the visible design to a surface.
+
+**Can all clear cases be printed?**
+
+Check the base polymer, coating, tray fit and ink system first. A clear TPU shell and a rigid clear panel may need different preparation.
+
+**Will sublimation work on any phone case?**
+
+Use a blank specifically rated for the transfer process. An ordinary shell may distort or fail to take up the dye.
+
+**Can the print cover the camera lip?**
+
+Only if the fixture and process can reach it consistently. Ask for a marked drawing showing where the image must stop.
+
+#### References and product details
+
+- [PC-006 · Printed PC shell with TPU liner](https://portmotif.com/phone-cases/custom-printed-iphone-cases/)
+- [PortMotif · Sample and production checks](https://portmotif.com/quality-control/)
+- [PortMotif · Private label cases](https://portmotif.com/phone-cases/private-label-phone-cases/)
+
+### [Wireless Charging Pad vs. Stand: Which Should You Choose?](https://portmotif.com/guides/wireless-charging-pad-vs-stand/)
+
+Choose a flat pad if you want to set the phone down beside a bed or pack it flat. Choose a stand if you need to read the screen or take calls while charging. Neither shape guarantees faster charging. Check the phone, case, power adapter and coil position together.
+
+#### What changes between a pad and a stand?
+
+| Decision | Flat pad | Upright stand |
+| --- | --- | --- |
+| Finding the coil | Move the back of the phone toward the center mark. | The bottom ledge sets the height. A short phone may sit below the coil. |
+| Notifications | A low profile keeps the screen out of the direct sightline. | The screen stays visible for calls and timers. |
+| Camera bump | A raised camera ring can make the phone rock. | A lip or back support may increase the gap. |
+| Landscape use | Check cable clearance on the desk. | Test the receiver position after rotating. A second coil is no guarantee. |
+| Travel | Check the pad thickness and required power supply. | Check hinge stability and packed dimensions with the cable. |
+
+#### How do you use a wireless charging pad?
+
+First confirm that the phone supports the charger. Place the pad on a stable surface with room for ventilation. Connect the input cable to the adapter specified by its maker and plug it in. Remove wallets, cards, loose metal and incompatible plates from the charging area.
+
+Set the phone down screen up and center its back over the charging mark. Look for the charging indicator on the phone. If it is absent, try a small adjustment, then try without the case. On a stand, seat the lower edge fully and check the indicator again after rotation.
+
+#### Is a stand faster than a pad?
+
+A stand may deliver more consistent results when its ledge reliably centers a particular phone. A pad may work better when a camera bump holds the phone away from a fixed backrest. Receiver limits, the negotiated charging mode, adapter output and heat control can outweigh those differences.
+
+Compare at a similar starting charge and temperature. Keep screen activity the same on both chargers. A video call on the stand and an idle screen on the pad measure different loads. Stop if a device becomes unusually hot.
+
+#### How do you test a mixed fleet?
+
+List each phone and case combination, including the shortest and tallest devices. Ask a user to place each phone five times without coaching. Count immediate starts, starts after adjustment and interruptions. Repeat in landscape if the stand will be used for video.
+
+If a charger fails only on a covered phone, test for a wider gap, obstructed ledge or misaligned magnetic ring. A single successful test on a bare phone is weak evidence for a hotel or shared desk order.
+
+#### Test the sample with its actual power supply
+
+The WC-003 reference uses a folding support. Check whether the hinge holds during screen taps, record both orientations and specify the adapter and cable used. Confirm which parts ship in the final box.
+
+[WC-003 · Foldable wireless charging stand](https://portmotif.com/wireless-chargers/foldable-wireless-charging-stand/)
+
+#### Common questions
+
+**Does a wireless charging pad need to be plugged in?**
+
+A standard desktop pad needs an external power source. A model with a built-in battery can work unplugged until that battery runs down.
+
+**Can a phone pad charge an Apple Watch?**
+
+Only use a charger explicitly designed for the watch. A phone charging area alone does not establish watch compatibility.
+
+**Can I leave my case on?**
+
+Test the exact combination. Remove loose metal or cards. A thick shell, a grip or a misaligned ring can interfere.
+
+**Is a dual-coil stand suitable for two phones?**
+
+Two coils may support different positions for one phone. Check the stated number of concurrent devices.
+
+#### References and product details
+
+- [Apple · Wireless charging and case fit](https://support.apple.com/en-us/108377)
+- [WC-001 · Slim wireless charging pad](https://portmotif.com/wireless-chargers/slim-wireless-charging-pad/)
+- [WC-003 · Foldable wireless charging stand](https://portmotif.com/wireless-chargers/foldable-wireless-charging-stand/)
+
 ### [Which USB-C Cable Do You Need for 60W, 100W or 240W Charging?](https://portmotif.com/guides/60w-vs-100w-vs-240w-usb-c-cables/)
 
 A 60W USB-C cable covers charging profiles up to 3A at 20V or less. A laptop requesting 65W at 20V needs a 5A cable. A 100W USB-C cable can handle that load. For 140W at 28V, choose a 240W Extended Power Range (EPR) cable. The charger and device must also support that profile.
